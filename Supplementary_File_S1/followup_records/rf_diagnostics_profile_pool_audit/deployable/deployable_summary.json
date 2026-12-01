@@ -1,0 +1,80 @@
+{
+  "contrasts": [
+    {
+      "contrast": "proposed minus half_conflict_budget",
+      "n_split_units": 5,
+      "positive_splits": 3,
+      "mean_OA_difference_pp": 0.15916666666666118,
+      "t95_CI_pp": [
+        -0.8869846326920248,
+        1.205317966025347
+      ],
+      "paired_split_differences_pp": {
+        "42": -0.3208333333333542,
+        "123": 1.5166666666666657,
+        "2021": -0.7041666666666657,
+        "3407": 0.04999999999999716,
+        "9999": 0.2541666666666629
+      }
+    },
+    {
+      "contrast": "proposed minus post_admission",
+      "n_split_units": 5,
+      "positive_splits": 5,
+      "mean_OA_difference_pp": 2.864999999999995,
+      "t95_CI_pp": [
+        0.5221742156532896,
+        5.2078257843467
+      ],
+      "paired_split_differences_pp": {
+        "42": 0.4833333333333343,
+        "123": 3.870833333333323,
+        "2021": 5.454166666666666,
+        "3407": 2.499999999999986,
+        "9999": 2.0166666666666657
+      }
+    },
+    {
+      "contrast": "proposed minus three_quarter_conflict_budget",
+      "n_split_units": 5,
+      "positive_splits": 2,
+      "mean_OA_difference_pp": -0.14749999999999944,
+      "t95_CI_pp": [
+        -1.263898865836269,
+        0.9688988658362702
+      ],
+      "paired_split_differences_pp": {
+        "42": 0.27916666666666856,
+        "123": 1.0625,
+        "2021": -0.01666666666666572,
+        "3407": -0.9666666666666686,
+        "9999": -1.0958333333333314
+      }
+    },
+    {
+      "contrast": "proposed minus uncontested_only",
+      "n_split_units": 5,
+      "positive_splits": 5,
+      "mean_OA_difference_pp": 4.741666666666665,
+      "t95_CI_pp": [
+        0.36696491875370185,
+        9.116368414579629
+      ],
+      "paired_split_differences_pp": {
+        "42": 1.3375000000000057,
+        "123": 10.475000000000009,
+        "2021": 4.545833333333334,
+        "3407": 2.47499999999998,
+        "9999": 4.875
+      }
+    }
+  ],
+  "mean_pseudo_count": {
+    "proposed": 1537.6,
+    "post_admission": 4821.4,
+    "uncontested_only": 266.8,
+    "half_conflict_budget": 902.6,
+    "three_quarter_conflict_budget": 1219.0
+  },
+  "protocol_warning": "Exploratory HSI+LiDAR Random Forest, not full PGPL. Reused five split seeds; three RF seeds averaged within each split. Policies have unequal realized class counts."
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "BerlinHSISAR",
+  "split": 123,
+  "model_seed": 1337,
+  "method": "competitive",
+  "OA": 50.6625,
+  "AA": 50.552102528489016,
+  "kappa": 0.3421483427569639,
+  "n_eval": 8000,
+  "n_pseudo": 1916,
+  "n_expanded": 2823,
+  "warmup_s": 1.2,
+  "expansion_s": 3.98,
+  "finetune_s": 0.29
+}

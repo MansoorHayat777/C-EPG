@@ -1,0 +1,30 @@
+{
+  "command": [
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\.venv\\Scripts\\python.exe",
+    "-u",
+    "main_epg.py",
+    "--dataset",
+    "MUUFL",
+    "--epg-topk",
+    "0.10",
+    "--epg-selector",
+    "pre_admission_competitive",
+    "--random-seed",
+    "2026",
+    "--skip-full-inference",
+    "--skip-visualization",
+    "--study-run",
+    "--experiment",
+    "final_profile_competitive_20261110_091718",
+    "--candidate-mask",
+    "submitted_gt"
+  ],
+  "return_code": 0,
+  "duration_sec": 69.71030190004967,
+  "sample_count": 34,
+  "peak_system_gpu_used_MiB": 2118.0,
+  "mean_system_gpu_util_percent": 0.9411764705882353,
+  "peak_process_tree_cpu_rss_MiB": 0,
+  "gpu_scope": "SYSTEM-WIDE NVIDIA DEVICE, not per-process allocation. Contaminated by simultaneous GPU jobs.",
+  "gpu_profile_valid": true
+}

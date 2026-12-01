@@ -1,0 +1,18 @@
+{
+  "experiment": "trento_inductive_v1_pgpl_baseline_split2021",
+  "dataset": "Trento",
+  "random_seed": 2026,
+  "mpsc": {
+    "enabled": false,
+    "weight": 0.05,
+    "cross_modal_weight": 1.0,
+    "temporal_prototype_weight": 0.25,
+    "mamba_state_weight": 0.0,
+    "prototype_momentum": 0.9
+  },
+  "oa": 0.9913964262078094,
+  "aa": 0.980335157653486,
+  "kappa": 0.9885216135714111,
+  "ece": 0.008608737157954828,
+  "brier": 0.017107442021369934
+}

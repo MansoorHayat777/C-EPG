@@ -1,0 +1,64 @@
+{
+  "command": [
+    "<WORKSPACE>\\miniconda3\\python.exe",
+    "-u",
+    "main_epg.py",
+    "--dataset",
+    "Houston",
+    "--patch-size",
+    "11",
+    "--strict-inductive",
+    "--seeds-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\protocols\\Houston-Inductive-v1\\split_42\\seeds_houston.json",
+    "--random-seed",
+    "2026",
+    "--experiment",
+    "houston_s42_r050_independent",
+    "--study-run",
+    "--epg-selector",
+    "independent",
+    "--epg-topk",
+    "0.05",
+    "--epg-candidate-cache-in",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\selector_only\\Houston\\split_42\\rho_0.050\\candidate_scores.npz",
+    "--skip-visualization"
+  ],
+  "source_commit": "14234287c09967228d415b27dd9a8b93eba9a267",
+  "source_hashes": {
+    "main_epg.py": "aca1ea147d4526a526921731145e1e0e4e8cebb6487bf16cf27338ee1a59a127",
+    "epg_module.py": "1a115a17b51b907e0b79670543f298478b679469d6886acb3c4b2e17169d8a7d",
+    "dataset_epg.py": "40c15e6048acbcfa84f7e609601b25ea61ebed24dc428086fada88a7473abf50",
+    "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+    "S2Enet.py": "97734a31b2d42f23b1e52e1009a9b516126842105852b34b0c4d35b5631b6a56",
+    "config_epg.py": "2d0d88f821dfde85b1fc260e29336113f921dcbffa423f94f94526e150b5b343",
+    "study_2027/selectors/common.py": "ab4fa98a0402598076ac36107e18572d3a8032a5e2d9886734718d14bd0f677e"
+  },
+  "protocol_hashes": {
+    "support_mask.mat": "ba2aacfb56cfedc7223a9cc36e180d6a2422ef6dd15ae02e24da01b58a6b5791",
+    "test_mask.mat": "d4beb3a23ab1400bd49932abd225b68f00f310354e333908461a87aff46cd93f",
+    "seeds_houston.json": "e80ec2698629414504218641efc333e37f22b3abc6f639b0335d9e21f144af18"
+  },
+  "candidate_cache_sha256": "4509c79e65ac65ca991324481a8428661c8224ba08b0a9b82fe1ce7f6a02009a",
+  "config_hash": "4a0c0397aedab58d0a0919877ed228cba0507ba43dabba3276d6e200fad64ca2",
+  "status": "VALIDATED",
+  "started_utc": "2026-11-08T20:35:56.086119+00:00",
+  "finished_utc": "2026-11-08T20:38:26.982389+00:00",
+  "exit_code": 0,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "environment": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.4.3",
+    "cuda": "12.8"
+  },
+  "stdout_log": "study_2027\\logs\\houston_s42_r050_independent.stdout.log",
+  "stderr_log": "study_2027\\logs\\houston_s42_r050_independent.stderr.log",
+  "output_dir": "study_2027\\results\\experiments\\houston_s42_r050_independent\\Houston",
+  "validation": "summary and selected pool validated",
+  "checkpoints": [
+    "study_2027\\models\\experiments\\houston_s42_r050_independent\\Houston\\Houston.pt",
+    "study_2027\\models\\experiments\\houston_s42_r050_independent\\Houston\\Houston_epg_active.pt",
+    "study_2027\\models\\experiments\\houston_s42_r050_independent\\Houston\\Houston_epg_final.pt",
+    "study_2027\\models\\experiments\\houston_s42_r050_independent\\Houston\\Houston_epg_warmup.pt"
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 0,
+    "policy": "independent",
+    "selected_count": 3957,
+    "selection_sha": "1a217621d0b3f642fb084d9e2f3db61cf5c02828f264375ae74e4a3be27d0d57",
+    "claim_overlap_rate": 0.3534439416792358,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      318,
+      368,
+      343,
+      784,
+      463,
+      382,
+      339,
+      960
+    ]
+  },
+  {
+    "epoch": 20,
+    "policy": "independent",
+    "selected_count": 3361,
+    "selection_sha": "f9b420fe52b8b700a5dbdd54db7bf58f1cc412dfe6b69e592498b62eb7fefb1e",
+    "claim_overlap_rate": 0.22870942812982997,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      264,
+      341,
+      183,
+      579,
+      338,
+      301,
+      394,
+      961
+    ]
+  },
+  {
+    "epoch": 40,
+    "policy": "independent",
+    "selected_count": 3232,
+    "selection_sha": "d37f9da03e303b3d9507adeaa897e782e3bbc32c9eb18153f0632b0823b4953f",
+    "claim_overlap_rate": 0.19789693431785674,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      249,
+      278,
+      182,
+      556,
+      242,
+      358,
+      406,
+      961
+    ]
+  },
+  {
+    "epoch": 60,
+    "policy": "independent",
+    "selected_count": 3220,
+    "selection_sha": "704085ac37a43dc3106b2338d5a8553836de8a6ab7c8b0940cbaa52c1c0b5b65",
+    "claim_overlap_rate": 0.19213079271827774,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      255,
+      195,
+      301,
+      557,
+      235,
+      316,
+      400,
+      961
+    ]
+  },
+  {
+    "epoch": 80,
+    "policy": "independent",
+    "selected_count": 3276,
+    "selection_sha": "df8d7455b81f94a2894fa3db5b2546cb3c934dcab06fd860699f49390673fc9f",
+    "claim_overlap_rate": 0.21671109050874957,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      252,
+      149,
+      275,
+      507,
+      273,
+      278,
+      581,
+      961
+    ]
+  },
+  {
+    "epoch": 100,
+    "policy": "independent",
+    "selected_count": 3137,
+    "selection_sha": "d8cd8330588d11e236f83b85a2fd8d295ffa014499307e9d735fd7a541a9f0ee",
+    "claim_overlap_rate": 0.17349732043027336,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      242,
+      151,
+      261,
+      543,
+      302,
+      267,
+      402,
+      969
+    ]
+  },
+  {
+    "epoch": 120,
+    "policy": "independent",
+    "selected_count": 3112,
+    "selection_sha": "d52a51eebf1610fcecad56c2f22f435feb49b80e922a8071113f305d21d3f262",
+    "claim_overlap_rate": 0.16860757534723567,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      238,
+      154,
+      267,
+      561,
+      252,
+      271,
+      405,
+      964
+    ]
+  },
+  {
+    "epoch": 140,
+    "policy": "independent",
+    "selected_count": 3130,
+    "selection_sha": "a78594bb6e0868d062b786a533ada90aac5c8ef6a7932babcad5fe713d99e424",
+    "claim_overlap_rate": 0.1729756928317077,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      234,
+      135,
+      317,
+      527,
+      246,
+      282,
+      428,
+      961
+    ]
+  },
+  {
+    "epoch": 160,
+    "policy": "independent",
+    "selected_count": 3103,
+    "selection_sha": "03aa00e3abeae01f350f7ceb458cee6f3de8a61ebd563fcce797b89a29919dd9",
+    "claim_overlap_rate": 0.16300479653411729,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      221,
+      155,
+      275,
+      527,
+      273,
+      310,
+      377,
+      965
+    ]
+  },
+  {
+    "epoch": 180,
+    "policy": "independent",
+    "selected_count": 3121,
+    "selection_sha": "0229f1b9abeb214fca20ade0b220d7226d0338af13bbbce4448636c2e8698dbb",
+    "claim_overlap_rate": 0.1700317165622341,
+    "candidate_hash": "ad7402cc63b296ddccb17d5f0d254ae355428a1ebc38157a7ad7284edf2c0362",
+    "counts": [
+      229,
+      136,
+      292,
+      543,
+      231,
+      268,
+      456,
+      966
+    ]
+  }
+]

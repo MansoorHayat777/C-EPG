@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "norm": {
+      "xmean_sha256": "2f87c23bdb3e00796482bdf71425e943699b6339d0cdd70f840dc361114034fd",
+      "xstd_sha256": "ea5bbf5c66d427e499369437b3263b1c522eb97cb1f0fdda89d940619715570e",
+      "zmean_sha256": "88f43ddf8bf64cb728487be96770d9c5e06e1fd9292ee71dd1e7bd926fd21dcc",
+      "zstd_sha256": "fdb4c0dd4e8f65271fb04495d0224d8b9037283ef01bba361f6e37969032ac4c"
+    },
+    "source": "Official S2FL processed Berlin, point-feature adaptation",
+    "class_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_classes": 8,
+    "label_disjoint": true,
+    "scene_disjoint": false,
+    "fixed_eval_seed": 7777
+  },
+  "configuration": {
+    "project": "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main",
+    "dataset": "BerlinHSISAR",
+    "validate_only": false,
+    "cpu": false,
+    "shots": 5,
+    "candidates": 30000,
+    "eval_pixels": 8000,
+    "nyu_grid": 18,
+    "nyu_classes": 8,
+    "warmup_epochs": 100,
+    "ssl_epochs": 200,
+    "steps_per_epoch": 12,
+    "refresh_interval": 20,
+    "lr": 0.001,
+    "batch_l": 64,
+    "batch_u": 128,
+    "lambda_u": 0.75,
+    "min_teacher_agreement": 0.05,
+    "claim_quantile": 0.68,
+    "prob_floor": 0.025,
+    "min_claims": 100,
+    "rho": 0.1,
+    "fixmatch_threshold": 0.85,
+    "splits": [
+      42,
+      123,
+      2021,
+      3407,
+      9999
+    ],
+    "model_seeds": [
+      2026,
+      1337,
+      3407
+    ],
+    "methods": [
+      "strict_removal_only"
+    ]
+  },
+  "support_sha": "17dbad87f55d01073f70111a9923acae7ba3afd9606a4739d561fd8a2292301c",
+  "candidate_sha": "98793b3e9579f2dfa7fad8711bb5a7e18d904515b57fee5ebbd83da8d9061e1e",
+  "eval_sha": "b9c86576367b0e9ca87b8aeb388c8b1f38c3937de5d43b3853fbb3d37678760e",
+  "support_labels_sha": "b6308d29e28efb3bf6adeb89580b7018d95e5e49a2fcf63e9d9ca66655a2e3ec",
+  "statement": "Test labels never enter pseudo-label selection or model fitting. Model warm-up is shared per split/seed across policies."
+}

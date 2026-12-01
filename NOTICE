@@ -1,0 +1,30 @@
+C-EPG: code and run records for "Pre-Admission Resolution of Conflicting
+Pseudo-Labels for Few-Shot Hyperspectral-LiDAR Classification" (M. Hayat).
+
+This repository contains code derived from PGPL
+(https://github.com/zhangyiyan001/PGPL; Y. Zhang et al., IEEE Transactions on
+Image Processing, 2026, doi:10.1109/TIP.2026.3709522), which is distributed
+under the Apache License, Version 2.0. This repository is distributed under the
+same license (see LICENSE).
+
+Attribution notices of the original code
+----------------------------------------
+The PGPL reference implementation carries these notices:
+  S2Enet.py  "Author: Yiyan Zhang / Date: October 22, 2022"
+  module.py  "Author: Yiyan Zhang / Date: September 22, 2022"
+  test.py    "Author: Yiyan Zhang / Date: September 22, 2022"
+The copies of these three files under Supplementary_File_S1/original_supplement/
+omit the header lines; the notices are restated here.
+
+Modified files
+--------------
+The following files are modified versions of files of the PGPL reference
+implementation, changed by the author of this repository, wherever they occur
+(Supplementary_File_S1/original_supplement/, Supplementary_File_S1/followup_code/
+and revision/source/):
+  main_epg.py, epg_module.py, train_epg.py, dataset_epg.py, config_epg.py,
+  test.py, S2Enet.py, generate_seeds.py
+The changes add competitive assignment and its controls, the evaluation
+protocols, run records and analysis hooks. module.py and seed_utils.py are
+copied from PGPL without changes to their code. All other code in this
+repository was written for this work.

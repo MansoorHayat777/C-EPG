@@ -1,0 +1,18 @@
+{
+  "experiment": "muufl_inductive_v1_confirmation_competitive_epg_seed1337_split86753",
+  "dataset": "MUUFL",
+  "random_seed": 1337,
+  "mpsc": {
+    "enabled": false,
+    "weight": 0.05,
+    "cross_modal_weight": 1.0,
+    "temporal_prototype_weight": 0.25,
+    "mamba_state_weight": 0.0,
+    "prototype_momentum": 0.9
+  },
+  "oa": 0.6546521374685667,
+  "aa": 0.6205684094411109,
+  "kappa": 0.5683166499959975,
+  "ece": 0.2891899674972631,
+  "brier": 0.6222426891326904
+}

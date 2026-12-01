@@ -1,0 +1,46 @@
+{
+  "parent_protocol": {
+    "source": "processed Houston 2018 SS-MAE data, not validated as official GRSS protocol",
+    "train_count": 18750,
+    "heldout_population": 2000160,
+    "fixed_test_sample": 9837,
+    "seed_count_per_class": 2,
+    "test_per_class_ceiling": 500,
+    "train_index_sha256": "277a2f439a37c9cc6daa6ec3c2c541a971c779e196122b8e01dfb8aab3fe4734",
+    "test_index_sha256": "d46df5781218f4ec5c0d7f967aee5a270f03f100928524d68471c4d01b2855b7",
+    "test_subset_sha256": "4a15f702619376d9555e2cb5c036d01468ab8355b32d994e2ce03074f59033c7",
+    "input_channels": "first 48, last two excluded based on prior provenance audit",
+    "thresholds": "transferred from PGPL Houston2013, no heldout tuning",
+    "random_seed_for_test_subset": 20261109,
+    "caveat": "test sample fixed; training seed splits are not five spatially independent train/test folds"
+  },
+  "train_and_test_hash_verified": true,
+  "split_seeds": [
+    42,
+    123,
+    2021,
+    3407,
+    9999
+  ],
+  "model_seeds": [
+    2026,
+    1337,
+    3407
+  ],
+  "policies": [
+    "independent",
+    "competitive",
+    "post_admission_min_score",
+    "class_count_matched",
+    "uncontested_first_matched"
+  ],
+  "source_sha256": {
+    "epg_module.py": "23392e3175aa7193e8c96e3b59f0bafdcaff70afd0645570dfd42640e101f63b",
+    "main_epg.py": "cd65d1c5513d883319af7e9fbc5a94e6354db44b897ba4e555378dbdaa9f7aee",
+    "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+    "dataset_epg.py": "c8bfd04eb911d00b9b14f9013f66fe526e9e960ccf5f637b581bc6e5319a43a2"
+  },
+  "generated_seed_files": [],
+  "status": "EXPLORATORY processed-data protocol",
+  "limitation": "Fixed sampled evaluation; 9x9 patches can share spatial context across index splits; not official Houston2018 benchmark"
+}

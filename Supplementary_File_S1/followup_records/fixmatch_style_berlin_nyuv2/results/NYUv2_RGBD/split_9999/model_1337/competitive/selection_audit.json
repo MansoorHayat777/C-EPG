@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 0,
+    "policy": "competitive",
+    "selected_count": 3003,
+    "selection_sha": "705122c3e36e5784fadd4a70592fae890cec2002ec42aff5ec380e3d760207ce",
+    "claim_overlap_rate": 0.8635,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      437,
+      293,
+      362,
+      477,
+      366,
+      334,
+      309,
+      425
+    ]
+  },
+  {
+    "epoch": 20,
+    "policy": "competitive",
+    "selected_count": 3004,
+    "selection_sha": "692bf3aebdba9486dbe2e8592ecefc936acd872282f2dffc7732a775f1d4dba7",
+    "claim_overlap_rate": 0.7693,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      449,
+      323,
+      354,
+      510,
+      405,
+      353,
+      178,
+      432
+    ]
+  },
+  {
+    "epoch": 40,
+    "policy": "competitive",
+    "selected_count": 3003,
+    "selection_sha": "634282b06e62007341579647e4a83233401cc5b43960ab7a3aee433c2c89cbeb",
+    "claim_overlap_rate": 0.7149666666666666,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      526,
+      289,
+      305,
+      464,
+      404,
+      299,
+      247,
+      469
+    ]
+  },
+  {
+    "epoch": 60,
+    "policy": "competitive",
+    "selected_count": 3004,
+    "selection_sha": "5e9ab02b346ca0d3e5d5199b35b730c9be92df9c4727fc5b884e4ff2ad35d747",
+    "claim_overlap_rate": 0.674,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      567,
+      215,
+      272,
+      452,
+      326,
+      365,
+      260,
+      547
+    ]
+  },
+  {
+    "epoch": 80,
+    "policy": "competitive",
+    "selected_count": 3005,
+    "selection_sha": "3d4b5e9612a5eef62ef15fde7eb2caab318465d6ed67193e44ed84bb17ef23b7",
+    "claim_overlap_rate": 0.6005,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      595,
+      191,
+      236,
+      433,
+      419,
+      357,
+      243,
+      531
+    ]
+  },
+  {
+    "epoch": 100,
+    "policy": "competitive",
+    "selected_count": 3002,
+    "selection_sha": "d510c1f953b0fc772814fb843e1aeab2b02b23a661accb8b82202d17395e086f",
+    "claim_overlap_rate": 0.5784,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      593,
+      165,
+      214,
+      386,
+      418,
+      403,
+      299,
+      524
+    ]
+  },
+  {
+    "epoch": 120,
+    "policy": "competitive",
+    "selected_count": 3003,
+    "selection_sha": "5fff13edc29171fd62dab5f91c4f069d5a348eaefcd6be82dbeba4833b3a999b",
+    "claim_overlap_rate": 0.5751666666666667,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      665,
+      190,
+      191,
+      366,
+      379,
+      371,
+      307,
+      534
+    ]
+  },
+  {
+    "epoch": 140,
+    "policy": "competitive",
+    "selected_count": 3003,
+    "selection_sha": "d44f9330aad46a9e1bda495a651236c6820bd495a801bc1cd577d8dd83d80ece",
+    "claim_overlap_rate": 0.5438,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      626,
+      213,
+      211,
+      439,
+      380,
+      394,
+      255,
+      485
+    ]
+  },
+  {
+    "epoch": 160,
+    "policy": "competitive",
+    "selected_count": 3005,
+    "selection_sha": "a1a850d3c6beef7af4cd6fbbe9eb95d9f47af90162221b31551c168b851d2e72",
+    "claim_overlap_rate": 0.5199,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      615,
+      199,
+      220,
+      402,
+      422,
+      372,
+      251,
+      524
+    ]
+  },
+  {
+    "epoch": 180,
+    "policy": "competitive",
+    "selected_count": 3004,
+    "selection_sha": "bc08880005b13e2099aaef11e0ef8558fb1d87f2e8c690e429f908195aa10e2b",
+    "claim_overlap_rate": 0.5193,
+    "candidate_hash": "16e3d12f61769fecbf471696aed5cdb557dcc00779b700f776277aae1b442875",
+    "counts": [
+      649,
+      205,
+      228,
+      424,
+      325,
+      411,
+      270,
+      492
+    ]
+  }
+]

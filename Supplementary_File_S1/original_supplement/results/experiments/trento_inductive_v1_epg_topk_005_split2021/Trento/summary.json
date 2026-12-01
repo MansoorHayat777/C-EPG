@@ -1,0 +1,18 @@
+{
+  "experiment": "trento_inductive_v1_epg_topk_005_split2021",
+  "dataset": "Trento",
+  "random_seed": 2026,
+  "mpsc": {
+    "enabled": false,
+    "weight": 0.05,
+    "cross_modal_weight": 1.0,
+    "temporal_prototype_weight": 0.25,
+    "mamba_state_weight": 0.0,
+    "prototype_momentum": 0.9
+  },
+  "oa": 0.9905691594970218,
+  "aa": 0.9792566763262399,
+  "kappa": 0.9874188985156325,
+  "ece": 0.00824930579269035,
+  "brier": 0.017129072919487953
+}

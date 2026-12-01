@@ -1,0 +1,11 @@
+n_pairs,max_abs_score_diff,bitwise_equal,dataset,split
+38587,0.0,True,MUUFL,42
+38314,0.0,True,MUUFL,123
+39590,0.0,True,MUUFL,2021
+38452,0.0,True,MUUFL,3407
+41479,0.0,True,MUUFL,9999
+10922,0.0,True,Trento,42
+10643,0.0,True,Trento,123
+8439,0.0,True,Trento,2021
+9869,0.0,True,Trento,3407
+8566,0.0,True,Trento,9999

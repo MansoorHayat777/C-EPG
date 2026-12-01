@@ -1,0 +1,44 @@
+{
+  "protocol": "Trento-Inductive-v1",
+  "split_seed": 123,
+  "class_counts": {
+    "1": {
+      "total": 4034,
+      "support": 3227,
+      "test": 807,
+      "seeds": 5
+    },
+    "2": {
+      "total": 2903,
+      "support": 2322,
+      "test": 581,
+      "seeds": 5
+    },
+    "3": {
+      "total": 479,
+      "support": 383,
+      "test": 96,
+      "seeds": 5
+    },
+    "4": {
+      "total": 9123,
+      "support": 7298,
+      "test": 1825,
+      "seeds": 5
+    },
+    "5": {
+      "total": 10501,
+      "support": 8401,
+      "test": 2100,
+      "seeds": 5
+    },
+    "6": {
+      "total": 3174,
+      "support": 2539,
+      "test": 635,
+      "seeds": 5
+    }
+  },
+  "support_mask_sha256": "3b53e4471f83bbcdd652c4ad873ed77baee6027beea4ea10dfb26ccc1d0a0bb0",
+  "test_mask_sha256": "e816e927bfa29cfaed4874aef972de1771c94611283b7c147a6b949ca395cbe4"
+}

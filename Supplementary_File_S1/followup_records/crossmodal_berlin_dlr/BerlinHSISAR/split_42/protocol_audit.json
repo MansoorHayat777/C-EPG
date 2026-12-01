@@ -1,0 +1,161 @@
+{
+  "protocol": "Cross-modal two-stream neural adaptation v1; not official PGPL/S2ENet",
+  "meta": {
+    "dataset": "BerlinHSISAR",
+    "modality_a": "HSI",
+    "modality_b": "SAR",
+    "source": "S2FL processed Berlin",
+    "test": "official released TestImage",
+    "label_disjoint": true,
+    "patch_spatially_disjoint": false
+  },
+  "split_seed": 42,
+  "model_seeds": [
+    2026,
+    1337,
+    3407
+  ],
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "support_sha256": "17dbad87f55d01073f70111a9923acae7ba3afd9606a4739d561fd8a2292301c",
+  "candidate_sha256": "98793b3e9579f2dfa7fad8711bb5a7e18d904515b57fee5ebbd83da8d9061e1e",
+  "eval_sha256": "b9c86576367b0e9ca87b8aeb388c8b1f38c3937de5d43b3853fbb3d37678760e",
+  "normalization": {
+    "xmean_sha256": "2f87c23bdb3e00796482bdf71425e943699b6339d0cdd70f840dc361114034fd",
+    "xstd_sha256": "ea5bbf5c66d427e499369437b3263b1c522eb97cb1f0fdda89d940619715570e",
+    "zmean_sha256": "88f43ddf8bf64cb728487be96770d9c5e06e1fd9292ee71dd1e7bd926fd21dcc",
+    "zstd_sha256": "fdb4c0dd4e8f65271fb04495d0224d8b9037283ef01bba361f6e37969032ac4c"
+  },
+  "diagnostics": {
+    "candidate_n": 30000,
+    "claimed_n": 20460,
+    "multi_claim_n": 11868,
+    "overlap_fraction": 0.580058651026393,
+    "sam_thresholds": [
+      1.4019848108291626,
+      0.6079759001731873,
+      0.6460686326026917,
+      0.6798107624053955,
+      1.2391659021377563,
+      0.7915172576904297,
+      1.2858113050460815,
+      0.22679294645786285
+    ],
+    "radar_thresholds": [
+      0.3025038540363312,
+      0.44518041610717773,
+      1.112435221672058,
+      0.2916227877140045,
+      0.3235877454280853,
+      0.27577948570251465,
+      0.5884344577789307,
+      0.3750644624233246
+    ],
+    "audits": {
+      "competitive": {
+        "n_pseudo": 2050,
+        "per_class": [
+          156,
+          136,
+          203,
+          305,
+          252,
+          174,
+          247,
+          577
+        ],
+        "pool_sha256": "4f5ecaf3ee8f0c4277378ca110397a9092061cf44ea981009634aaa83968fdc6"
+      },
+      "independent": {
+        "n_pseudo": 4519,
+        "per_class": [
+          586,
+          448,
+          584,
+          472,
+          553,
+          653,
+          646,
+          577
+        ],
+        "pool_sha256": "ee4c4a40e750f88a5f27a1b618f71808bf46fcc695942755915fae67e5c215f2"
+      },
+      "post_admission": {
+        "n_pseudo": 4519,
+        "per_class": [
+          630,
+          464,
+          577,
+          598,
+          612,
+          482,
+          579,
+          577
+        ],
+        "pool_sha256": "888075e8846586699746d372c61108ab3e7a9e009474c7a71ac5ea9c09e33a13"
+      },
+      "uncontested_first": {
+        "n_pseudo": 2050,
+        "per_class": [
+          156,
+          136,
+          203,
+          305,
+          252,
+          174,
+          247,
+          577
+        ],
+        "pool_sha256": "141726b4ccecc57e7d137433856a2492c801c7981d01fcf2d461056770e84724"
+      }
+    }
+  },
+  "configuration": {
+    "project": "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main",
+    "dataset": "BerlinHSISAR",
+    "validate_only": false,
+    "cpu": false,
+    "shots": 5,
+    "candidates": 30000,
+    "eval_pixels": 8000,
+    "rho": 0.1,
+    "sam_quantile": 0.45,
+    "sar_quantile": 0.45,
+    "radar_weight": 0.04,
+    "min_claims": 100,
+    "warmup_epochs": 100,
+    "expansion_epochs": 200,
+    "finetune_epochs": 10,
+    "refinement_interval": 15,
+    "refinement_batch": 300,
+    "refinement_confidence": 0.9,
+    "lr": 0.001,
+    "batch_size": 256,
+    "methods": [
+      "independent",
+      "post_admission",
+      "competitive",
+      "uncontested_first"
+    ],
+    "splits": [
+      42,
+      123,
+      2021,
+      3407,
+      9999
+    ],
+    "model_seeds": [
+      2026,
+      1337,
+      3407
+    ]
+  }
+}

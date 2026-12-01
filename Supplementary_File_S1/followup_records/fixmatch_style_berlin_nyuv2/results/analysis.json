@@ -1,0 +1,194 @@
+[
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "vanilla_fixmatch",
+    "n_runs": 15,
+    "mean_OA": 37.28666666666666
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "independent",
+    "n_runs": 15,
+    "mean_OA": 42.061666666666675
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "post_admission",
+    "n_runs": 15,
+    "mean_OA": 42.061666666666675
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "competitive",
+    "n_runs": 15,
+    "mean_OA": 41.287499999999994
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "uncontested_first",
+    "n_runs": 15,
+    "mean_OA": 38.70833333333333
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "strict_removal_only",
+    "n_runs": 15,
+    "mean_OA": 39.95000000000001
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus vanilla_fixmatch",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": 4.000833333333331,
+    "CI95_over_splits": [
+      -4.949112905670711,
+      12.950779572337373
+    ],
+    "positive_splits": 3
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus independent",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.7741666666666676,
+    "CI95_over_splits": [
+      -3.323324913454069,
+      1.7749915801207343
+    ],
+    "positive_splits": 1
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus post_admission",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.7741666666666676,
+    "CI95_over_splits": [
+      -3.323324913454069,
+      1.7749915801207343
+    ],
+    "positive_splits": 1
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus uncontested_first",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": 2.579166666666667,
+    "CI95_over_splits": [
+      -0.5745913140622165,
+      5.732924647395551
+    ],
+    "positive_splits": 3
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus strict_removal_only",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": 1.3375,
+    "CI95_over_splits": [
+      -0.39388293951123043,
+      3.06888293951123
+    ],
+    "positive_splits": 4
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "vanilla_fixmatch",
+    "n_runs": 15,
+    "mean_OA": 20.09
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "independent",
+    "n_runs": 15,
+    "mean_OA": 20.0525
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "post_admission",
+    "n_runs": 15,
+    "mean_OA": 20.0525
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "competitive",
+    "n_runs": 15,
+    "mean_OA": 20.041666666666668
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "uncontested_first",
+    "n_runs": 15,
+    "mean_OA": 20.41666666666667
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "method": "strict_removal_only",
+    "n_runs": 15,
+    "mean_OA": 20.041666666666668
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "comparison": "competitive minus vanilla_fixmatch",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.04833333333333274,
+    "CI95_over_splits": [
+      -1.540347906036332,
+      1.4436812393696667
+    ],
+    "positive_splits": 2
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "comparison": "competitive minus independent",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.010833333333333547,
+    "CI95_over_splits": [
+      -0.28512197245186305,
+      0.263455305785196
+    ],
+    "positive_splits": 2
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "comparison": "competitive minus post_admission",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.010833333333333547,
+    "CI95_over_splits": [
+      -0.28512197245186305,
+      0.263455305785196
+    ],
+    "positive_splits": 2
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "comparison": "competitive minus uncontested_first",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": -0.37500000000000017,
+    "CI95_over_splits": [
+      -0.9883280425249406,
+      0.23832804252494016
+    ],
+    "positive_splits": 1
+  },
+  {
+    "dataset": "NYUv2_RGBD",
+    "comparison": "competitive minus strict_removal_only",
+    "n_paired_support_splits": 5,
+    "paired_model_runs": 15,
+    "mean_delta_OA_pp": 2.3869795029440865e-16,
+    "CI95_over_splits": [
+      -0.2822102767335944,
+      0.28221027673359483
+    ],
+    "positive_splits": 2
+  }
+]

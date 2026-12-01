@@ -1,0 +1,26 @@
+{
+  "OA": 21.525,
+  "AA": 21.525,
+  "kappa": 0.10314285714285713,
+  "n_eval": 8000,
+  "per_class_recall": [
+    0.244,
+    0.102,
+    0.26,
+    0.168,
+    0.141,
+    0.082,
+    0.18,
+    0.545
+  ],
+  "dataset": "NYUv2_RGBD",
+  "split": 123,
+  "model_seed": 3407,
+  "method": "post_admission",
+  "initial_pseudo": 7375,
+  "final_pseudo": 5404,
+  "mean_selected": 6031.0,
+  "training_seconds": 4.2,
+  "framework": "FixMatch-style weak/strong consistency + class-claim admission, independent adapter, not original Google FixMatch",
+  "label_hidden_candidates": true
+}

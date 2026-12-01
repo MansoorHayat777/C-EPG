@@ -1,0 +1,150 @@
+{
+  "note": "Label-free quantile transfer of PGPL thresholds to the Augsburg released-map protocol (Augsburg-Released-v1); a documented follow-up choice, not a PGPL setting. No released test pixel is used: domains are raw-data, non-test, non-seed pixels, and normalisation statistics are computed over raw-valid non-test pixels.",
+  "amendment": "2026-11-08, before any Augsburg training run; replaces the pixel-protocol values for this protocol",
+  "split": 42,
+  "candidate_mask": "raw_data",
+  "references": {
+    "Houston": {
+      "T_sam": 0.15,
+      "T_h": 0.3,
+      "lambda_epg": 0.04,
+      "domain_pixels": 649634,
+      "valid_pixels": 652670,
+      "test_pixels": 3006,
+      "seeds": 30,
+      "q_sam": 0.3174325851171583,
+      "q_h": 0.44390995545183903,
+      "q_joint": 0.12074952973520475,
+      "cache_check": "no cache at study_2027/results/extensions/raw_data/selector_only/Houston/split_42/rho_0.100/candidate_scores.npz (not compared)"
+    },
+    "Trento": {
+      "T_sam": 0.35,
+      "T_h": 0.6,
+      "lambda_epg": 0.04,
+      "domain_pixels": 93526,
+      "valid_pixels": 99600,
+      "test_pixels": 6044,
+      "seeds": 30,
+      "q_sam": 0.3357355173962321,
+      "q_h": 0.7265359365310181,
+      "q_joint": 0.24380386202767146,
+      "cache_check": "identical to study_2027/results/extensions/raw_data/selector_only/Trento/split_42/rho_0.100/candidate_scores.npz (26594 candidate pairs; normalization stats identical)"
+    },
+    "MUUFL": {
+      "T_sam": 0.24,
+      "T_h": 2.0,
+      "lambda_epg": 0.04,
+      "domain_pixels": 60741,
+      "valid_pixels": 71500,
+      "test_pixels": 10737,
+      "seeds": 22,
+      "q_sam": 0.5951663620947959,
+      "q_h": 0.9854793302711513,
+      "q_joint": 0.5821438567030507,
+      "cache_check": "identical to study_2027/results/extensions/raw_data/selector_only/MUUFL/split_42/rho_0.100/candidate_scores.npz (62158 candidate pairs; normalization stats identical)"
+    }
+  },
+  "mean_q_sam": 0.4161114882027288,
+  "mean_q_h": 0.7186417407513361,
+  "released": {
+    "protocol": "Augsburg-Released-v1",
+    "domain_pixels": 83452,
+    "valid_pixels": 161020,
+    "test_pixels_excluded": 77533,
+    "seeds": 35,
+    "tau_sam_exact": 0.3104516565799713,
+    "tau_h_exact": 0.7260384559631348,
+    "tau_sam": 0.3105,
+    "tau_h": 0.726,
+    "realized": {
+      "q_sam": 0.41623927527201265,
+      "q_h": 0.7186406557062742,
+      "q_joint": 0.2515697646551311
+    },
+    "normalization_stats": "study_2027/results/extensions/augsburg_calibration/Augsburg-Released-v1_split42_raw_data_normalization_stats.json",
+    "a_quantiles": {
+      "0.01": 0.09177494794130325,
+      "0.05": 0.13925720751285553,
+      "0.1": 0.17000363767147064,
+      "0.25": 0.24247799813747406,
+      "0.5": 0.35000813007354736
+    },
+    "r_quantiles": {
+      "0.1": 0.049065154045820236,
+      "0.25": 0.15781167149543762,
+      "0.5": 0.38385269045829773,
+      "0.75": 0.8212630748748779,
+      "0.9": 1.6362208127975464
+    }
+  },
+  "sensitivity": {
+    "Houston only": {
+      "q_sam": 0.3174325851171583,
+      "q_h": 0.44390995545183903,
+      "tau_sam": 0.27,
+      "tau_h": 0.3254
+    },
+    "Trento only": {
+      "q_sam": 0.3357355173962321,
+      "q_h": 0.7265359365310181,
+      "tau_sam": 0.2771,
+      "tau_h": 0.7423
+    },
+    "MUUFL only": {
+      "q_sam": 0.5951663620947959,
+      "q_h": 0.9854793302711513,
+      "tau_sam": 0.4017,
+      "tau_h": 2.7959
+    },
+    "Trento + MUUFL mean": {
+      "q_sam": 0.465450939745514,
+      "q_h": 0.8560076334010847,
+      "tau_sam": 0.3335,
+      "tau_h": 1.3907
+    }
+  },
+  "threshold_pairs_on_released": {
+    "released calibration (this transfer)": {
+      "T_sam": 0.3105,
+      "T_h": 0.726,
+      "q_sam": 0.41623927527201265,
+      "q_h": 0.7186406557062742,
+      "q_joint": 0.2515697646551311,
+      "candidates_per_class": {
+        "1": 6783,
+        "2": 3796,
+        "3": 854,
+        "4": 8123,
+        "5": 7145,
+        "6": 576,
+        "7": 2771
+      },
+      "unique_candidates": 25560,
+      "multi_claimed_candidates": 4258
+    },
+    "pixel-protocol calibration (superseded for this protocol)": {
+      "T_sam": 0.3057,
+      "T_h": 0.4603,
+      "q_sam": 0.40533480324018595,
+      "q_h": 0.5593035517423189,
+      "q_joint": 0.18410583329339023,
+      "candidates_per_class": {
+        "1": 4412,
+        "2": 3148,
+        "3": 691,
+        "4": 5484,
+        "5": 5995,
+        "6": 393,
+        "7": 1964
+      },
+      "unique_candidates": 19474,
+      "multi_claimed_candidates": 2603
+    }
+  },
+  "h_range_check": {
+    "all_valid": 4.89005708694458,
+    "valid_non_test": 4.89005708694458,
+    "identical": true
+  },
+  "used_by": "run_dataset_expansion.py / expansion_lib.py pass these values to main_epg.py with --epg-t-sam / --epg-t-h for every released-protocol job and record them in each manifest; config_epg.py keeps the pixel-protocol values"
+}

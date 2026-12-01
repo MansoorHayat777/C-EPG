@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "MUUFL",
+    "method": "independent",
+    "selector_time_ms": 23.3,
+    "std_time_ms": 1.5,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.0,
+    "individual_times_ms": [
+      22.0,
+      22.4,
+      22.1,
+      21.7,
+      22.7,
+      24.1,
+      26.9,
+      23.9,
+      22.8,
+      24.0
+    ]
+  },
+  {
+    "dataset": "MUUFL",
+    "method": "pre_admission_competitive",
+    "selector_time_ms": 36.1,
+    "std_time_ms": 4.8,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.55,
+    "individual_times_ms": [
+      37.7,
+      32.3,
+      36.0,
+      32.9,
+      34.7,
+      46.9,
+      30.1,
+      42.1,
+      31.9,
+      36.2
+    ]
+  },
+  {
+    "dataset": "MUUFL",
+    "method": "post_admission_min_score",
+    "selector_time_ms": 23.6,
+    "std_time_ms": 2.7,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.02,
+    "individual_times_ms": [
+      30.2,
+      21.1,
+      22.7,
+      20.9,
+      22.2,
+      24.1,
+      21.8,
+      26.1,
+      22.3,
+      24.7
+    ]
+  },
+  {
+    "dataset": "Trento",
+    "method": "independent",
+    "selector_time_ms": 5.0,
+    "std_time_ms": 0.8,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.0,
+    "individual_times_ms": [
+      5.2,
+      5.1,
+      4.1,
+      4.6,
+      6.6,
+      5.5,
+      5.8,
+      4.2,
+      4.8,
+      4.1
+    ]
+  },
+  {
+    "dataset": "Trento",
+    "method": "pre_admission_competitive",
+    "selector_time_ms": 6.6,
+    "std_time_ms": 1.0,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.33,
+    "individual_times_ms": [
+      7.0,
+      6.7,
+      5.0,
+      6.0,
+      6.6,
+      7.1,
+      6.8,
+      5.5,
+      9.1,
+      6.4
+    ]
+  },
+  {
+    "dataset": "Trento",
+    "method": "post_admission_min_score",
+    "selector_time_ms": 5.1,
+    "std_time_ms": 0.8,
+    "n_measurements": 10,
+    "ratio_vs_independent": 1.03,
+    "individual_times_ms": [
+      5.6,
+      5.3,
+      4.0,
+      4.6,
+      7.2,
+      5.5,
+      5.4,
+      4.6,
+      4.6,
+      4.5
+    ]
+  }
+]

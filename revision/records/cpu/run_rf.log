@@ -1,0 +1,21 @@
+[10:36:31] MUUFL split 42: {'n_pairs': 38587, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'MUUFL', 'split': 42}
+[10:40:11] MUUFL split 42 done in 220s
+[10:40:11] MUUFL split 123: {'n_pairs': 38314, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'MUUFL', 'split': 123}
+[10:43:43] MUUFL split 123 done in 212s
+[10:43:43] MUUFL split 2021: {'n_pairs': 39590, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'MUUFL', 'split': 2021}
+[10:47:35] MUUFL split 2021 done in 232s
+[10:47:35] MUUFL split 3407: {'n_pairs': 38452, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'MUUFL', 'split': 3407}
+[10:51:50] MUUFL split 3407 done in 255s
+[10:51:50] MUUFL split 9999: {'n_pairs': 41479, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'MUUFL', 'split': 9999}
+[10:55:48] MUUFL split 9999 done in 238s
+[10:55:49] Trento split 42: {'n_pairs': 10922, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'Trento', 'split': 42}
+[10:57:57] Trento split 42 done in 129s
+[10:57:57] Trento split 123: {'n_pairs': 10643, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'Trento', 'split': 123}
+[11:00:11] Trento split 123 done in 134s
+[11:00:11] Trento split 2021: {'n_pairs': 8439, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'Trento', 'split': 2021}
+[11:00:50] Trento split 2021 done in 39s
+[11:00:51] Trento split 3407: {'n_pairs': 9869, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'Trento', 'split': 3407}
+[11:02:24] Trento split 3407 done in 94s
+[11:02:24] Trento split 9999: {'n_pairs': 8566, 'max_abs_score_diff': 0.0, 'bitwise_equal': True, 'dataset': 'Trento', 'split': 9999}
+[11:03:52] Trento split 9999 done in 88s
+[11:03:52] all done

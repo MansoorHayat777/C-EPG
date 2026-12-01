@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "class_ids": [
+      21,
+      11,
+      3,
+      157,
+      5,
+      83,
+      28,
+      59
+    ],
+    "n_classes": 8,
+    "label_disjoint": true,
+    "scene_disjoint": true,
+    "selected_class_rule": "top original label frequency on training scenes only",
+    "normalization_sha": "9de049e0d4fe102537a41f96e5614edc1f9e94655a9c060c11c0f1fa9920f720"
+  },
+  "configuration": {
+    "project": "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main",
+    "dataset": "NYUv2_RGBD",
+    "validate_only": false,
+    "cpu": false,
+    "shots": 5,
+    "candidates": 30000,
+    "eval_pixels": 8000,
+    "nyu_grid": 18,
+    "nyu_classes": 8,
+    "warmup_epochs": 100,
+    "ssl_epochs": 200,
+    "steps_per_epoch": 12,
+    "refresh_interval": 20,
+    "lr": 0.001,
+    "batch_l": 64,
+    "batch_u": 128,
+    "lambda_u": 0.75,
+    "min_teacher_agreement": 0.05,
+    "claim_quantile": 0.68,
+    "prob_floor": 0.025,
+    "min_claims": 100,
+    "rho": 0.1,
+    "fixmatch_threshold": 0.85,
+    "splits": [
+      42,
+      123,
+      2021,
+      3407,
+      9999
+    ],
+    "model_seeds": [
+      2026,
+      1337,
+      3407
+    ],
+    "methods": [
+      "strict_removal_only"
+    ]
+  },
+  "support_sha": "e5cde8fc2049b8230fa1c50a9c22f862d37ef13ddca09e75cb5082bfab306b79",
+  "candidate_sha": "2c2b12e3f4011d6e198c34115878db9860382dbb7de5965981cfc8fc313171b0",
+  "eval_sha": "b2da5f28d0347a19fa86d2aa8e177c5d0ab5708c97ec318e26e0984f5249b980",
+  "support_labels_sha": "cbe1ae4a84e5f98b09fe0efcbf8dfb1136a779766c55377b3cd7bb2e158cb6a5",
+  "statement": "Test labels never enter pseudo-label selection or model fitting. Model warm-up is shared per split/seed across policies."
+}

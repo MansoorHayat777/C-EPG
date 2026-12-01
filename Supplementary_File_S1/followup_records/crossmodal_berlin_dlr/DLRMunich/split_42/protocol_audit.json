@@ -1,0 +1,133 @@
+{
+  "protocol": "Cross-modal two-stream neural adaptation v1; not official PGPL/S2ENet",
+  "meta": {
+    "dataset": "DLRMunich",
+    "modality_a": "Sentinel-2 multispectral",
+    "modality_b": "Sentinel-1 SAR",
+    "source": "DLR MSLCC",
+    "test": "fixed right-side spatial holdout",
+    "label_disjoint": true,
+    "patch_spatially_disjoint": true
+  },
+  "split_seed": 42,
+  "model_seeds": [
+    2026,
+    1337,
+    3407
+  ],
+  "classes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "support_sha256": "4d77765ad6ff49db58cec119af7dee0c33c30a6f06cb80ce78093a1d078e5d90",
+  "candidate_sha256": "f506ec3d6a31da2fdd9ff1c16c6932d556d8e725ec8c2f6d2d88a2700b3250d6",
+  "eval_sha256": "a3c33995eea6e05c47842d897ab850ac157764ccefe27b49b562f163df7a9625",
+  "normalization": {
+    "xmean_sha256": "2ebd2e562a40a42f2338e4a3d2fe8b1e0e29a6f197556b4d4aec3f6d27dac61d",
+    "xstd_sha256": "eea97e14cb9da9fc1ee2f13c1558fd0d42a13b967d3a083e2ac471d605ae57db",
+    "zmean_sha256": "f753af00f5165e514efae0dd7afcebe2fea7b7f4f719cca4d3cf95929cd03226",
+    "zstd_sha256": "dd1ef3abce0d3b65e73dbc0351cdc323143db8279c9e60ea1782c143c2625d51"
+  },
+  "diagnostics": {
+    "candidate_n": 30000,
+    "claimed_n": 19855,
+    "multi_claim_n": 4690,
+    "overlap_fraction": 0.2362125409216822,
+    "sam_thresholds": [
+      0.3859052360057831,
+      0.8795950412750244,
+      0.77763831615448,
+      1.316345453262329
+    ],
+    "radar_thresholds": [
+      0.13396963477134705,
+      0.14886513352394104,
+      0.2193301022052765,
+      1.637324333190918
+    ],
+    "audits": {
+      "competitive": {
+        "n_pseudo": 1987,
+        "per_class": [
+          491,
+          644,
+          478,
+          374
+        ],
+        "pool_sha256": "31dfcbb51f9e798d1c31a511a581a2538904a20ce8173a9e5a3861e0d54d2b6a"
+      },
+      "independent": {
+        "n_pseudo": 2473,
+        "per_class": [
+          641,
+          684,
+          641,
+          507
+        ],
+        "pool_sha256": "2955f6268c74a567f82d447f5e2e3722e3e7cbbd705c36510c988e7bcd153e86"
+      },
+      "post_admission": {
+        "n_pseudo": 2473,
+        "per_class": [
+          641,
+          684,
+          641,
+          507
+        ],
+        "pool_sha256": "2955f6268c74a567f82d447f5e2e3722e3e7cbbd705c36510c988e7bcd153e86"
+      },
+      "uncontested_first": {
+        "n_pseudo": 1987,
+        "per_class": [
+          491,
+          644,
+          478,
+          374
+        ],
+        "pool_sha256": "ca24dd49f1d7f01e137cd78c2720267c87cce35f429f6825692ddda3cf9d027c"
+      }
+    }
+  },
+  "configuration": {
+    "project": "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main",
+    "dataset": "DLRMunich",
+    "validate_only": false,
+    "cpu": false,
+    "shots": 5,
+    "candidates": 30000,
+    "eval_pixels": 8000,
+    "rho": 0.1,
+    "sam_quantile": 0.45,
+    "sar_quantile": 0.45,
+    "radar_weight": 0.04,
+    "min_claims": 100,
+    "warmup_epochs": 100,
+    "expansion_epochs": 200,
+    "finetune_epochs": 10,
+    "refinement_interval": 15,
+    "refinement_batch": 300,
+    "refinement_confidence": 0.9,
+    "lr": 0.001,
+    "batch_size": 256,
+    "methods": [
+      "independent",
+      "post_admission",
+      "competitive",
+      "uncontested_first"
+    ],
+    "splits": [
+      42,
+      123,
+      2021,
+      3407,
+      9999
+    ],
+    "model_seeds": [
+      2026,
+      1337,
+      3407
+    ]
+  }
+}

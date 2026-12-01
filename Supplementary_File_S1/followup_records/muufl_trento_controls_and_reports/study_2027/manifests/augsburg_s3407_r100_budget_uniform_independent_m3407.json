@@ -1,0 +1,75 @@
+{
+  "command": [
+    "<WORKSPACE>\\miniconda3\\python.exe",
+    "-u",
+    "main_epg.py",
+    "--dataset",
+    "Augsburg",
+    "--patch-size",
+    "9",
+    "--strict-inductive",
+    "--seeds-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\protocols\\Augsburg-Inductive-v1\\split_3407\\seeds_augsburg.json",
+    "--random-seed",
+    "3407",
+    "--experiment",
+    "augsburg_s3407_r100_budget_uniform_independent_m3407",
+    "--study-run",
+    "--epg-selector",
+    "class_count_matched_independent",
+    "--epg-topk",
+    "0.1",
+    "--epg-candidate-cache-in",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_3407\\rho_0.100\\candidate_scores.npz",
+    "--skip-visualization",
+    "--epg-class-counts-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_3407\\rho_0.100\\budget_uniform_counts.npz"
+  ],
+  "source_commit": "14234287c09967228d415b27dd9a8b93eba9a267",
+  "source_hashes": {
+    "main_epg.py": "aca1ea147d4526a526921731145e1e0e4e8cebb6487bf16cf27338ee1a59a127",
+    "epg_module.py": "1a115a17b51b907e0b79670543f298478b679469d6886acb3c4b2e17169d8a7d",
+    "dataset_epg.py": "40c15e6048acbcfa84f7e609601b25ea61ebed24dc428086fada88a7473abf50",
+    "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+    "S2Enet.py": "97734a31b2d42f23b1e52e1009a9b516126842105852b34b0c4d35b5631b6a56",
+    "config_epg.py": "2d0d88f821dfde85b1fc260e29336113f921dcbffa423f94f94526e150b5b343",
+    "study_2027/selectors/common.py": "ab4fa98a0402598076ac36107e18572d3a8032a5e2d9886734718d14bd0f677e",
+    "test.py": "0325db74b7b26da8511a151a34c247085710f5eb749210ca2e3652810af7f20d"
+  },
+  "protocol_hashes": {
+    "support_mask.mat": "91b2e07d6a0e33865ddce9628d3cc7571e711abf0f229af0243a62293c874881",
+    "test_mask.mat": "056330bca34e482505fff591e8f076c74e4eb507f7aa2def9acd1e2e384d4532",
+    "seeds_augsburg.json": "d9e9cd538e5666f68654bb2e59e6a6ea84eb4a374f4b06d0f5725236bc6d869a"
+  },
+  "candidate_cache_sha256": "f91cef9401552f273a513371988f64604478f21e6583ceda358ff88a96a036ea",
+  "epg_thresholds": {
+    "T_sam": 0.3057,
+    "T_h": 0.4603,
+    "source": "config_epg.py EPG_CONFIG_OVERRIDES['Augsburg'] (= study_2027/tables/extensions/augsburg_threshold_calibration.json)",
+    "via": "config_epg.py"
+  },
+  "class_counts_file_sha256": "65f1e1d5cf384d7fc70b635f511c7d34b5c5981399c0d6d9bfedf4749ace5a88",
+  "config_hash": "8fe261a3a7c41f98ffce2b90cbac75c3fb2bc4096ad13181eea4bbaabeb386b0",
+  "status": "VALIDATED",
+  "started_utc": "2026-11-09T17:33:07.351727+00:00",
+  "finished_utc": "2026-11-09T17:38:00.782579+00:00",
+  "exit_code": 0,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "environment": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.4.3",
+    "cuda": "12.8"
+  },
+  "stdout_log": "study_2027\\logs\\augsburg_s3407_r100_budget_uniform_independent_m3407.stdout.log",
+  "stderr_log": "study_2027\\logs\\augsburg_s3407_r100_budget_uniform_independent_m3407.stderr.log",
+  "output_dir": "study_2027\\results\\experiments\\augsburg_s3407_r100_budget_uniform_independent_m3407\\Augsburg",
+  "protocol": "Augsburg-Inductive-v1",
+  "validation": "summary and selected pool validated",
+  "checkpoints": [
+    "study_2027\\models\\experiments\\augsburg_s3407_r100_budget_uniform_independent_m3407\\Augsburg\\Augsburg.pt",
+    "study_2027\\models\\experiments\\augsburg_s3407_r100_budget_uniform_independent_m3407\\Augsburg\\Augsburg_epg_active.pt",
+    "study_2027\\models\\experiments\\augsburg_s3407_r100_budget_uniform_independent_m3407\\Augsburg\\Augsburg_epg_final.pt",
+    "study_2027\\models\\experiments\\augsburg_s3407_r100_budget_uniform_independent_m3407\\Augsburg\\Augsburg_epg_warmup.pt"
+  ]
+}
