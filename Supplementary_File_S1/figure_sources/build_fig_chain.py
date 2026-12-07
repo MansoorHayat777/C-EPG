@@ -68,7 +68,7 @@ card(1, 1, 5, 'Initial-pool change', 'EMPIRICAL', [
     ('Removed correct: 52%' + S + '24%', ink, False),
     ('Retained correct: 74%' + S + '99%', ink, False),
     ('Relabeled: 1.0%' + S + '0%', ink, False),
-    ('Purity gain: +7.1' + S + '+2.5 pp', blue, True)])
+    ('Purity gain: +7.0' + S + '+2.5 pp', blue, True)])
 card(2, 1, 6, 'Downstream OA', 'EMPIRICAL', [
     ('Competitive − independent', ink, False),
     ('MUUFL +4.60 pp (5/5 splits)', blue, True),
