@@ -1,0 +1,27 @@
+============================================================
+Current Configuration
+============================================================
+
+Dataset: MUUFL
+  HSI channels: 64
+  LiDAR channels: 2
+  Classes: 11
+
+EPG parameters:
+  T_sam: 0.240 rad (13.8 deg)
+  T_h: 2.00
+  Top-K per class: 0.1
+  Seeds file: seeds_muufl.json
+
+Training parameters:
+  Patch size: 9
+  Batch size: 32
+  Warm-up epochs (Stage 1): 100
+  CPST epochs (Stage 2): 200
+  Refinement epochs (Stage 3): 10
+  Total epochs: 310
+============================================================
+
+Dry run: configuration is valid; no data was loaded or modified.
+Experiment outputs: study_2027\results\experiments\final_profile_competitive_20261110_091718\MUUFL
+

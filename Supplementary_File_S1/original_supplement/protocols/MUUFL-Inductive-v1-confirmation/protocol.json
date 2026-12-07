@@ -1,0 +1,391 @@
+{
+  "protocol": "MUUFL-Inductive-v1-confirmation",
+  "description": "Five fixed pixel-stratified splits. Eighty percent of each class forms the label-hidden support domain; two labelled seeds per class are exposed. The remaining twenty percent is a held-out test domain.",
+  "source_gt": "data\\MUUFL\\gt.mat",
+  "support_fraction": 0.8,
+  "shots_per_class": 2,
+  "split_seeds": [
+    31415,
+    27182,
+    16180,
+    57721,
+    86753
+  ],
+  "splits": [
+    {
+      "directory": "protocols\\MUUFL-Inductive-v1-confirmation\\split_31415",
+      "protocol": "MUUFL-Inductive-v1-confirmation",
+      "split_seed": 31415,
+      "class_counts": {
+        "1": {
+          "total": 23246,
+          "support": 18597,
+          "test": 4649,
+          "seeds": 2
+        },
+        "2": {
+          "total": 4270,
+          "support": 3416,
+          "test": 854,
+          "seeds": 2
+        },
+        "3": {
+          "total": 6882,
+          "support": 5506,
+          "test": 1376,
+          "seeds": 2
+        },
+        "4": {
+          "total": 1826,
+          "support": 1461,
+          "test": 365,
+          "seeds": 2
+        },
+        "5": {
+          "total": 6687,
+          "support": 5350,
+          "test": 1337,
+          "seeds": 2
+        },
+        "6": {
+          "total": 466,
+          "support": 373,
+          "test": 93,
+          "seeds": 2
+        },
+        "7": {
+          "total": 2233,
+          "support": 1786,
+          "test": 447,
+          "seeds": 2
+        },
+        "8": {
+          "total": 6240,
+          "support": 4992,
+          "test": 1248,
+          "seeds": 2
+        },
+        "9": {
+          "total": 1385,
+          "support": 1108,
+          "test": 277,
+          "seeds": 2
+        },
+        "10": {
+          "total": 183,
+          "support": 146,
+          "test": 37,
+          "seeds": 2
+        },
+        "11": {
+          "total": 269,
+          "support": 215,
+          "test": 54,
+          "seeds": 2
+        }
+      },
+      "support_mask_sha256": "436334eea64d1447aa8c94167ebd9f534d63c77ddaf4e9d2916b2368cc7256f1",
+      "test_mask_sha256": "721068145f95381998dac7dae6339db64c565b6b56d26b11c0080fe9d1d57ba7"
+    },
+    {
+      "directory": "protocols\\MUUFL-Inductive-v1-confirmation\\split_27182",
+      "protocol": "MUUFL-Inductive-v1-confirmation",
+      "split_seed": 27182,
+      "class_counts": {
+        "1": {
+          "total": 23246,
+          "support": 18597,
+          "test": 4649,
+          "seeds": 2
+        },
+        "2": {
+          "total": 4270,
+          "support": 3416,
+          "test": 854,
+          "seeds": 2
+        },
+        "3": {
+          "total": 6882,
+          "support": 5506,
+          "test": 1376,
+          "seeds": 2
+        },
+        "4": {
+          "total": 1826,
+          "support": 1461,
+          "test": 365,
+          "seeds": 2
+        },
+        "5": {
+          "total": 6687,
+          "support": 5350,
+          "test": 1337,
+          "seeds": 2
+        },
+        "6": {
+          "total": 466,
+          "support": 373,
+          "test": 93,
+          "seeds": 2
+        },
+        "7": {
+          "total": 2233,
+          "support": 1786,
+          "test": 447,
+          "seeds": 2
+        },
+        "8": {
+          "total": 6240,
+          "support": 4992,
+          "test": 1248,
+          "seeds": 2
+        },
+        "9": {
+          "total": 1385,
+          "support": 1108,
+          "test": 277,
+          "seeds": 2
+        },
+        "10": {
+          "total": 183,
+          "support": 146,
+          "test": 37,
+          "seeds": 2
+        },
+        "11": {
+          "total": 269,
+          "support": 215,
+          "test": 54,
+          "seeds": 2
+        }
+      },
+      "support_mask_sha256": "6d222e5ee63313cdfa028c5ff5805d81ae1274ac861e1014f6f2ec829540fe66",
+      "test_mask_sha256": "55ed04fedc60a6eff8582dab1f0b20176b357ad605e4c41901a95ddf263ca440"
+    },
+    {
+      "directory": "protocols\\MUUFL-Inductive-v1-confirmation\\split_16180",
+      "protocol": "MUUFL-Inductive-v1-confirmation",
+      "split_seed": 16180,
+      "class_counts": {
+        "1": {
+          "total": 23246,
+          "support": 18597,
+          "test": 4649,
+          "seeds": 2
+        },
+        "2": {
+          "total": 4270,
+          "support": 3416,
+          "test": 854,
+          "seeds": 2
+        },
+        "3": {
+          "total": 6882,
+          "support": 5506,
+          "test": 1376,
+          "seeds": 2
+        },
+        "4": {
+          "total": 1826,
+          "support": 1461,
+          "test": 365,
+          "seeds": 2
+        },
+        "5": {
+          "total": 6687,
+          "support": 5350,
+          "test": 1337,
+          "seeds": 2
+        },
+        "6": {
+          "total": 466,
+          "support": 373,
+          "test": 93,
+          "seeds": 2
+        },
+        "7": {
+          "total": 2233,
+          "support": 1786,
+          "test": 447,
+          "seeds": 2
+        },
+        "8": {
+          "total": 6240,
+          "support": 4992,
+          "test": 1248,
+          "seeds": 2
+        },
+        "9": {
+          "total": 1385,
+          "support": 1108,
+          "test": 277,
+          "seeds": 2
+        },
+        "10": {
+          "total": 183,
+          "support": 146,
+          "test": 37,
+          "seeds": 2
+        },
+        "11": {
+          "total": 269,
+          "support": 215,
+          "test": 54,
+          "seeds": 2
+        }
+      },
+      "support_mask_sha256": "026efc63d26da04953647206514ef55bef3e5105cd9be78aaa06caf0df668920",
+      "test_mask_sha256": "9146a4df9a4e30f9b76bd7cdad4aba63f5509220a4c73ca2e0c931e0094eb838"
+    },
+    {
+      "directory": "protocols\\MUUFL-Inductive-v1-confirmation\\split_57721",
+      "protocol": "MUUFL-Inductive-v1-confirmation",
+      "split_seed": 57721,
+      "class_counts": {
+        "1": {
+          "total": 23246,
+          "support": 18597,
+          "test": 4649,
+          "seeds": 2
+        },
+        "2": {
+          "total": 4270,
+          "support": 3416,
+          "test": 854,
+          "seeds": 2
+        },
+        "3": {
+          "total": 6882,
+          "support": 5506,
+          "test": 1376,
+          "seeds": 2
+        },
+        "4": {
+          "total": 1826,
+          "support": 1461,
+          "test": 365,
+          "seeds": 2
+        },
+        "5": {
+          "total": 6687,
+          "support": 5350,
+          "test": 1337,
+          "seeds": 2
+        },
+        "6": {
+          "total": 466,
+          "support": 373,
+          "test": 93,
+          "seeds": 2
+        },
+        "7": {
+          "total": 2233,
+          "support": 1786,
+          "test": 447,
+          "seeds": 2
+        },
+        "8": {
+          "total": 6240,
+          "support": 4992,
+          "test": 1248,
+          "seeds": 2
+        },
+        "9": {
+          "total": 1385,
+          "support": 1108,
+          "test": 277,
+          "seeds": 2
+        },
+        "10": {
+          "total": 183,
+          "support": 146,
+          "test": 37,
+          "seeds": 2
+        },
+        "11": {
+          "total": 269,
+          "support": 215,
+          "test": 54,
+          "seeds": 2
+        }
+      },
+      "support_mask_sha256": "7349282c117c94bd3bfd904df8070e60dbb0e3f9c0d3dc876d3b3aa5b22b8d25",
+      "test_mask_sha256": "2ad14d7dfb6aa8eac22fe2bc9bcecfa74a907ae9a0017659735a0da6f9c8e8d3"
+    },
+    {
+      "directory": "protocols\\MUUFL-Inductive-v1-confirmation\\split_86753",
+      "protocol": "MUUFL-Inductive-v1-confirmation",
+      "split_seed": 86753,
+      "class_counts": {
+        "1": {
+          "total": 23246,
+          "support": 18597,
+          "test": 4649,
+          "seeds": 2
+        },
+        "2": {
+          "total": 4270,
+          "support": 3416,
+          "test": 854,
+          "seeds": 2
+        },
+        "3": {
+          "total": 6882,
+          "support": 5506,
+          "test": 1376,
+          "seeds": 2
+        },
+        "4": {
+          "total": 1826,
+          "support": 1461,
+          "test": 365,
+          "seeds": 2
+        },
+        "5": {
+          "total": 6687,
+          "support": 5350,
+          "test": 1337,
+          "seeds": 2
+        },
+        "6": {
+          "total": 466,
+          "support": 373,
+          "test": 93,
+          "seeds": 2
+        },
+        "7": {
+          "total": 2233,
+          "support": 1786,
+          "test": 447,
+          "seeds": 2
+        },
+        "8": {
+          "total": 6240,
+          "support": 4992,
+          "test": 1248,
+          "seeds": 2
+        },
+        "9": {
+          "total": 1385,
+          "support": 1108,
+          "test": 277,
+          "seeds": 2
+        },
+        "10": {
+          "total": 183,
+          "support": 146,
+          "test": 37,
+          "seeds": 2
+        },
+        "11": {
+          "total": 269,
+          "support": 215,
+          "test": 54,
+          "seeds": 2
+        }
+      },
+      "support_mask_sha256": "1fbeb92e03fac65f36f4c38a197c04df2aff15c5a9b584c8da372182ed12fd93",
+      "test_mask_sha256": "dcd8fc6df172fbcce3ce6f5b1243aebdb01f36c2e268a4a207560444fc79a348"
+    }
+  ]
+}

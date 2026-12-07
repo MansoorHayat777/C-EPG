@@ -1,0 +1,57 @@
+[
+  {
+    "phase": "warmup",
+    "epoch": 20,
+    "loss": 0.04405536130070686
+  },
+  {
+    "phase": "warmup",
+    "epoch": 40,
+    "loss": 0.020341357216238976
+  },
+  {
+    "phase": "warmup",
+    "epoch": 60,
+    "loss": 0.01168112363666296
+  },
+  {
+    "phase": "warmup",
+    "epoch": 80,
+    "loss": 0.003128922311589122
+  },
+  {
+    "phase": "warmup",
+    "epoch": 100,
+    "loss": 0.0510241761803627
+  },
+  {
+    "phase": "expansion",
+    "epoch": 40,
+    "loss": 0.01620570383965969
+  },
+  {
+    "phase": "expansion",
+    "epoch": 80,
+    "loss": 0.013630539178848267
+  },
+  {
+    "phase": "expansion",
+    "epoch": 120,
+    "loss": 0.004118753131479025
+  },
+  {
+    "phase": "expansion",
+    "epoch": 160,
+    "loss": 0.03493533656001091
+  },
+  {
+    "phase": "expansion",
+    "epoch": 200,
+    "loss": 0.007704166695475578
+  },
+  {
+    "phase": "fine_tune",
+    "epoch": 10,
+    "loss": 0.003155788639560342
+  }
+]

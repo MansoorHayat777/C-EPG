@@ -1,0 +1,6 @@
+{
+  "n_checkpoints": 30,
+  "n_admission_collisions": 0,
+  "n_label_differences": 0,
+  "all_recorded_replayed": true
+}

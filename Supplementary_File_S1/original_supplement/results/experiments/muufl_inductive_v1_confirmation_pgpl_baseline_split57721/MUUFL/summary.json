@@ -1,0 +1,18 @@
+{
+  "experiment": "muufl_inductive_v1_confirmation_pgpl_baseline_split57721",
+  "dataset": "MUUFL",
+  "random_seed": 2026,
+  "mpsc": {
+    "enabled": false,
+    "weight": 0.05,
+    "cross_modal_weight": 1.0,
+    "temporal_prototype_weight": 0.25,
+    "mamba_state_weight": 0.0,
+    "prototype_momentum": 0.9
+  },
+  "oa": 0.6241035671044053,
+  "aa": 0.6638921032188627,
+  "kappa": 0.5374397047984849,
+  "ece": 0.31942917595165476,
+  "brier": 0.6814972162246704
+}

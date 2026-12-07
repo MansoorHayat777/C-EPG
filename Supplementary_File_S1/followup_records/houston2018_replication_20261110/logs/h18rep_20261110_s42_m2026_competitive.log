@@ -1,0 +1,709 @@
+============================================================
+Current Configuration
+============================================================
+
+Dataset: Houston2018Pilot
+  HSI channels: 48
+  LiDAR channels: 1
+  Classes: 20
+
+EPG parameters:
+  T_sam: 0.150 rad (8.6 deg)
+  T_h: 0.30
+  Top-K per class: 0.1
+  Seeds file: study_2027/houston2018_pilot/seeds_s42.json
+
+Training parameters:
+  Patch size: 9
+  Batch size: 32
+  Warm-up epochs (Stage 1): 100
+  CPST epochs (Stage 2): 200
+  Refinement epochs (Stage 3): 10
+  Total epochs: 310
+============================================================
+
+Device: cpu
+
+
+============================================================
+Stage 0: Data Loading and Preparation
+============================================================
+Loading data...
+HSI shape: (1202, 4768, 48)
+LiDAR shape: (1202, 4768, 1)
+GT shape: (1202, 4768)
+Valid pixels: 28587
+Gold training samples (original TR): 18750
+
+Computing normalization statistics...
+Normalization domain: non-test pixels only (strict inductive mode)
+Computing HSI normalization statistics...
+Computing LiDAR normalization statistics...
+Normalization statistics saved to: results\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\normalization_stats.json
+  - HSI bands: 48
+  - Valid pixels: 18750
+  - LiDAR range: [-21.12, 10.29]
+Applying z-score normalization...
+Normalization complete
+Test samples: 9837
+
+============================================================
+Stage 1: Build the Initial Training Pool with EPG
+============================================================
+Loading seed file: <WORKSPACE>\Downloads\Houston2018_Isolated_Workspace\study_2027\houston2018_pilot\seeds_s42.json
+Gold samples (seeds only): 40
+  class_1: 2
+  class_2: 2
+  class_3: 2
+  class_4: 2
+  class_5: 2
+  class_6: 2
+  class_7: 2
+  class_8: 2
+  class_9: 2
+  class_10: 2
+  class_11: 2
+  class_12: 2
+  class_13: 2
+  class_14: 2
+  class_15: 2
+  class_16: 2
+  class_17: 2
+  class_18: 2
+  class_19: 2
+  class_20: 2
+Gold labeled pixels: 40
+
+========== EPG Sample Selection ==========
+Parameters: T_sam=0.150 rad (8.6 deg), T_h=0.30 sigma, lambda_epg=0.040
+Top-K per class: 10.0% of candidates
+
+Building normalized EPG vectors...
+Valid pixels: 28587, LiDAR range norm: 5.9836
+Selection mode: competitive unique class assignment
+  Constraint counts -> SAM: 1533, height: 22215, both: 1531
+
+class_1 (class 1): 1034 eligible candidates; admission deferred
+  Constraint counts -> SAM: 1599, height: 22124, both: 1596
+
+class_2 (class 2): 1069 eligible candidates; admission deferred
+  Constraint counts -> SAM: 2497, height: 2031, both: 1489
+
+class_3 (class 3): 990 eligible candidates; admission deferred
+  Constraint counts -> SAM: 435, height: 22146, both: 423
+
+class_4 (class 4): 279 eligible candidates; admission deferred
+  Constraint counts -> SAM: 434, height: 22109, both: 423
+
+class_5 (class 5): 278 eligible candidates; admission deferred
+  Constraint counts -> SAM: 958, height: 24286, both: 955
+
+class_6 (class 6): 629 eligible candidates; admission deferred
+  Constraint counts -> SAM: 570, height: 21741, both: 549
+
+class_7 (class 7): 259 eligible candidates; admission deferred
+  Constraint counts -> SAM: 4010, height: 1705, both: 754
+
+class_8 (class 8): 496 eligible candidates; admission deferred
+  Constraint counts -> SAM: 12, height: 23002, both: 8
+
+class_9 (class 9): 4 eligible candidates; admission deferred
+  Constraint counts -> SAM: 2863, height: 22161, both: 1457
+
+class_10 (class 10): 957 eligible candidates; admission deferred
+  Constraint counts -> SAM: 1902, height: 22175, both: 1294
+
+class_11 (class 11): 827 eligible candidates; admission deferred
+  Constraint counts -> SAM: 1097, height: 22081, both: 948
+
+class_12 (class 12): 532 eligible candidates; admission deferred
+  Constraint counts -> SAM: 528, height: 22141, both: 503
+
+class_13 (class 13): 335 eligible candidates; admission deferred
+  Constraint counts -> SAM: 322, height: 22193, both: 205
+
+class_14 (class 14): 133 eligible candidates; admission deferred
+  Constraint counts -> SAM: 444, height: 22121, both: 434
+
+class_15 (class 15): 290 eligible candidates; admission deferred
+  Constraint counts -> SAM: 2800, height: 22102, both: 1905
+
+class_16 (class 16): 1252 eligible candidates; admission deferred
+  Constraint counts -> SAM: 1308, height: 22137, both: 1255
+
+class_17 (class 17): 681 eligible candidates; admission deferred
+  Constraint counts -> SAM: 1775, height: 22107, both: 1381
+
+class_18 (class 18): 929 eligible candidates; admission deferred
+  Constraint counts -> SAM: 3169, height: 22123, both: 2049
+
+class_19 (class 19): 1339 eligible candidates; admission deferred
+  Constraint counts -> SAM: 379, height: 364, both: 159
+
+class_20 (class 20): 105 eligible candidates; admission deferred
+
+class_1: 740 uniquely assigned, 74 selected
+
+class_2: 776 uniquely assigned, 78 selected
+
+class_3: 990 uniquely assigned, 99 selected
+
+class_4: 248 uniquely assigned, 25 selected
+
+class_5: 235 uniquely assigned, 24 selected
+
+class_6: 580 uniquely assigned, 58 selected
+
+class_7: 259 uniquely assigned, 26 selected
+
+class_8: 494 uniquely assigned, 50 selected
+
+class_9: 4 uniquely assigned, 1 selected
+
+class_10: 407 uniquely assigned, 41 selected
+
+class_11: 98 uniquely assigned, 10 selected
+
+class_12: 264 uniquely assigned, 27 selected
+
+class_13: 314 uniquely assigned, 32 selected
+
+class_14: 133 uniquely assigned, 14 selected
+
+class_15: 290 uniquely assigned, 29 selected
+
+class_16: 435 uniquely assigned, 44 selected
+
+class_17: 497 uniquely assigned, 50 selected
+
+class_18: 338 uniquely assigned, 34 selected
+
+class_19: 507 uniquely assigned, 51 selected
+
+class_20: 105 uniquely assigned, 11 selected
+
+========== EPG Selection Complete ==========
+Gold samples: 40
+Selected EPG samples: 778
+Total training-pool samples: 818
+Preparation-pool samples: 17932
+
+============================================================
+Stage 1: EPG Warm-up
+============================================================
+Training samples: 818
+Epochs: 100
+Batch size: 32
+Learning rate: 0.001
+Epoch [1/100] Loss: 2.385790 | Acc: 0.3161 | Time: 0.34s | LR: 0.001000
+  *** Saved best model (loss=2.385790) ***
+Epoch [2/100] Loss: 1.739386 | Acc: 0.5541 | Time: 0.26s | LR: 0.000999
+  *** Saved best model (loss=1.739386) ***
+Epoch [3/100] Loss: 1.359509 | Acc: 0.7103 | Time: 0.28s | LR: 0.000998
+  *** Saved best model (loss=1.359509) ***
+Epoch [4/100] Loss: 1.093226 | Acc: 0.7993 | Time: 0.32s | LR: 0.000996
+  *** Saved best model (loss=1.093226) ***
+Epoch [5/100] Loss: 0.908617 | Acc: 0.8125 | Time: 0.27s | LR: 0.000994
+  *** Saved best model (loss=0.908617) ***
+Epoch [6/100] Loss: 0.777524 | Acc: 0.8341 | Time: 0.37s | LR: 0.000991
+  *** Saved best model (loss=0.777524) ***
+Epoch [7/100] Loss: 0.676460 | Acc: 0.8606 | Time: 0.34s | LR: 0.000988
+  *** Saved best model (loss=0.676460) ***
+Epoch [8/100] Loss: 0.616374 | Acc: 0.8798 | Time: 0.28s | LR: 0.000984
+  *** Saved best model (loss=0.616374) ***
+Epoch [9/100] Loss: 0.523349 | Acc: 0.8906 | Time: 0.32s | LR: 0.000980
+  *** Saved best model (loss=0.523349) ***
+Epoch [10/100] Loss: 0.507644 | Acc: 0.8846 | Time: 0.74s | LR: 0.000976
+  *** Saved best model (loss=0.507644) ***
+Epoch [11/100] Loss: 0.445081 | Acc: 0.8918 | Time: 0.25s | LR: 0.000970
+  *** Saved best model (loss=0.445081) ***
+Epoch [12/100] Loss: 0.430543 | Acc: 0.8978 | Time: 0.28s | LR: 0.000965
+  *** Saved best model (loss=0.430543) ***
+Epoch [13/100] Loss: 0.367210 | Acc: 0.9135 | Time: 0.28s | LR: 0.000959
+  *** Saved best model (loss=0.367210) ***
+Epoch [14/100] Loss: 0.394410 | Acc: 0.9002 | Time: 0.27s | LR: 0.000952
+Epoch [15/100] Loss: 0.325923 | Acc: 0.9291 | Time: 0.24s | LR: 0.000946
+  *** Saved best model (loss=0.325923) ***
+Epoch [16/100] Loss: 0.325534 | Acc: 0.9195 | Time: 0.30s | LR: 0.000938
+  *** Saved best model (loss=0.325534) ***
+Epoch [17/100] Loss: 0.313962 | Acc: 0.9279 | Time: 0.29s | LR: 0.000930
+  *** Saved best model (loss=0.313962) ***
+Epoch [18/100] Loss: 0.247694 | Acc: 0.9459 | Time: 0.26s | LR: 0.000922
+  *** Saved best model (loss=0.247694) ***
+Epoch [19/100] Loss: 0.262282 | Acc: 0.9351 | Time: 0.24s | LR: 0.000914
+Epoch [20/100] Loss: 0.321895 | Acc: 0.9111 | Time: 0.67s | LR: 0.000905
+Epoch [21/100] Loss: 0.392968 | Acc: 0.8834 | Time: 0.24s | LR: 0.000895
+Epoch [22/100] Loss: 0.277024 | Acc: 0.9243 | Time: 0.31s | LR: 0.000885
+Epoch [23/100] Loss: 0.286749 | Acc: 0.9135 | Time: 0.25s | LR: 0.000875
+Epoch [24/100] Loss: 0.209003 | Acc: 0.9435 | Time: 0.27s | LR: 0.000864
+  *** Saved best model (loss=0.209003) ***
+Epoch [25/100] Loss: 0.254278 | Acc: 0.9207 | Time: 0.25s | LR: 0.000854
+Epoch [26/100] Loss: 0.215883 | Acc: 0.9423 | Time: 0.32s | LR: 0.000842
+Epoch [27/100] Loss: 0.207018 | Acc: 0.9447 | Time: 0.24s | LR: 0.000831
+  *** Saved best model (loss=0.207018) ***
+Epoch [28/100] Loss: 0.223432 | Acc: 0.9363 | Time: 0.26s | LR: 0.000819
+Epoch [29/100] Loss: 0.192418 | Acc: 0.9531 | Time: 0.24s | LR: 0.000806
+  *** Saved best model (loss=0.192418) ***
+Epoch [30/100] Loss: 0.169641 | Acc: 0.9555 | Time: 0.33s | LR: 0.000794
+  *** Saved best model (loss=0.169641) ***
+Epoch [31/100] Loss: 0.171622 | Acc: 0.9555 | Time: 0.28s | LR: 0.000781
+Epoch [32/100] Loss: 0.195672 | Acc: 0.9447 | Time: 0.24s | LR: 0.000768
+Epoch [33/100] Loss: 0.186716 | Acc: 0.9531 | Time: 0.34s | LR: 0.000755
+Epoch [34/100] Loss: 0.177821 | Acc: 0.9507 | Time: 0.24s | LR: 0.000741
+Epoch [35/100] Loss: 0.146517 | Acc: 0.9591 | Time: 0.28s | LR: 0.000727
+  *** Saved best model (loss=0.146517) ***
+Epoch [36/100] Loss: 0.165626 | Acc: 0.9567 | Time: 0.35s | LR: 0.000713
+Epoch [37/100] Loss: 0.171058 | Acc: 0.9519 | Time: 0.27s | LR: 0.000699
+Epoch [38/100] Loss: 0.200777 | Acc: 0.9375 | Time: 0.28s | LR: 0.000684
+Epoch [39/100] Loss: 0.156880 | Acc: 0.9579 | Time: 0.25s | LR: 0.000669
+Epoch [40/100] Loss: 0.136575 | Acc: 0.9688 | Time: 0.30s | LR: 0.000655
+  *** Saved best model (loss=0.136575) ***
+Epoch [41/100] Loss: 0.146647 | Acc: 0.9531 | Time: 0.27s | LR: 0.000639
+Epoch [42/100] Loss: 0.161529 | Acc: 0.9459 | Time: 0.27s | LR: 0.000624
+Epoch [43/100] Loss: 0.147267 | Acc: 0.9543 | Time: 0.24s | LR: 0.000609
+Epoch [44/100] Loss: 0.147035 | Acc: 0.9555 | Time: 0.30s | LR: 0.000594
+Epoch [45/100] Loss: 0.107735 | Acc: 0.9724 | Time: 0.26s | LR: 0.000578
+  *** Saved best model (loss=0.107735) ***
+Epoch [46/100] Loss: 0.146581 | Acc: 0.9495 | Time: 0.27s | LR: 0.000563
+Epoch [47/100] Loss: 0.130320 | Acc: 0.9688 | Time: 0.28s | LR: 0.000547
+Epoch [48/100] Loss: 0.148878 | Acc: 0.9579 | Time: 0.26s | LR: 0.000531
+Epoch [49/100] Loss: 0.170621 | Acc: 0.9459 | Time: 0.27s | LR: 0.000516
+Epoch [50/100] Loss: 0.125035 | Acc: 0.9700 | Time: 0.25s | LR: 0.000500
+Epoch [51/100] Loss: 0.106443 | Acc: 0.9712 | Time: 0.29s | LR: 0.000484
+  *** Saved best model (loss=0.106443) ***
+Epoch [52/100] Loss: 0.118299 | Acc: 0.9663 | Time: 0.30s | LR: 0.000469
+Epoch [53/100] Loss: 0.104335 | Acc: 0.9700 | Time: 0.27s | LR: 0.000453
+  *** Saved best model (loss=0.104335) ***
+Epoch [54/100] Loss: 0.104282 | Acc: 0.9688 | Time: 0.25s | LR: 0.000437
+  *** Saved best model (loss=0.104282) ***
+Epoch [55/100] Loss: 0.076146 | Acc: 0.9856 | Time: 0.30s | LR: 0.000422
+  *** Saved best model (loss=0.076146) ***
+Epoch [56/100] Loss: 0.089212 | Acc: 0.9772 | Time: 0.27s | LR: 0.000406
+Epoch [57/100] Loss: 0.128954 | Acc: 0.9591 | Time: 0.27s | LR: 0.000391
+Epoch [58/100] Loss: 0.092468 | Acc: 0.9724 | Time: 0.30s | LR: 0.000376
+Epoch [59/100] Loss: 0.110408 | Acc: 0.9712 | Time: 0.24s | LR: 0.000361
+Epoch [60/100] Loss: 0.104817 | Acc: 0.9663 | Time: 0.29s | LR: 0.000345
+Epoch [61/100] Loss: 0.124748 | Acc: 0.9663 | Time: 0.24s | LR: 0.000331
+Epoch [62/100] Loss: 0.095388 | Acc: 0.9748 | Time: 0.30s | LR: 0.000316
+Epoch [63/100] Loss: 0.090006 | Acc: 0.9724 | Time: 0.29s | LR: 0.000301
+Epoch [64/100] Loss: 0.092872 | Acc: 0.9688 | Time: 0.38s | LR: 0.000287
+Epoch [65/100] Loss: 0.076247 | Acc: 0.9796 | Time: 0.30s | LR: 0.000273
+Epoch [66/100] Loss: 0.084481 | Acc: 0.9748 | Time: 0.25s | LR: 0.000259
+Epoch [67/100] Loss: 0.079810 | Acc: 0.9808 | Time: 0.27s | LR: 0.000245
+Epoch [68/100] Loss: 0.086784 | Acc: 0.9736 | Time: 0.27s | LR: 0.000232
+Epoch [69/100] Loss: 0.079273 | Acc: 0.9760 | Time: 0.30s | LR: 0.000219
+Epoch [70/100] Loss: 0.090905 | Acc: 0.9748 | Time: 0.26s | LR: 0.000206
+Epoch [71/100] Loss: 0.064439 | Acc: 0.9820 | Time: 0.26s | LR: 0.000194
+  *** Saved best model (loss=0.064439) ***
+Epoch [72/100] Loss: 0.101402 | Acc: 0.9736 | Time: 0.29s | LR: 0.000181
+Epoch [73/100] Loss: 0.067532 | Acc: 0.9844 | Time: 0.25s | LR: 0.000169
+Epoch [74/100] Loss: 0.085414 | Acc: 0.9748 | Time: 0.27s | LR: 0.000158
+Epoch [75/100] Loss: 0.068953 | Acc: 0.9796 | Time: 0.25s | LR: 0.000146
+Epoch [76/100] Loss: 0.079126 | Acc: 0.9772 | Time: 0.31s | LR: 0.000136
+Epoch [77/100] Loss: 0.083389 | Acc: 0.9760 | Time: 0.24s | LR: 0.000125
+Epoch [78/100] Loss: 0.064337 | Acc: 0.9868 | Time: 0.30s | LR: 0.000115
+  *** Saved best model (loss=0.064337) ***
+Epoch [79/100] Loss: 0.068499 | Acc: 0.9832 | Time: 0.27s | LR: 0.000105
+Epoch [80/100] Loss: 0.046159 | Acc: 0.9940 | Time: 0.30s | LR: 0.000095
+  *** Saved best model (loss=0.046159) ***
+Epoch [81/100] Loss: 0.081414 | Acc: 0.9748 | Time: 0.24s | LR: 0.000086
+Epoch [82/100] Loss: 0.068672 | Acc: 0.9796 | Time: 0.27s | LR: 0.000078
+Epoch [83/100] Loss: 0.058961 | Acc: 0.9820 | Time: 0.32s | LR: 0.000070
+Epoch [84/100] Loss: 0.055474 | Acc: 0.9868 | Time: 0.25s | LR: 0.000062
+Epoch [85/100] Loss: 0.075128 | Acc: 0.9772 | Time: 0.26s | LR: 0.000054
+Epoch [86/100] Loss: 0.059230 | Acc: 0.9844 | Time: 0.25s | LR: 0.000048
+Epoch [87/100] Loss: 0.058903 | Acc: 0.9856 | Time: 0.31s | LR: 0.000041
+Epoch [88/100] Loss: 0.072735 | Acc: 0.9808 | Time: 0.25s | LR: 0.000035
+Epoch [89/100] Loss: 0.060368 | Acc: 0.9904 | Time: 0.27s | LR: 0.000030
+Epoch [90/100] Loss: 0.047538 | Acc: 0.9892 | Time: 0.90s | LR: 0.000024
+Epoch [91/100] Loss: 0.067370 | Acc: 0.9820 | Time: 0.75s | LR: 0.000020
+Epoch [92/100] Loss: 0.071804 | Acc: 0.9844 | Time: 1.26s | LR: 0.000016
+Epoch [93/100] Loss: 0.068638 | Acc: 0.9772 | Time: 3.09s | LR: 0.000012
+Epoch [94/100] Loss: 0.070263 | Acc: 0.9808 | Time: 3.26s | LR: 0.000009
+Epoch [95/100] Loss: 0.061401 | Acc: 0.9844 | Time: 0.96s | LR: 0.000006
+Epoch [96/100] Loss: 0.070373 | Acc: 0.9796 | Time: 1.24s | LR: 0.000004
+Epoch [97/100] Loss: 0.068467 | Acc: 0.9796 | Time: 1.15s | LR: 0.000002
+Epoch [98/100] Loss: 0.055058 | Acc: 0.9868 | Time: 0.60s | LR: 0.000001
+Epoch [99/100] Loss: 0.055877 | Acc: 0.9808 | Time: 2.21s | LR: 0.000000
+Epoch [100/100] Loss: 0.045264 | Acc: 0.9964 | Time: 5.16s | LR: 0.000000
+  *** Saved best model (loss=0.045264) ***
+
+EPG warm-up complete! Best loss: 0.045264
+Model saved to: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_warmup.pt
+
+
+------------------------------------------------------------
+Test Evaluation: Stage 1.5 (EPG Warm-up)
+------------------------------------------------------------
+Overall Accuracy: 0.5472
+Average Accuracy: 0.5546
+Kappa: 0.5233
+
+============================================================
+Stage 2: Collaborative Progressive Self-Training
+============================================================
+Initial training samples: 818
+Initial preparation samples: 17932
+Epochs: 200
+COU interval: 15 epochs
+FIU interval: 15 epochs
+Stage 2: Collaborative Progressive Self-Training
+CPSTPool initialized:
+  Training pool: 818
+  Preparation pool: 17932
+Epoch [1/200] Loss: 0.120536 | Acc: 0.9688 | Pool: 818 | Time: 3.74s | LR: 0.000500
+  *** Saved best model (loss=0.120536) ***
+Epoch [2/200] Loss: 0.145905 | Acc: 0.9531 | Pool: 818 | Time: 2.81s | LR: 0.000500
+Epoch [3/200] Loss: 0.102919 | Acc: 0.9675 | Pool: 818 | Time: 6.94s | LR: 0.000500
+  *** Saved best model (loss=0.102919) ***
+Epoch [4/200] Loss: 0.102181 | Acc: 0.9639 | Pool: 818 | Time: 7.37s | LR: 0.000500
+  *** Saved best model (loss=0.102181) ***
+Epoch [5/200] Loss: 0.109084 | Acc: 0.9748 | Pool: 818 | Time: 3.64s | LR: 0.000499
+Epoch [6/200] Loss: 0.103403 | Acc: 0.9663 | Pool: 818 | Time: 0.29s | LR: 0.000499
+Epoch [7/200] Loss: 0.098521 | Acc: 0.9712 | Pool: 818 | Time: 0.30s | LR: 0.000498
+  *** Saved best model (loss=0.098521) ***
+Epoch [8/200] Loss: 0.123556 | Acc: 0.9603 | Pool: 818 | Time: 0.41s | LR: 0.000498
+Epoch [9/200] Loss: 0.091265 | Acc: 0.9724 | Pool: 818 | Time: 0.26s | LR: 0.000498
+  *** Saved best model (loss=0.091265) ***
+Epoch [10/200] Loss: 0.100237 | Acc: 0.9663 | Pool: 818 | Time: 0.34s | LR: 0.000497
+Epoch [11/200] Loss: 0.092444 | Acc: 0.9712 | Pool: 818 | Time: 0.25s | LR: 0.000496
+Epoch [12/200] Loss: 0.056763 | Acc: 0.9868 | Pool: 818 | Time: 0.27s | LR: 0.000496
+  *** Saved best model (loss=0.056763) ***
+Epoch [13/200] Loss: 0.100723 | Acc: 0.9639 | Pool: 818 | Time: 0.25s | LR: 0.000495
+Epoch [14/200] Loss: 0.149518 | Acc: 0.9543 | Pool: 818 | Time: 0.25s | LR: 0.000494
+Epoch [15/200] Loss: 0.123887 | Acc: 0.9579 | Pool: 818 | Time: 0.31s | LR: 0.000493
+
+--- Running COU (Epoch 15) ---
+COU: added 82 samples to the training pool
+  Training pool: 900 | Preparation pool: 17850
+
+--- Running FIU (Epoch 15) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [16/200] Loss: 0.091138 | Acc: 0.9698 | Pool: 900 | Time: 0.33s | LR: 0.000492
+Epoch [17/200] Loss: 0.105720 | Acc: 0.9644 | Pool: 900 | Time: 0.29s | LR: 0.000491
+Epoch [18/200] Loss: 0.117677 | Acc: 0.9655 | Pool: 900 | Time: 0.34s | LR: 0.000490
+Epoch [19/200] Loss: 0.108145 | Acc: 0.9677 | Pool: 900 | Time: 0.28s | LR: 0.000489
+Epoch [20/200] Loss: 0.103822 | Acc: 0.9677 | Pool: 900 | Time: 0.30s | LR: 0.000488
+Epoch [21/200] Loss: 0.082264 | Acc: 0.9741 | Pool: 900 | Time: 0.26s | LR: 0.000487
+Epoch [22/200] Loss: 0.097328 | Acc: 0.9666 | Pool: 900 | Time: 0.28s | LR: 0.000485
+Epoch [23/200] Loss: 0.095688 | Acc: 0.9698 | Pool: 900 | Time: 0.30s | LR: 0.000484
+Epoch [24/200] Loss: 0.116437 | Acc: 0.9655 | Pool: 900 | Time: 0.28s | LR: 0.000482
+Epoch [25/200] Loss: 0.077320 | Acc: 0.9763 | Pool: 900 | Time: 0.33s | LR: 0.000481
+Epoch [26/200] Loss: 0.093661 | Acc: 0.9709 | Pool: 900 | Time: 0.28s | LR: 0.000479
+Epoch [27/200] Loss: 0.067679 | Acc: 0.9817 | Pool: 900 | Time: 0.29s | LR: 0.000478
+Epoch [28/200] Loss: 0.085529 | Acc: 0.9752 | Pool: 900 | Time: 0.26s | LR: 0.000476
+Epoch [29/200] Loss: 0.077043 | Acc: 0.9774 | Pool: 900 | Time: 0.27s | LR: 0.000475
+Epoch [30/200] Loss: 0.093446 | Acc: 0.9731 | Pool: 900 | Time: 0.28s | LR: 0.000473
+
+--- Running COU (Epoch 30) ---
+COU: added 99 samples to the training pool
+  Training pool: 999 | Preparation pool: 17751
+
+--- Running FIU (Epoch 30) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [31/200] Loss: 0.066044 | Acc: 0.9844 | Pool: 999 | Time: 0.37s | LR: 0.000471
+Epoch [32/200] Loss: 0.063998 | Acc: 0.9785 | Pool: 999 | Time: 0.32s | LR: 0.000469
+Epoch [33/200] Loss: 0.074761 | Acc: 0.9756 | Pool: 999 | Time: 0.35s | LR: 0.000467
+Epoch [34/200] Loss: 0.075094 | Acc: 0.9795 | Pool: 999 | Time: 0.32s | LR: 0.000465
+Epoch [35/200] Loss: 0.102010 | Acc: 0.9639 | Pool: 999 | Time: 0.35s | LR: 0.000463
+Epoch [36/200] Loss: 0.086009 | Acc: 0.9697 | Pool: 999 | Time: 0.29s | LR: 0.000461
+Epoch [37/200] Loss: 0.093485 | Acc: 0.9688 | Pool: 999 | Time: 0.33s | LR: 0.000459
+Epoch [38/200] Loss: 0.052366 | Acc: 0.9902 | Pool: 999 | Time: 0.39s | LR: 0.000457
+  *** Saved best model (loss=0.052366) ***
+Epoch [39/200] Loss: 0.066165 | Acc: 0.9795 | Pool: 999 | Time: 0.31s | LR: 0.000455
+Epoch [40/200] Loss: 0.085480 | Acc: 0.9688 | Pool: 999 | Time: 0.69s | LR: 0.000452
+Epoch [41/200] Loss: 0.070041 | Acc: 0.9766 | Pool: 999 | Time: 0.44s | LR: 0.000450
+Epoch [42/200] Loss: 0.060367 | Acc: 0.9854 | Pool: 999 | Time: 0.36s | LR: 0.000448
+Epoch [43/200] Loss: 0.073164 | Acc: 0.9766 | Pool: 999 | Time: 0.31s | LR: 0.000445
+Epoch [44/200] Loss: 0.060856 | Acc: 0.9834 | Pool: 999 | Time: 0.36s | LR: 0.000443
+Epoch [45/200] Loss: 0.076786 | Acc: 0.9785 | Pool: 999 | Time: 0.32s | LR: 0.000440
+
+--- Running COU (Epoch 45) ---
+COU: added 131 samples to the training pool
+  Training pool: 1130 | Preparation pool: 17620
+
+--- Running FIU (Epoch 45) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [46/200] Loss: 0.083157 | Acc: 0.9714 | Pool: 1130 | Time: 0.37s | LR: 0.000438
+Epoch [47/200] Loss: 0.070876 | Acc: 0.9818 | Pool: 1130 | Time: 0.36s | LR: 0.000435
+Epoch [48/200] Loss: 0.068972 | Acc: 0.9800 | Pool: 1130 | Time: 0.38s | LR: 0.000432
+Epoch [49/200] Loss: 0.096513 | Acc: 0.9748 | Pool: 1130 | Time: 0.33s | LR: 0.000430
+Epoch [50/200] Loss: 0.103136 | Acc: 0.9670 | Pool: 1130 | Time: 0.36s | LR: 0.000427
+Epoch [51/200] Loss: 0.107621 | Acc: 0.9644 | Pool: 1130 | Time: 0.39s | LR: 0.000424
+Epoch [52/200] Loss: 0.105925 | Acc: 0.9635 | Pool: 1130 | Time: 0.34s | LR: 0.000421
+Epoch [53/200] Loss: 0.081721 | Acc: 0.9766 | Pool: 1130 | Time: 0.42s | LR: 0.000418
+Epoch [54/200] Loss: 0.063835 | Acc: 0.9809 | Pool: 1130 | Time: 0.49s | LR: 0.000415
+Epoch [55/200] Loss: 0.093145 | Acc: 0.9644 | Pool: 1130 | Time: 0.33s | LR: 0.000412
+Epoch [56/200] Loss: 0.070447 | Acc: 0.9792 | Pool: 1130 | Time: 0.36s | LR: 0.000409
+Epoch [57/200] Loss: 0.062870 | Acc: 0.9757 | Pool: 1130 | Time: 0.40s | LR: 0.000406
+Epoch [58/200] Loss: 0.077302 | Acc: 0.9714 | Pool: 1130 | Time: 0.37s | LR: 0.000403
+Epoch [59/200] Loss: 0.082199 | Acc: 0.9722 | Pool: 1130 | Time: 0.34s | LR: 0.000400
+Epoch [60/200] Loss: 0.089809 | Acc: 0.9688 | Pool: 1130 | Time: 0.40s | LR: 0.000397
+
+--- Running COU (Epoch 60) ---
+COU: added 131 samples to the training pool
+  Training pool: 1261 | Preparation pool: 17489
+
+--- Running FIU (Epoch 60) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [61/200] Loss: 0.106219 | Acc: 0.9688 | Pool: 1261 | Time: 0.45s | LR: 0.000394
+Epoch [62/200] Loss: 0.115073 | Acc: 0.9586 | Pool: 1261 | Time: 0.41s | LR: 0.000391
+Epoch [63/200] Loss: 0.113954 | Acc: 0.9586 | Pool: 1261 | Time: 0.37s | LR: 0.000387
+Epoch [64/200] Loss: 0.073353 | Acc: 0.9742 | Pool: 1261 | Time: 0.51s | LR: 0.000384
+Epoch [65/200] Loss: 0.074961 | Acc: 0.9758 | Pool: 1261 | Time: 0.38s | LR: 0.000381
+Epoch [66/200] Loss: 0.081061 | Acc: 0.9750 | Pool: 1261 | Time: 0.37s | LR: 0.000377
+Epoch [67/200] Loss: 0.106593 | Acc: 0.9656 | Pool: 1261 | Time: 0.46s | LR: 0.000374
+Epoch [68/200] Loss: 0.099997 | Acc: 0.9617 | Pool: 1261 | Time: 0.38s | LR: 0.000370
+Epoch [69/200] Loss: 0.098602 | Acc: 0.9672 | Pool: 1261 | Time: 0.37s | LR: 0.000367
+Epoch [70/200] Loss: 0.062634 | Acc: 0.9812 | Pool: 1261 | Time: 0.47s | LR: 0.000363
+Epoch [71/200] Loss: 0.086633 | Acc: 0.9781 | Pool: 1261 | Time: 0.42s | LR: 0.000360
+Epoch [72/200] Loss: 0.077442 | Acc: 0.9758 | Pool: 1261 | Time: 0.39s | LR: 0.000356
+Epoch [73/200] Loss: 0.088666 | Acc: 0.9680 | Pool: 1261 | Time: 0.45s | LR: 0.000353
+Epoch [74/200] Loss: 0.085169 | Acc: 0.9680 | Pool: 1261 | Time: 0.46s | LR: 0.000349
+Epoch [75/200] Loss: 0.083475 | Acc: 0.9719 | Pool: 1261 | Time: 0.46s | LR: 0.000346
+
+--- Running COU (Epoch 75) ---
+COU: added 154 samples to the training pool
+  Training pool: 1415 | Preparation pool: 17335
+
+--- Running FIU (Epoch 75) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [76/200] Loss: 0.098832 | Acc: 0.9681 | Pool: 1415 | Time: 0.42s | LR: 0.000342
+Epoch [77/200] Loss: 0.067417 | Acc: 0.9792 | Pool: 1415 | Time: 0.43s | LR: 0.000338
+Epoch [78/200] Loss: 0.074514 | Acc: 0.9771 | Pool: 1415 | Time: 0.82s | LR: 0.000335
+Epoch [79/200] Loss: 0.076485 | Acc: 0.9736 | Pool: 1415 | Time: 0.48s | LR: 0.000331
+Epoch [80/200] Loss: 0.067725 | Acc: 0.9771 | Pool: 1415 | Time: 0.50s | LR: 0.000327
+Epoch [81/200] Loss: 0.066640 | Acc: 0.9771 | Pool: 1415 | Time: 0.47s | LR: 0.000324
+Epoch [82/200] Loss: 0.062178 | Acc: 0.9799 | Pool: 1415 | Time: 0.45s | LR: 0.000320
+Epoch [83/200] Loss: 0.065739 | Acc: 0.9806 | Pool: 1415 | Time: 0.50s | LR: 0.000316
+Epoch [84/200] Loss: 0.052041 | Acc: 0.9847 | Pool: 1415 | Time: 0.72s | LR: 0.000312
+  *** Saved best model (loss=0.052041) ***
+Epoch [85/200] Loss: 0.072251 | Acc: 0.9764 | Pool: 1415 | Time: 0.47s | LR: 0.000308
+Epoch [86/200] Loss: 0.084995 | Acc: 0.9701 | Pool: 1415 | Time: 0.47s | LR: 0.000305
+Epoch [87/200] Loss: 0.095031 | Acc: 0.9639 | Pool: 1415 | Time: 0.45s | LR: 0.000301
+Epoch [88/200] Loss: 0.058929 | Acc: 0.9812 | Pool: 1415 | Time: 0.47s | LR: 0.000297
+Epoch [89/200] Loss: 0.061305 | Acc: 0.9806 | Pool: 1415 | Time: 0.49s | LR: 0.000293
+Epoch [90/200] Loss: 0.043404 | Acc: 0.9875 | Pool: 1415 | Time: 0.42s | LR: 0.000289
+  *** Saved best model (loss=0.043404) ***
+
+--- Running COU (Epoch 90) ---
+COU: added 165 samples to the training pool
+  Training pool: 1580 | Preparation pool: 17170
+
+--- Running FIU (Epoch 90) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [91/200] Loss: 0.055918 | Acc: 0.9831 | Pool: 1580 | Time: 0.51s | LR: 0.000285
+Epoch [92/200] Loss: 0.061544 | Acc: 0.9800 | Pool: 1580 | Time: 0.59s | LR: 0.000281
+Epoch [93/200] Loss: 0.066432 | Acc: 0.9750 | Pool: 1580 | Time: 0.49s | LR: 0.000277
+Epoch [94/200] Loss: 0.067306 | Acc: 0.9788 | Pool: 1580 | Time: 0.53s | LR: 0.000274
+Epoch [95/200] Loss: 0.064808 | Acc: 0.9800 | Pool: 1580 | Time: 0.53s | LR: 0.000270
+Epoch [96/200] Loss: 0.076841 | Acc: 0.9731 | Pool: 1580 | Time: 0.52s | LR: 0.000266
+Epoch [97/200] Loss: 0.062802 | Acc: 0.9831 | Pool: 1580 | Time: 0.49s | LR: 0.000262
+Epoch [98/200] Loss: 0.053982 | Acc: 0.9856 | Pool: 1580 | Time: 0.51s | LR: 0.000258
+Epoch [99/200] Loss: 0.060607 | Acc: 0.9831 | Pool: 1580 | Time: 0.55s | LR: 0.000254
+Epoch [100/200] Loss: 0.049923 | Acc: 0.9894 | Pool: 1580 | Time: 0.58s | LR: 0.000250
+Epoch [101/200] Loss: 0.074368 | Acc: 0.9781 | Pool: 1580 | Time: 0.54s | LR: 0.000246
+Epoch [102/200] Loss: 0.076821 | Acc: 0.9744 | Pool: 1580 | Time: 0.60s | LR: 0.000242
+Epoch [103/200] Loss: 0.064210 | Acc: 0.9781 | Pool: 1580 | Time: 0.49s | LR: 0.000238
+Epoch [104/200] Loss: 0.054247 | Acc: 0.9844 | Pool: 1580 | Time: 0.50s | LR: 0.000234
+Epoch [105/200] Loss: 0.059458 | Acc: 0.9838 | Pool: 1580 | Time: 0.53s | LR: 0.000230
+
+--- Running COU (Epoch 105) ---
+COU: added 173 samples to the training pool
+  Training pool: 1753 | Preparation pool: 16997
+
+--- Running FIU (Epoch 105) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [106/200] Loss: 0.059103 | Acc: 0.9812 | Pool: 1753 | Time: 0.57s | LR: 0.000226
+Epoch [107/200] Loss: 0.054121 | Acc: 0.9852 | Pool: 1753 | Time: 0.60s | LR: 0.000223
+Epoch [108/200] Loss: 0.059727 | Acc: 0.9830 | Pool: 1753 | Time: 0.58s | LR: 0.000219
+Epoch [109/200] Loss: 0.070016 | Acc: 0.9761 | Pool: 1753 | Time: 0.58s | LR: 0.000215
+Epoch [110/200] Loss: 0.066866 | Acc: 0.9756 | Pool: 1753 | Time: 0.67s | LR: 0.000211
+Epoch [111/200] Loss: 0.061824 | Acc: 0.9801 | Pool: 1753 | Time: 0.53s | LR: 0.000207
+Epoch [112/200] Loss: 0.070680 | Acc: 0.9778 | Pool: 1753 | Time: 0.80s | LR: 0.000203
+Epoch [113/200] Loss: 0.055599 | Acc: 0.9841 | Pool: 1753 | Time: 0.56s | LR: 0.000199
+Epoch [114/200] Loss: 0.065986 | Acc: 0.9790 | Pool: 1753 | Time: 0.55s | LR: 0.000195
+Epoch [115/200] Loss: 0.041010 | Acc: 0.9886 | Pool: 1753 | Time: 0.57s | LR: 0.000192
+  *** Saved best model (loss=0.041010) ***
+Epoch [116/200] Loss: 0.067073 | Acc: 0.9767 | Pool: 1753 | Time: 0.58s | LR: 0.000188
+Epoch [117/200] Loss: 0.055321 | Acc: 0.9835 | Pool: 1753 | Time: 0.64s | LR: 0.000184
+Epoch [118/200] Loss: 0.057698 | Acc: 0.9830 | Pool: 1753 | Time: 0.61s | LR: 0.000180
+Epoch [119/200] Loss: 0.048838 | Acc: 0.9864 | Pool: 1753 | Time: 0.72s | LR: 0.000176
+Epoch [120/200] Loss: 0.051474 | Acc: 0.9847 | Pool: 1753 | Time: 0.52s | LR: 0.000173
+
+--- Running COU (Epoch 120) ---
+COU: added 188 samples to the training pool
+  Training pool: 1941 | Preparation pool: 16809
+
+--- Running FIU (Epoch 120) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [121/200] Loss: 0.067514 | Acc: 0.9836 | Pool: 1941 | Time: 0.62s | LR: 0.000169
+Epoch [122/200] Loss: 0.067444 | Acc: 0.9805 | Pool: 1941 | Time: 0.56s | LR: 0.000165
+Epoch [123/200] Loss: 0.055500 | Acc: 0.9857 | Pool: 1941 | Time: 0.56s | LR: 0.000162
+Epoch [124/200] Loss: 0.049560 | Acc: 0.9841 | Pool: 1941 | Time: 0.60s | LR: 0.000158
+Epoch [125/200] Loss: 0.065038 | Acc: 0.9800 | Pool: 1941 | Time: 0.63s | LR: 0.000154
+Epoch [126/200] Loss: 0.042723 | Acc: 0.9882 | Pool: 1941 | Time: 0.64s | LR: 0.000151
+Epoch [127/200] Loss: 0.048470 | Acc: 0.9867 | Pool: 1941 | Time: 0.64s | LR: 0.000147
+Epoch [128/200] Loss: 0.059505 | Acc: 0.9790 | Pool: 1941 | Time: 0.63s | LR: 0.000144
+Epoch [129/200] Loss: 0.055299 | Acc: 0.9836 | Pool: 1941 | Time: 0.63s | LR: 0.000140
+Epoch [130/200] Loss: 0.057640 | Acc: 0.9810 | Pool: 1941 | Time: 0.62s | LR: 0.000137
+Epoch [131/200] Loss: 0.054337 | Acc: 0.9821 | Pool: 1941 | Time: 0.61s | LR: 0.000133
+Epoch [132/200] Loss: 0.050257 | Acc: 0.9851 | Pool: 1941 | Time: 0.57s | LR: 0.000130
+Epoch [133/200] Loss: 0.054091 | Acc: 0.9810 | Pool: 1941 | Time: 0.58s | LR: 0.000126
+Epoch [134/200] Loss: 0.041894 | Acc: 0.9846 | Pool: 1941 | Time: 0.60s | LR: 0.000123
+Epoch [135/200] Loss: 0.040274 | Acc: 0.9898 | Pool: 1941 | Time: 0.64s | LR: 0.000119
+  *** Saved best model (loss=0.040274) ***
+
+--- Running COU (Epoch 135) ---
+COU: added 204 samples to the training pool
+  Training pool: 2145 | Preparation pool: 16605
+
+--- Running FIU (Epoch 135) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [136/200] Loss: 0.047548 | Acc: 0.9890 | Pool: 2145 | Time: 0.73s | LR: 0.000116
+Epoch [137/200] Loss: 0.055239 | Acc: 0.9816 | Pool: 2145 | Time: 0.89s | LR: 0.000113
+Epoch [138/200] Loss: 0.044359 | Acc: 0.9848 | Pool: 2145 | Time: 0.96s | LR: 0.000109
+Epoch [139/200] Loss: 0.048258 | Acc: 0.9830 | Pool: 2145 | Time: 0.84s | LR: 0.000106
+Epoch [140/200] Loss: 0.056698 | Acc: 0.9784 | Pool: 2145 | Time: 0.70s | LR: 0.000103
+Epoch [141/200] Loss: 0.053489 | Acc: 0.9821 | Pool: 2145 | Time: 1.16s | LR: 0.000100
+Epoch [142/200] Loss: 0.045763 | Acc: 0.9867 | Pool: 2145 | Time: 0.65s | LR: 0.000097
+Epoch [143/200] Loss: 0.054083 | Acc: 0.9839 | Pool: 2145 | Time: 0.70s | LR: 0.000094
+Epoch [144/200] Loss: 0.057893 | Acc: 0.9821 | Pool: 2145 | Time: 0.67s | LR: 0.000091
+Epoch [145/200] Loss: 0.045200 | Acc: 0.9853 | Pool: 2145 | Time: 0.67s | LR: 0.000088
+Epoch [146/200] Loss: 0.049879 | Acc: 0.9899 | Pool: 2145 | Time: 0.73s | LR: 0.000085
+Epoch [147/200] Loss: 0.047188 | Acc: 0.9848 | Pool: 2145 | Time: 0.71s | LR: 0.000082
+Epoch [148/200] Loss: 0.067944 | Acc: 0.9770 | Pool: 2145 | Time: 0.69s | LR: 0.000079
+Epoch [149/200] Loss: 0.048669 | Acc: 0.9867 | Pool: 2145 | Time: 0.69s | LR: 0.000076
+Epoch [150/200] Loss: 0.044597 | Acc: 0.9839 | Pool: 2145 | Time: 0.69s | LR: 0.000073
+
+--- Running COU (Epoch 150) ---
+COU: added 204 samples to the training pool
+  Training pool: 2349 | Preparation pool: 16401
+
+--- Running FIU (Epoch 150) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [151/200] Loss: 0.050355 | Acc: 0.9848 | Pool: 2349 | Time: 0.70s | LR: 0.000070
+Epoch [152/200] Loss: 0.062749 | Acc: 0.9797 | Pool: 2349 | Time: 0.71s | LR: 0.000068
+Epoch [153/200] Loss: 0.043958 | Acc: 0.9865 | Pool: 2349 | Time: 0.71s | LR: 0.000065
+Epoch [154/200] Loss: 0.062575 | Acc: 0.9806 | Pool: 2349 | Time: 0.71s | LR: 0.000062
+Epoch [155/200] Loss: 0.050437 | Acc: 0.9840 | Pool: 2349 | Time: 0.73s | LR: 0.000060
+Epoch [156/200] Loss: 0.056866 | Acc: 0.9823 | Pool: 2349 | Time: 0.77s | LR: 0.000057
+Epoch [157/200] Loss: 0.055227 | Acc: 0.9840 | Pool: 2349 | Time: 0.73s | LR: 0.000055
+Epoch [158/200] Loss: 0.040867 | Acc: 0.9878 | Pool: 2349 | Time: 0.72s | LR: 0.000052
+Epoch [159/200] Loss: 0.047269 | Acc: 0.9865 | Pool: 2349 | Time: 0.70s | LR: 0.000050
+Epoch [160/200] Loss: 0.045415 | Acc: 0.9882 | Pool: 2349 | Time: 0.73s | LR: 0.000048
+Epoch [161/200] Loss: 0.052536 | Acc: 0.9848 | Pool: 2349 | Time: 0.73s | LR: 0.000045
+Epoch [162/200] Loss: 0.037892 | Acc: 0.9899 | Pool: 2349 | Time: 0.72s | LR: 0.000043
+  *** Saved best model (loss=0.037892) ***
+Epoch [163/200] Loss: 0.043571 | Acc: 0.9878 | Pool: 2349 | Time: 0.72s | LR: 0.000041
+Epoch [164/200] Loss: 0.041726 | Acc: 0.9873 | Pool: 2349 | Time: 0.79s | LR: 0.000039
+Epoch [165/200] Loss: 0.042257 | Acc: 0.9852 | Pool: 2349 | Time: 0.72s | LR: 0.000037
+
+--- Running COU (Epoch 165) ---
+COU: added 201 samples to the training pool
+  Training pool: 2550 | Preparation pool: 16200
+
+--- Running FIU (Epoch 165) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [166/200] Loss: 0.040531 | Acc: 0.9883 | Pool: 2550 | Time: 0.85s | LR: 0.000035
+Epoch [167/200] Loss: 0.056335 | Acc: 0.9836 | Pool: 2550 | Time: 0.82s | LR: 0.000033
+Epoch [168/200] Loss: 0.042285 | Acc: 0.9895 | Pool: 2550 | Time: 1.17s | LR: 0.000031
+Epoch [169/200] Loss: 0.046116 | Acc: 0.9875 | Pool: 2550 | Time: 0.77s | LR: 0.000029
+Epoch [170/200] Loss: 0.053457 | Acc: 0.9816 | Pool: 2550 | Time: 0.88s | LR: 0.000027
+Epoch [171/200] Loss: 0.044720 | Acc: 0.9867 | Pool: 2550 | Time: 0.86s | LR: 0.000025
+Epoch [172/200] Loss: 0.045110 | Acc: 0.9883 | Pool: 2550 | Time: 0.79s | LR: 0.000024
+Epoch [173/200] Loss: 0.046508 | Acc: 0.9855 | Pool: 2550 | Time: 0.83s | LR: 0.000022
+Epoch [174/200] Loss: 0.042842 | Acc: 0.9875 | Pool: 2550 | Time: 0.81s | LR: 0.000021
+Epoch [175/200] Loss: 0.043459 | Acc: 0.9871 | Pool: 2550 | Time: 0.80s | LR: 0.000019
+Epoch [176/200] Loss: 0.049289 | Acc: 0.9824 | Pool: 2550 | Time: 0.81s | LR: 0.000018
+Epoch [177/200] Loss: 0.048433 | Acc: 0.9848 | Pool: 2550 | Time: 0.90s | LR: 0.000016
+Epoch [178/200] Loss: 0.043458 | Acc: 0.9883 | Pool: 2550 | Time: 0.80s | LR: 0.000015
+Epoch [179/200] Loss: 0.051130 | Acc: 0.9836 | Pool: 2550 | Time: 0.81s | LR: 0.000013
+Epoch [180/200] Loss: 0.049795 | Acc: 0.9852 | Pool: 2550 | Time: 0.83s | LR: 0.000012
+
+--- Running COU (Epoch 180) ---
+COU: added 221 samples to the training pool
+  Training pool: 2771 | Preparation pool: 15979
+
+--- Running FIU (Epoch 180) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [181/200] Loss: 0.041530 | Acc: 0.9892 | Pool: 2771 | Time: 1.04s | LR: 0.000011
+Epoch [182/200] Loss: 0.050270 | Acc: 0.9856 | Pool: 2771 | Time: 0.86s | LR: 0.000010
+Epoch [183/200] Loss: 0.036422 | Acc: 0.9907 | Pool: 2771 | Time: 0.97s | LR: 0.000009
+  *** Saved best model (loss=0.036422) ***
+Epoch [184/200] Loss: 0.051100 | Acc: 0.9824 | Pool: 2771 | Time: 0.88s | LR: 0.000008
+Epoch [185/200] Loss: 0.049497 | Acc: 0.9853 | Pool: 2771 | Time: 0.87s | LR: 0.000007
+Epoch [186/200] Loss: 0.048271 | Acc: 0.9838 | Pool: 2771 | Time: 0.87s | LR: 0.000006
+Epoch [187/200] Loss: 0.042864 | Acc: 0.9881 | Pool: 2771 | Time: 0.93s | LR: 0.000005
+Epoch [188/200] Loss: 0.047338 | Acc: 0.9864 | Pool: 2771 | Time: 0.94s | LR: 0.000004
+Epoch [189/200] Loss: 0.037358 | Acc: 0.9885 | Pool: 2771 | Time: 0.97s | LR: 0.000004
+Epoch [190/200] Loss: 0.050142 | Acc: 0.9867 | Pool: 2771 | Time: 1.30s | LR: 0.000003
+Epoch [191/200] Loss: 0.059178 | Acc: 0.9795 | Pool: 2771 | Time: 0.94s | LR: 0.000002
+Epoch [192/200] Loss: 0.038440 | Acc: 0.9881 | Pool: 2771 | Time: 1.35s | LR: 0.000002
+Epoch [193/200] Loss: 0.056591 | Acc: 0.9824 | Pool: 2771 | Time: 0.88s | LR: 0.000002
+Epoch [194/200] Loss: 0.041113 | Acc: 0.9881 | Pool: 2771 | Time: 0.87s | LR: 0.000001
+Epoch [195/200] Loss: 0.047663 | Acc: 0.9874 | Pool: 2771 | Time: 0.88s | LR: 0.000001
+
+--- Running COU (Epoch 195) ---
+COU: added 214 samples to the training pool
+  Training pool: 2985 | Preparation pool: 15765
+
+--- Running FIU (Epoch 195) ---
+FIU: updated pseudo-labels for 300 samples
+Epoch [196/200] Loss: 0.044788 | Acc: 0.9887 | Pool: 2985 | Time: 0.95s | LR: 0.000000
+Epoch [197/200] Loss: 0.052309 | Acc: 0.9837 | Pool: 2985 | Time: 0.97s | LR: 0.000000
+Epoch [198/200] Loss: 0.052108 | Acc: 0.9824 | Pool: 2985 | Time: 0.98s | LR: 0.000000
+Epoch [199/200] Loss: 0.058909 | Acc: 0.9827 | Pool: 2985 | Time: 0.93s | LR: 0.000000
+Epoch [200/200] Loss: 0.050013 | Acc: 0.9854 | Pool: 2985 | Time: 0.97s | LR: 0.000000
+
+CPST complete! Best loss: 0.036422
+Final training-pool size: 2985
+Model saved to: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_active.pt
+
+============================================================
+Stage 3: Refinement
+============================================================
+Training samples: 2985
+Epochs: 10
+Learning rate: 0.0001
+Epoch [1/10] Loss: 0.060745 | Acc: 0.9791 | Time: 1.04s
+  *** Saved best model (loss=0.060745) ***
+Epoch [2/10] Loss: 0.065934 | Acc: 0.9804 | Time: 1.05s
+Epoch [3/10] Loss: 0.065626 | Acc: 0.9817 | Time: 0.89s
+Epoch [4/10] Loss: 0.053721 | Acc: 0.9840 | Time: 0.94s
+  *** Saved best model (loss=0.053721) ***
+Epoch [5/10] Loss: 0.054245 | Acc: 0.9860 | Time: 0.97s
+Epoch [6/10] Loss: 0.044044 | Acc: 0.9897 | Time: 0.91s
+  *** Saved best model (loss=0.044044) ***
+Epoch [7/10] Loss: 0.051079 | Acc: 0.9854 | Time: 0.98s
+Epoch [8/10] Loss: 0.047780 | Acc: 0.9870 | Time: 0.95s
+Epoch [9/10] Loss: 0.046273 | Acc: 0.9847 | Time: 0.93s
+Epoch [10/10] Loss: 0.044244 | Acc: 0.9880 | Time: 1.01s
+
+Refinement complete! Best loss: 0.044044
+Model saved to: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_final.pt
+
+
+============================================================
+Test Evaluation
+============================================================
+Test samples: 9837
+
+***Start  Testing***
+
+Evaluation complete Stage: Final | OA=0.5718, AA=0.5788, Kappa=0.5492
+Skipped dense-scene inference (Houston 2018 pilot).
+Visualization failed: Visualization skipped by command-line option
+
+============================================================
+Training pipeline complete!
+============================================================
+Model paths:
+  - Warm-up: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_warmup.pt
+  - CPST: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_active.pt
+  - Refinement: models\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\Houston2018Pilot_epg_final.pt
+Result paths:
+  - Full-scene prediction: results\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\full_inference_map.npy
+  - Training-pool history: results\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\training_pool_history.json
+  - EPG selection mask: results\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\epg_selection_mask.npy
+  - EPG labels: results\experiments\h18rep_20261110_s42_m2026_competitive\Houston2018Pilot\epg_labels.npy

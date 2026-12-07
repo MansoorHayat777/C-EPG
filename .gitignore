@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# never commit data, masks, checkpoints, caches or pixel-level pool records
+data/
+models/
+caches/
+pool_logs/
+*.mat
+*.tif
+*.tiff
+*.hdr
+*.img
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.pkl
+*.npz

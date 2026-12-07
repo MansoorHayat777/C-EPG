@@ -1,0 +1,5 @@
+Deployable quota policy comparison. Proposed quota NOT used by control quota calculations.
+proposed minus half_conflict_budget: +0.159 pp; wins 3/5; CI [-0.8869846326920248, 1.205317966025347]
+proposed minus post_admission: +2.865 pp; wins 5/5; CI [0.5221742156532896, 5.2078257843467]
+proposed minus three_quarter_conflict_budget: -0.147 pp; wins 2/5; CI [-1.263898865836269, 0.9688988658362702]
+proposed minus uncontested_only: +4.742 pp; wins 5/5; CI [0.36696491875370185, 9.116368414579629]

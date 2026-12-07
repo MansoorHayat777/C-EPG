@@ -1,0 +1,66 @@
+{
+  "command": [
+    "C:\\Program Files\\Python314\\python.exe",
+    "-u",
+    "main_epg.py",
+    "--dataset",
+    "Trento",
+    "--patch-size",
+    "7",
+    "--strict-inductive",
+    "--seeds-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\protocols\\Trento-Inductive-v1\\split_2021\\seeds_trento.json",
+    "--random-seed",
+    "2026",
+    "--experiment",
+    "trento_s2021_r100_fixed_ids_independent_labels",
+    "--study-run",
+    "--epg-selector",
+    "fixed_ids_independent_labels",
+    "--epg-topk",
+    "0.1",
+    "--epg-candidate-cache-in",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\selector_only\\Trento\\split_2021\\rho_0.100\\candidate_scores.npz",
+    "--skip-visualization",
+    "--epg-fixed-ids-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\selector_only\\Trento\\split_2021\\rho_0.100\\pre_admission_competitive_selection.npz"
+  ],
+  "source_commit": "14234287c09967228d415b27dd9a8b93eba9a267",
+  "source_hashes": {
+    "main_epg.py": "aca1ea147d4526a526921731145e1e0e4e8cebb6487bf16cf27338ee1a59a127",
+    "epg_module.py": "db202b3861a160b26de6bce994e515d9989f65bb365068baaccb58db544406fd",
+    "dataset_epg.py": "9565b8f1e2e8103f77e5995329edd0ede0a71f2b6a01d10654858adb195a756c",
+    "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+    "S2Enet.py": "97734a31b2d42f23b1e52e1009a9b516126842105852b34b0c4d35b5631b6a56",
+    "config_epg.py": "f114a6c17584ffd436e3e73f21007d743da03145da9be643f2d79ca4e2335aea",
+    "study_2027/selectors/common.py": "ab4fa98a0402598076ac36107e18572d3a8032a5e2d9886734718d14bd0f677e"
+  },
+  "protocol_hashes": {
+    "support_mask.mat": "2e9792e19db2a0bb1a55737b7edfa1e760b4560bbaaeeafd93651ab07fce85e9",
+    "test_mask.mat": "3ddbb61284c37b526cea42f6a03c0f215ee30587f93adfe2a35e56fe77050232",
+    "seeds_trento.json": "c6f51f76845a349825e1abc652c4de2f1be36271b51dc483ed1cfffa6536bc7c"
+  },
+  "candidate_cache_sha256": "61384f3cbfe892263f40f4674df4933a576e128c466d6292ad8ae858059f23fe",
+  "config_hash": "2c22470b98ee75e3aa3c7fa9deeecbf64425853ee8b55f87c719df15d6aa3ae3",
+  "status": "VALIDATED",
+  "started_utc": "2026-11-07T04:14:16.767810+00:00",
+  "finished_utc": "2026-11-07T04:18:14.774746+00:00",
+  "exit_code": 0,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "environment": {
+    "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.12.0.dev20260408+cu128",
+    "numpy": "2.4.4",
+    "cuda": "12.8"
+  },
+  "stdout_log": "study_2027\\logs\\trento_s2021_r100_fixed_ids_independent_labels.stdout.log",
+  "stderr_log": "study_2027\\logs\\trento_s2021_r100_fixed_ids_independent_labels.stderr.log",
+  "output_dir": "study_2027\\results\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento",
+  "validation": "summary and selected pool validated",
+  "checkpoints": [
+    "study_2027\\models\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\Trento.pt",
+    "study_2027\\models\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\Trento_epg_active.pt",
+    "study_2027\\models\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\Trento_epg_final.pt",
+    "study_2027\\models\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\Trento_epg_warmup.pt"
+  ]
+}

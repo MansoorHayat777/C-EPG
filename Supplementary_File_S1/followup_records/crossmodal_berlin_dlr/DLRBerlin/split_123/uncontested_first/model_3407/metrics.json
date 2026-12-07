@@ -1,0 +1,15 @@
+{
+  "dataset": "DLRBerlin",
+  "split": 123,
+  "model_seed": 3407,
+  "method": "uncontested_first",
+  "OA": 54.5625,
+  "AA": 54.5625,
+  "kappa": 0.3941666666666667,
+  "n_eval": 8000,
+  "n_pseudo": 1949,
+  "n_expanded": 3249,
+  "warmup_s": 1.1,
+  "expansion_s": 3.89,
+  "finetune_s": 0.29
+}

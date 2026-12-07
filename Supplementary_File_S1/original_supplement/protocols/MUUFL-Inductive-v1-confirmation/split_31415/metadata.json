@@ -1,0 +1,74 @@
+{
+  "protocol": "MUUFL-Inductive-v1-confirmation",
+  "split_seed": 31415,
+  "class_counts": {
+    "1": {
+      "total": 23246,
+      "support": 18597,
+      "test": 4649,
+      "seeds": 2
+    },
+    "2": {
+      "total": 4270,
+      "support": 3416,
+      "test": 854,
+      "seeds": 2
+    },
+    "3": {
+      "total": 6882,
+      "support": 5506,
+      "test": 1376,
+      "seeds": 2
+    },
+    "4": {
+      "total": 1826,
+      "support": 1461,
+      "test": 365,
+      "seeds": 2
+    },
+    "5": {
+      "total": 6687,
+      "support": 5350,
+      "test": 1337,
+      "seeds": 2
+    },
+    "6": {
+      "total": 466,
+      "support": 373,
+      "test": 93,
+      "seeds": 2
+    },
+    "7": {
+      "total": 2233,
+      "support": 1786,
+      "test": 447,
+      "seeds": 2
+    },
+    "8": {
+      "total": 6240,
+      "support": 4992,
+      "test": 1248,
+      "seeds": 2
+    },
+    "9": {
+      "total": 1385,
+      "support": 1108,
+      "test": 277,
+      "seeds": 2
+    },
+    "10": {
+      "total": 183,
+      "support": 146,
+      "test": 37,
+      "seeds": 2
+    },
+    "11": {
+      "total": 269,
+      "support": 215,
+      "test": 54,
+      "seeds": 2
+    }
+  },
+  "support_mask_sha256": "436334eea64d1447aa8c94167ebd9f534d63c77ddaf4e9d2916b2368cc7256f1",
+  "test_mask_sha256": "721068145f95381998dac7dae6339db64c565b6b56d26b11c0080fe9d1d57ba7"
+}

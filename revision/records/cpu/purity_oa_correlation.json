@@ -1,0 +1,164 @@
+{
+  "all_rules_all_cells": {
+    "n": 100,
+    "pearson_r": 0.40491194857880164,
+    "pearson_ci95": [
+      0.22650504666599247,
+      0.5570309775006504
+    ],
+    "pearson_p": 2.9326030904964846e-05,
+    "spearman_rho": 0.46304596037471235,
+    "spearman_p": 1.228755687105511e-06,
+    "slope_pp_OA_per_pp_purity": 0.5786109857521584,
+    "sign_agreement": 0.52
+  },
+  "all_rules_same_pipeline": {
+    "n": 20,
+    "pearson_r": 0.6668659433564877,
+    "pearson_ci95": [
+      0.31825830111584863,
+      0.8566041161583662
+    ],
+    "pearson_p": 0.001320846734630167,
+    "spearman_rho": 0.7153065567907825,
+    "spearman_p": 0.0003920978945001759,
+    "slope_pp_OA_per_pp_purity": 1.1332537596675094,
+    "sign_agreement": 0.75
+  },
+  "MUUFL_all_rules": {
+    "n": 50,
+    "pearson_r": 0.25751478628922553,
+    "pearson_ci95": [
+      -0.02244676015921649,
+      0.5000255678533889
+    ],
+    "pearson_p": 0.07100703685212338,
+    "spearman_rho": 0.3018732075523497,
+    "spearman_p": 0.03312561986678056,
+    "slope_pp_OA_per_pp_purity": 0.25712074883623803,
+    "sign_agreement": 0.66
+  },
+  "Trento_all_rules": {
+    "n": 50,
+    "pearson_r": 0.8077851925707716,
+    "pearson_ci95": [
+      0.6830058691492571,
+      0.8867523150335375
+    ],
+    "pearson_p": 1.3478961442729562e-12,
+    "spearman_rho": 0.5988590792049158,
+    "spearman_p": 4.344298034304668e-06,
+    "slope_pp_OA_per_pp_purity": 2.0895079960928165,
+    "sign_agreement": 0.38
+  },
+  "Trento_same_pipeline": {
+    "n": 10,
+    "pearson_r": 0.8977523416191773,
+    "pearson_ci95": [
+      0.6167255666582306,
+      0.9758065091032674
+    ],
+    "pearson_p": 0.0004219718622730362,
+    "spearman_rho": 0.8024353176576853,
+    "spearman_p": 0.005211461766706402,
+    "slope_pp_OA_per_pp_purity": 2.0383691277250495,
+    "sign_agreement": 0.7
+  },
+  "competitive_only_both_datasets": {
+    "n": 20,
+    "pearson_r": 0.6668659433564877,
+    "pearson_ci95": [
+      0.31825830111584863,
+      0.8566041161583662
+    ],
+    "pearson_p": 0.001320846734630167,
+    "spearman_rho": 0.7153065567907825,
+    "spearman_p": 0.0003920978945001759,
+    "slope_pp_OA_per_pp_purity": 1.1332537596675094,
+    "sign_agreement": 0.75
+  },
+  "competitive_only_MUUFL": {
+    "n": 10,
+    "pearson_r": 0.42818307941257594,
+    "pearson_ci95": [
+      -0.2758093083403827,
+      0.8331904200072118
+    ],
+    "pearson_p": 0.21700969463849157,
+    "spearman_rho": 0.43030303030303024,
+    "spearman_p": 0.21449233253280775,
+    "slope_pp_OA_per_pp_purity": 0.4254994151747759,
+    "sign_agreement": 0.8
+  },
+  "competitive_only_Trento": {
+    "n": 10,
+    "pearson_r": 0.8977523416191773,
+    "pearson_ci95": [
+      0.6167255666582306,
+      0.9758065091032674
+    ],
+    "pearson_p": 0.0004219718622730362,
+    "spearman_rho": 0.8024353176576853,
+    "spearman_p": 0.005211461766706402,
+    "slope_pp_OA_per_pp_purity": 2.0383691277250495,
+    "sign_agreement": 0.7
+  },
+  "without_strict_removal": {
+    "n": 80,
+    "pearson_r": 0.4900372640360118,
+    "pearson_ci95": [
+      0.3029337576499117,
+      0.6407659154920037
+    ],
+    "pearson_p": 3.95535847735024e-06,
+    "spearman_rho": 0.4324997329815113,
+    "spearman_p": 6.163192579370197e-05,
+    "slope_pp_OA_per_pp_purity": 1.0506053252692062,
+    "sign_agreement": 0.4875
+  },
+  "levels_all_pools": {
+    "n": 120,
+    "pearson_r": 0.9166403818349838,
+    "pearson_ci95": [
+      0.882372016080719,
+      0.9412370564307864
+    ],
+    "pearson_p": 8.099890249471514e-49,
+    "spearman_rho": 0.9137671848613884,
+    "spearman_p": 5.491226380586001e-48,
+    "slope_pp_OA_per_pp_purity": 1.1857682490603871,
+    "sign_agreement": 1.0
+  },
+  "per_rule_mean": {
+    "conflict_removal_only": {
+      "n": 20,
+      "mean_d_purity": 8.09903841975781,
+      "mean_d_OA": 5.043995919033295,
+      "mean_pool_ratio": 0.6229041896882508
+    },
+    "count_matched_score": {
+      "n": 20,
+      "mean_d_purity": 0.834513928358802,
+      "mean_d_OA": 3.3637095930639815,
+      "mean_pool_ratio": 0.8104240574855007
+    },
+    "post_admission_min_score": {
+      "n": 20,
+      "mean_d_purity": 0.10572152822588055,
+      "mean_d_OA": -0.7696590684180163,
+      "mean_pool_ratio": 1.0
+    },
+    "pre_admission_competitive": {
+      "n": 20,
+      "mean_d_purity": 3.499449298090222,
+      "mean_d_OA": 3.695721765203016,
+      "mean_pool_ratio": 0.8104240574855007
+    },
+    "quota_preserving_competitive": {
+      "n": 20,
+      "mean_d_purity": -0.4507034142215621,
+      "mean_d_OA": -1.361992588947699,
+      "mean_pool_ratio": 1.0194430598178976
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "candidate_scores": "6297bc506d263abfb18075ba4fb4f9dde4c47df10e696f84bf2caf7f4b5ad5f6",
+  "lambda": 0.01,
+  "rho": 0.1,
+  "pairs": 38452,
+  "independent": {
+    "pool_size": 3810,
+    "purity": 0.7509186351706036,
+    "sha256": "0e1da8a6a194f27ebed91cb6b207d6fb293cb8ca794dcdad5a30022fd53b8c00"
+  },
+  "pre_admission_competitive": {
+    "pool_size": 2745,
+    "purity": 0.8214936247723132,
+    "sha256": "44d758426a9e0f4fadd2d2f114b7cf88787eccc9f95f1709426f1cc5600871c0"
+  }
+}

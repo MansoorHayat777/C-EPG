@@ -1,0 +1,2117 @@
+{
+  "date_utc": "2026-11-10T14:25:33.034485+00:00",
+  "scope": "Read-only audit; no training; no cached replay asserted",
+  "ranking_rule": "np.lexsort((pixel_id_int64, score_float64)); no score rounding",
+  "original_artifacts_mutated": false,
+  "historical_discrepancies_from_prior_trace": [
+    {
+      "run": "muufl_inductive_v1_pgpl_baseline",
+      "run_pool": 3644,
+      "cached_pool": 3643,
+      "only_run": 1,
+      "only_cache": 0,
+      "shared_relabelled": 1,
+      "cutoff_margin": 6.333e-08
+    },
+    {
+      "run": "muufl_inductive_v1_epg_topk_005",
+      "run_pool": 1965,
+      "cached_pool": 1965,
+      "only_run": 1,
+      "only_cache": 1,
+      "shared_relabelled": 0,
+      "cutoff_margin": 6.706e-08
+    }
+  ],
+  "cases": [
+    {
+      "tag": "MUUFL_rho010_s123",
+      "run": "muufl_inductive_v1_pgpl_baseline",
+      "split": 123,
+      "rho": 0.1,
+      "status": "HISTORICAL_OUTPUT_MISSING",
+      "error": "Run experiment directory unavailable: <WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\experiments\\muufl_inductive_v1_pgpl_baseline"
+    },
+    {
+      "tag": "MUUFL_rho005_s2021",
+      "run": "muufl_inductive_v1_epg_topk_005",
+      "split": 2021,
+      "rho": 0.05,
+      "status": "HISTORICAL_OUTPUT_MISSING",
+      "error": "Run experiment directory unavailable: <WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\experiments\\muufl_inductive_v1_epg_topk_005"
+    }
+  ],
+  "cache_candidates": [
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            432
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            432
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            432
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            860
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            860
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            860
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            548
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            548
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            548
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1090
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1090
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1090
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            496
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            496
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            496
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            989
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            989
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            989
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            424
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            424
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            424
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            846
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            846
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            846
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            533
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            533
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            533
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Trento\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1062
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1062
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1062
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1963
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1963
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1963
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3590
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3590
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3590
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_9999\\rho_0.150\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5071
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5071
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5071
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_9999\\rho_0.200\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            6471
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            6471
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            6471
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1913
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1913
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1913
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3778
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3778
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3778
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_42\\rho_0.150\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5597
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5597
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5597
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_42\\rho_0.200\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            7305
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            7305
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            7305
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1927
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1927
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1927
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3817
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3817
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3817
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_3407\\rho_0.150\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5607
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5607
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5607
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_3407\\rho_0.200\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            7286
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            7286
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            7286
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1965
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1965
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1965
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3769
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3769
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3769
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_2021\\rho_0.150\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5226
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5226
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5226
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_2021\\rho_0.200\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            6415
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            6415
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            6415
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1909
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1909
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1909
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3643
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3643
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3643
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_123\\rho_0.150\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5222
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5222
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5222
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\MUUFL\\split_123\\rho_0.200\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            6633
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            6633
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            6633
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            239
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            239
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            239
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            468
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            468
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            468
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            210
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            210
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            210
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            410
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            410
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            410
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            211
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            211
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            211
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            416
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            416
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            416
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            242
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            242
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            242
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            462
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            462
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            462
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            207
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            207
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            207
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\selector_only\\Houston\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            405
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            405
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            405
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1764
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1764
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1764
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3502
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3502
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3502
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1095
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1095
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1095
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2152
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2152
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2152
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1128
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1128
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1128
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2189
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2189
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2189
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1000
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1000
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1000
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1982
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1982
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1982
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1453
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1453
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1453
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\_superseded_2026-11-08\\augsburg_released_Tsam0.3057_Th0.4603\\augsburg_released\\selector_only\\Augsburg\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2897
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2897
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2897
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1211
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1211
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1211
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2419
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2419
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2419
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1332
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1332
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1332
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2661
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2661
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2661
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1447
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1447
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1447
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2892
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2892
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2892
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            982
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            982
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            982
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1961
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1961
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1961
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1234
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1234
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1234
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\Trento\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2465
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2465
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2465
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\MUUFL\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5613
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5613
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5613
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\MUUFL\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            6014
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            6014
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            6014
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\MUUFL\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5720
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5720
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5720
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\MUUFL\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5969
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5969
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5969
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\raw_data\\selector_only\\MUUFL\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            5618
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            5618
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            5618
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_86753\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3479
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3479
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3479
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_57721\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3792
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3792
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3792
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_31415\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3044
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3044
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3044
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_27182\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            4029
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            4029
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            4029
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_16180\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            4022
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            4022
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            4022
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2218
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2218
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2218
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            4393
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            4393
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            4393
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1491
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1491
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1491
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2923
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2923
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2923
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1445
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1445
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1445
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2795
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2795
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2795
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1225
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1225
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1225
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2430
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2430
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2430
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1774
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1774
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1774
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_released\\selector_only\\Augsburg\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3538
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3538
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3538
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_9999\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1410
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1410
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1410
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_9999\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2789
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2789
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2789
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_42\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1545
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1545
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1545
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_42\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3062
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3062
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3062
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_3407\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1522
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1522
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1522
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_3407\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2999
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2999
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2999
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_2021\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1494
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1494
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1494
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_2021\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            2967
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            2967
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            2967
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_123\\rho_0.050\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            1657
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            1657
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            1657
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    {
+      "path": "study_2027\\results\\extensions\\augsburg_pixel\\selector_only\\Augsburg\\split_123\\rho_0.100\\independent_selection.npz",
+      "arrays": {
+        "selected_ids": {
+          "shape": [
+            3255
+          ],
+          "dtype": "int64"
+        },
+        "selected_labels": {
+          "shape": [
+            3255
+          ],
+          "dtype": "int64"
+        },
+        "selected_scores": {
+          "shape": [
+            3255
+          ],
+          "dtype": "float64"
+        }
+      }
+    }
+  ],
+  "next_step": "Associate each original cached selector pool to the exact same dataset/split/rho and compare IDs and labels, then replay raw candidate generation with frozen normalization and precision. Do not infer cause solely from 6e-8 boundary margins."
+}

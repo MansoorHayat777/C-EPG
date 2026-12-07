@@ -1,0 +1,15 @@
+{
+  "dataset": "DLRMunich",
+  "split": 9999,
+  "model_seed": 3407,
+  "method": "uncontested_first",
+  "OA": 57.225,
+  "AA": 57.225,
+  "kappa": 0.4296666666666667,
+  "n_eval": 8000,
+  "n_pseudo": 2010,
+  "n_expanded": 3135,
+  "warmup_s": 1.11,
+  "expansion_s": 3.93,
+  "finetune_s": 0.28
+}

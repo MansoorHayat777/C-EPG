@@ -1,0 +1,272 @@
+{
+  "note": "Label-free quantile transfer of PGPL thresholds to Augsburg; a documented follow-up choice, not a PGPL setting.",
+  "split": 42,
+  "references": {
+    "Houston": {
+      "T_sam": 0.15,
+      "T_h": 0.3,
+      "lambda_epg": 0.04,
+      "domain_pixels": 11993,
+      "seeds": 30,
+      "q_sam": 0.42616526307012426,
+      "q_h": 0.5960977236721421,
+      "q_joint": 0.28725089635620776,
+      "cache_check": "identical to study_2027/results/selector_only/Houston/split_42/rho_0.100/candidate_scores.npz (4035 candidate pairs; normalization stats identical)"
+    },
+    "Trento": {
+      "T_sam": 0.35,
+      "T_h": 0.6,
+      "lambda_epg": 0.04,
+      "domain_pixels": 24140,
+      "seeds": 30,
+      "q_sam": 0.4463131731565866,
+      "q_h": 0.7335542667771334,
+      "q_joint": 0.3643330571665286,
+      "cache_check": "identical to study_2027/results/selector_only/Trento/split_42/rho_0.100/candidate_scores.npz (10922 candidate pairs; normalization stats identical)"
+    },
+    "MUUFL": {
+      "T_sam": 0.24,
+      "T_h": 2.0,
+      "lambda_epg": 0.04,
+      "domain_pixels": 42928,
+      "seeds": 22,
+      "q_sam": 0.5734951546775997,
+      "q_h": 0.9845089452105852,
+      "q_joint": 0.559634737234439,
+      "cache_check": "identical to study_2027/results/selector_only/MUUFL/split_42/rho_0.100/candidate_scores.npz (38587 candidate pairs; normalization stats identical)"
+    }
+  },
+  "mean_q_sam": 0.4819911969681035,
+  "mean_q_h": 0.771386978553287,
+  "augsburg": {
+    "domain_pixels": 62601,
+    "seeds": 35,
+    "tau_sam_exact": 0.3057495653629303,
+    "tau_h_exact": 0.460267037153244,
+    "tau_sam": 0.3057,
+    "tau_h": 0.4603,
+    "realized_on_pixel_protocol": {
+      "q_sam": 0.48184533793389883,
+      "q_h": 0.7714413507771442,
+      "q_joint": 0.34421175380584973
+    },
+    "realized_on_released_raw_data": {
+      "q_sam": 0.40533480324018595,
+      "q_h": 0.5593035517423189,
+      "q_joint": 0.18410583329339023
+    },
+    "released_domain_pixels": 83452,
+    "a_quantiles": {
+      "0.01": 0.06933951377868652,
+      "0.05": 0.11615151911973953,
+      "0.1": 0.1426752805709839,
+      "0.25": 0.19944831728935242,
+      "0.5": 0.315571129322052
+    },
+    "r_quantiles": {
+      "0.1": 0.02422793209552765,
+      "0.25": 0.06526422500610352,
+      "0.5": 0.17966312170028687,
+      "0.75": 0.4248560070991516,
+      "0.9": 1.0890166759490967
+    }
+  },
+  "sensitivity": {
+    "Houston only": {
+      "q_sam": 0.42616526307012426,
+      "q_h": 0.5960977236721421,
+      "tau_sam": 0.2753,
+      "tau_h": 0.2592
+    },
+    "Trento only": {
+      "q_sam": 0.4463131731565866,
+      "q_h": 0.7335542667771334,
+      "tau_sam": 0.2855,
+      "tau_h": 0.3976
+    },
+    "MUUFL only": {
+      "q_sam": 0.5734951546775997,
+      "q_h": 0.9845089452105852,
+      "tau_sam": 0.3603,
+      "tau_h": 2.512
+    },
+    "Trento + MUUFL mean": {
+      "q_sam": 0.5099041639170931,
+      "q_h": 0.8590316059938593,
+      "tau_sam": 0.3215,
+      "tau_h": 0.7618
+    }
+  },
+  "threshold_pairs_on_augsburg": {
+    "calibrated (this transfer)": {
+      "T_sam": 0.3057,
+      "T_h": 0.4603,
+      "q_sam": 0.48184533793389883,
+      "q_h": 0.7714413507771442,
+      "q_joint": 0.34421175380584973,
+      "candidates_per_class": {
+        "1": 4087,
+        "2": 958,
+        "3": 4373,
+        "4": 12516,
+        "5": 1705,
+        "6": 3178,
+        "7": 4053
+      },
+      "unique_candidates": 24858,
+      "multi_claimed_candidates": 6004,
+      "released_raw_data": {
+        "q_sam": 0.40533480324018595,
+        "q_h": 0.5593035517423189,
+        "q_joint": 0.18410583329339023,
+        "candidates_per_class": {
+          "1": 4412,
+          "2": 3148,
+          "3": 691,
+          "4": 5484,
+          "5": 5995,
+          "6": 393,
+          "7": 1964
+        },
+        "unique_candidates": 19474,
+        "multi_claimed_candidates": 2603
+      }
+    },
+    "PGPL function defaults (no override)": {
+      "T_sam": 0.15,
+      "T_h": 0.75,
+      "q_sam": 0.11723454896886631,
+      "q_h": 0.8572067538857207,
+      "q_joint": 0.1035127234389227,
+      "candidates_per_class": {
+        "1": 943,
+        "2": 1,
+        "3": 595,
+        "4": 3782,
+        "5": 172,
+        "6": 319,
+        "7": 885
+      },
+      "unique_candidates": 6501,
+      "multi_claimed_candidates": 196,
+      "released_raw_data": {
+        "q_sam": 0.06652926233044146,
+        "q_h": 0.7293653836936203,
+        "q_joint": 0.04358193931841058,
+        "candidates_per_class": {
+          "1": 1457,
+          "2": 3,
+          "3": 38,
+          "4": 1128,
+          "5": 394,
+          "6": 157,
+          "7": 507
+        },
+        "unique_candidates": 3646,
+        "multi_claimed_candidates": 38
+      }
+    },
+    "Houston values copied unchanged": {
+      "T_sam": 0.15,
+      "T_h": 0.3,
+      "q_sam": 0.11723454896886631,
+      "q_h": 0.644063193878692,
+      "q_joint": 0.07397645405025478,
+      "candidates_per_class": {
+        "1": 521,
+        "2": 0,
+        "3": 497,
+        "4": 2648,
+        "5": 133,
+        "6": 259,
+        "7": 731
+      },
+      "unique_candidates": 4654,
+      "multi_claimed_candidates": 135,
+      "released_raw_data": {
+        "q_sam": 0.06652926233044146,
+        "q_h": 0.4156281455207784,
+        "q_joint": 0.023690265062550928,
+        "candidates_per_class": {
+          "1": 698,
+          "2": 1,
+          "3": 28,
+          "4": 596,
+          "5": 309,
+          "6": 68,
+          "7": 305
+        },
+        "unique_candidates": 1999,
+        "multi_claimed_candidates": 6
+      }
+    },
+    "Trento values copied unchanged": {
+      "T_sam": 0.35,
+      "T_h": 0.6,
+      "q_sam": 0.5577227200843436,
+      "q_h": 0.8268877493969745,
+      "q_joint": 0.43544032842925834,
+      "candidates_per_class": {
+        "1": 6336,
+        "2": 1665,
+        "3": 6365,
+        "4": 15076,
+        "5": 3061,
+        "6": 4567,
+        "7": 5775
+      },
+      "unique_candidates": 31821,
+      "multi_claimed_candidates": 10853,
+      "released_raw_data": {
+        "q_sam": 0.4999880170637013,
+        "q_h": 0.6439749796290083,
+        "q_joint": 0.27845947370943774,
+        "candidates_per_class": {
+          "1": 6570,
+          "2": 6816,
+          "3": 1361,
+          "4": 9660,
+          "5": 9361,
+          "6": 728,
+          "7": 3621
+        },
+        "unique_candidates": 30868,
+        "multi_claimed_candidates": 6853
+      }
+    },
+    "MUUFL values copied unchanged": {
+      "T_sam": 0.24,
+      "T_h": 2.0,
+      "q_sam": 0.34823724860625227,
+      "q_h": 0.9645532818964553,
+      "q_joint": 0.3287008194757272,
+      "candidates_per_class": {
+        "1": 5776,
+        "2": 121,
+        "3": 2602,
+        "4": 11630,
+        "5": 938,
+        "6": 2047,
+        "7": 4014
+      },
+      "unique_candidates": 20857,
+      "multi_claimed_candidates": 6022,
+      "released_raw_data": {
+        "q_sam": 0.2443560370033073,
+        "q_h": 0.9367061304702105,
+        "q_joint": 0.2173584815223122,
+        "candidates_per_class": {
+          "1": 9872,
+          "2": 661,
+          "3": 363,
+          "4": 4579,
+          "5": 3350,
+          "6": 469,
+          "7": 1893
+        },
+        "unique_candidates": 18441,
+        "multi_claimed_candidates": 2595
+      }
+    }
+  }
+}

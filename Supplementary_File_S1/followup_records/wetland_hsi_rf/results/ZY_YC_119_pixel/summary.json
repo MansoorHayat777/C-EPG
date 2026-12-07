@@ -1,0 +1,194 @@
+{
+  "means": {
+    "support_only": {
+      "mean_OA": 96.4093,
+      "mean_AA": 94.5062,
+      "n_model_runs": 15
+    },
+    "independent": {
+      "mean_OA": 93.3814,
+      "mean_AA": 94.5754,
+      "n_model_runs": 15
+    },
+    "post_admission_min_score": {
+      "mean_OA": 93.7985,
+      "mean_AA": 94.8343,
+      "n_model_runs": 15
+    },
+    "pre_admission_competitive": {
+      "mean_OA": 98.4531,
+      "mean_AA": 96.9575,
+      "n_model_runs": 15
+    },
+    "greedy_class_matched": {
+      "mean_OA": 98.4295,
+      "mean_AA": 96.9262,
+      "n_model_runs": 15
+    },
+    "uncontested_first_matched": {
+      "mean_OA": 96.5184,
+      "mean_AA": 91.5843,
+      "n_model_runs": 15
+    },
+    "random_class_matched": {
+      "mean_OA": 89.9919,
+      "mean_AA": 85.76,
+      "n_model_runs": 15
+    },
+    "owner_random_rank_matched": {
+      "mean_OA": 94.8534,
+      "mean_AA": 94.0698,
+      "n_model_runs": 15
+    }
+  },
+  "paired_contrasts": {
+    "support_only": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 2.0438,
+      "positive_splits": 4,
+      "paired_by_split": [
+        7.09107,
+        0.72906,
+        0.76164,
+        -0.17106,
+        1.8084
+      ],
+      "t_95_CI": [
+        -1.566,
+        5.6537
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "independent": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 5.0717,
+      "positive_splits": 5,
+      "paired_by_split": [
+        6.44347,
+        0.84718,
+        6.8304,
+        11.15999,
+        0.07738
+      ],
+      "t_95_CI": [
+        -0.6464,
+        10.7898
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "post_admission_min_score": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 4.6546,
+      "positive_splits": 5,
+      "paired_by_split": [
+        4.54953,
+        0.79016,
+        6.69192,
+        11.2333,
+        0.00814
+      ],
+      "t_95_CI": [
+        -1.0342,
+        10.3434
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "greedy_class_matched": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 0.0236,
+      "positive_splits": 1,
+      "paired_by_split": [
+        0.0,
+        0.0,
+        0.0,
+        0.11812,
+        0.0
+      ],
+      "t_95_CI": [
+        -0.042,
+        0.0892
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "uncontested_first_matched": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 1.9347,
+      "positive_splits": 5,
+      "paired_by_split": [
+        2.52118,
+        2.1261,
+        0.51319,
+        2.59857,
+        1.9143
+      ],
+      "t_95_CI": [
+        0.888,
+        2.9814
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "random_class_matched": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 8.4612,
+      "positive_splits": 5,
+      "paired_by_split": [
+        8.11339,
+        8.26817,
+        10.28836,
+        5.94656,
+        9.68964
+      ],
+      "t_95_CI": [
+        6.3716,
+        10.5509
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    },
+    "owner_random_rank_matched": {
+      "n_independent_splits": 5,
+      "mean_OA_difference": 3.5997,
+      "positive_splits": 5,
+      "paired_by_split": [
+        2.77371,
+        3.62903,
+        4.45992,
+        3.45389,
+        3.68198
+      ],
+      "t_95_CI": [
+        2.8518,
+        4.3476
+      ],
+      "interpretation": "Exploratory; split-level t interval, not independent spatial acquisitions"
+    }
+  },
+  "settings": {
+    "data_root": "data\\_incoming\\Wetland_Zenodo\\extracted\\wetland\\dataset",
+    "out": "study_2027\\wetland_v3\\20261109_173351\\ZY_YC_119_pixel",
+    "scene": "ZY_YC_119",
+    "protocol": "pixel",
+    "splits": "42,123,2021,3407,9999",
+    "model_seeds": "2026,1337,3407",
+    "shots": 5,
+    "candidate_n": 20000,
+    "gate": 0.2,
+    "rho": 0.1,
+    "pca": 20,
+    "trees": 120,
+    "tile": 32,
+    "buffer": 3,
+    "test_fraction": 0.2
+  },
+  "warning": "Exploratory HSI-only RF experiments. No LiDAR. Same-scene pixel experiment is not spatially independent. Controls with proposed-derived quotas are diagnostic and not deployable baselines without those quotas.",
+  "audit_flags": {
+    "all_eval_candidate_disjoint": true,
+    "all_eval_support_disjoint": true,
+    "class_matched_same_as_proposed_splits": {
+      "greedy_class_matched": 4,
+      "uncontested_first_matched": 0,
+      "random_class_matched": 0,
+      "owner_random_rank_matched": 0
+    },
+    "infeasible_controls": {}
+  }
+}

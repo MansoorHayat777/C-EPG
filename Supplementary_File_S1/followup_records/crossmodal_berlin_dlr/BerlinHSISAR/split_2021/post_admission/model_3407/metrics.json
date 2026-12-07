@@ -1,0 +1,15 @@
+{
+  "dataset": "BerlinHSISAR",
+  "split": 2021,
+  "model_seed": 3407,
+  "method": "post_admission",
+  "OA": 43.2875,
+  "AA": 52.90039853319697,
+  "kappa": 0.2995534209200328,
+  "n_eval": 8000,
+  "n_pseudo": 4521,
+  "n_expanded": 2676,
+  "warmup_s": 2.75,
+  "expansion_s": 6.96,
+  "finetune_s": 0.44
+}

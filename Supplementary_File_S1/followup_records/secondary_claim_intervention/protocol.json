@@ -1,0 +1,23 @@
+{
+  "splits": [
+    42,
+    123,
+    2021,
+    3407,
+    9999
+  ],
+  "model_seeds": [
+    2026,
+    1337,
+    3407
+  ],
+  "rho": 0.1,
+  "max_candidates": 20000,
+  "max_eval": 8000,
+  "gate_sam": 0.15,
+  "gate_height": 0.75,
+  "intervention": "secondary-claim thinning, best claim preserved; not independent manipulation of physical overlap",
+  "methodology": "MUUFL HSI+LiDAR pixel RF diagnostic; NOT PGPL/CPST full neural training",
+  "protocol": "train-mask five support samples per class, fixed held-out test mask; PCA fitted without test mask; shared classifier seeds",
+  "limitations": "pixel-neighbour correlations remain; class quota derived from proposed is a diagnostic oracle; fixed-owner budget comparisons can have infeasible quotas"
+}

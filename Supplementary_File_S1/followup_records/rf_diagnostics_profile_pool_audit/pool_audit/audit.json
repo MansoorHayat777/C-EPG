@@ -1,0 +1,4717 @@
+{
+  "cases": [
+    {
+      "dataset": "MUUFL",
+      "rho": 0.1,
+      "split": 123,
+      "historical_experiment": "muufl_inductive_v1_pgpl_baseline",
+      "reconciliation_status": "unresolved until run and cache selected IDs are shown identical under a single fixed precision/tie rule",
+      "historical_difference": "run 3644 vs cache 3643; one missing sample and one relabeled shared pixel",
+      "historical_boundary_cost_margin": "6.333e-08"
+    },
+    {
+      "dataset": "MUUFL",
+      "rho": 0.05,
+      "split": 2021,
+      "historical_experiment": "muufl_inductive_v1_epg_topk_005",
+      "reconciliation_status": "unresolved until run and cache selected IDs are shown identical under a single fixed precision/tie rule",
+      "historical_difference": "run 1965 vs cache 1965; one swap near admission cutoff",
+      "historical_boundary_cost_margin": "6.706e-08"
+    }
+  ],
+  "matching_selection_artifacts": [
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_quota_preserving_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1793996398328109900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_quota_preserving_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1793996398327106100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_pre_admission_competitive_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794111187436097100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_pre_admission_competitive_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794111187435095600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_pre_admission_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794177747992334000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_pre_admission_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794177747990333200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_post_admission_min_score_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794111552460162700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_post_admission_min_score_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794111552457163000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_post_admission_min_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005606722137000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_post_admission_min_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005606720136600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794110814027076100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794110814023567700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794177933954719600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794177933952719900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794024859886586100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_fixed_ids_independent_labels\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794024859884584200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_count_matched_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005889930482500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_count_matched_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005889929484200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_conflict_removal_only\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794006173093202600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_conflict_removal_only\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794006173092202400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_class_count_matched_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794111923579727400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_class_count_matched_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794111923578724100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_class_count_matched_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794019772217368200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_class_count_matched_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794019772216369000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_uniform_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794129882720453300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_uniform_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794129882718946400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_uncontested_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794130149528716800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_uncontested_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794130149527214000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_proportional_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794129615955527700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r100_budget_proportional_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794129615954521000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_quota_preserving_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1793996340187701200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_quota_preserving_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1793996340185700300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_pre_admission_competitive_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794104227204217700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_pre_admission_competitive_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794104227202217200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_pre_admission_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794179399190313700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_pre_admission_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794179399189312300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_post_admission_min_score_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794104465141019900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_post_admission_min_score_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794104465140017300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_post_admission_min_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794004788200387200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_post_admission_min_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794004788199385200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794103981519676200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794103981518676300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794179549821003900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794179549819999800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_fixed_ids_independent_labels\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794023806830076900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_fixed_ids_independent_labels\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794023806828076900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_count_matched_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005018442455300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_count_matched_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005018441451000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_conflict_removal_only\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005249684391200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_conflict_removal_only\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005249683387400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_class_count_matched_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794104708707000600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_class_count_matched_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794104708705999200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_class_count_matched_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794018820392995900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_class_count_matched_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794018820381484000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_uniform_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794133266963297900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_uniform_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794133266962298000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_uncontested_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794133464093119900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_uncontested_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794133464092118900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_proportional_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794133067730410200,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s2021_r050_budget_proportional_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794133067729408100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_quota_preserving_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1793996105390440000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_quota_preserving_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1793996105389438100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_pre_admission_competitive_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794109521393600300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_pre_admission_competitive_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794109521390600100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_pre_admission_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794177371162341400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_pre_admission_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794177371160834100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_post_admission_min_score_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794109951533070300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_post_admission_min_score_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794109951532069600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_post_admission_min_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794004758335471900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_post_admission_min_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794004758334474000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794109088287489800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794109088285488600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794177557164427400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794177557164427400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_fixed_ids_independent_labels\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794024624275406800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_fixed_ids_independent_labels\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794024624274406600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_count_matched_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005048887629900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_count_matched_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005048885630000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_conflict_removal_only\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794005336084990000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_conflict_removal_only\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794005336083989600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_class_count_matched_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794110382657370500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_class_count_matched_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794110382656368800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_class_count_matched_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794019570656225300,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_class_count_matched_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794019570655225600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_uniform_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794129086314896400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_uniform_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794129086312895600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_uncontested_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794129343057001600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_uncontested_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794129343056000100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_proportional_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794128822733866600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r100_budget_proportional_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794128822731864800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_quota_preserving_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1793996115462838700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_quota_preserving_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1793996115460839500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_pre_admission_competitive_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794103177553746100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_pre_admission_competitive_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794103177552744800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_pre_admission_competitive\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794179109835034000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_pre_admission_competitive\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794179109834028900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_post_admission_min_score_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794103448010288700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_post_admission_min_score_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794103448008288500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_post_admission_min_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794004122298016100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_post_admission_min_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794004122295018100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794102913030123700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794102913028120400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794179255100908600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794179255099405100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_fixed_ids_independent_labels\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794023612630276600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_fixed_ids_independent_labels\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794023612627276700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_count_matched_score\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794004342717674000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_count_matched_score\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794004342716672700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_conflict_removal_only\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794004570528134600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_conflict_removal_only\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794004570525463800,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_class_count_matched_independent_raw\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794103713885237100,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_class_count_matched_independent_raw\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794103713883236900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_class_count_matched_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794018532495871500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_class_count_matched_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794018532494340500,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_uniform_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794132690450524000,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_uniform_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794132690449522900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_uncontested_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794132871892344400,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_uncontested_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794132871891342900,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_proportional_independent\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1794132506008091600,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\trento_s123_r050_budget_proportional_independent\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1794132506007090700,
+      "shape": [
+        166,
+        600
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r200_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794167092576775400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r200_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794167092576273400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r200_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794167476075929300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r200_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794167476074928200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r150_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794162733165610300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r150_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794162733164610200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r150_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794163052707573300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r150_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794163052706572200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_quota_preserving_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793993926342831700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_quota_preserving_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793993926341829800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794090539438472900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794090539437471500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794158165236358500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794158165235356700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794157587953687000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794157587952687200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794172784069749700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794172784068749700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794091073043487000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794091073035484100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794158403864886400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794158403863885000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794157826228708000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794157826227706900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793999944942334600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793999944941331900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794089708177590500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794089708176589000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794173061687131900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794173061685633800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_fixed_ids_independent_labels\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794022297339421800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_fixed_ids_independent_labels\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794022297338421800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_count_matched_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794000555182199300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_count_matched_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794000555181195400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_conflict_removal_only\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794000963513122300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_conflict_removal_only\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794000963512120400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794091897715144100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794091897714143900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794150145678189800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794150145677189800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794149026868419000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794149026866915500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794017318351257800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_class_count_matched_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794017318350256600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794138376731016700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794138376730015200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794150616158839000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794150616157838300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794149671636072700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794149671636072700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794120668156352700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uniform_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794120668155349300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794138866079648300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794138866078646500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794150851737575900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794150851736576900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794149906671750700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794149906670749600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794121059942181200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_uncontested_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794121059940429600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794137889100162100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794137889099161500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794150382351664400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794150382350160400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794149401310359800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794149401308358300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794120272462499700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r100_budget_proportional_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794120272462499700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_quota_preserving_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793994753214053800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_quota_preserving_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793994753213053900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794175718935382100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794175718934382200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794000869959109800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794000869958106900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794175890133325000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794175890132323500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_fixed_ids_independent_labels\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794020910810908600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_fixed_ids_independent_labels\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794020910809906300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_count_matched_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794001249657634400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_count_matched_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794001249656633700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_conflict_removal_only\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794001492114442500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_conflict_removal_only\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794001492112438400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_class_count_matched_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794016029164406400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_class_count_matched_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794016029163406500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_uniform_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794125868171595100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_uniform_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794125868170090800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_uncontested_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794126113804353100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_uncontested_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794126113802850400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_proportional_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794125614080761500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s2021_r050_budget_proportional_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794125614079760400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r200_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794166125530614000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r200_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794166125529613100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r200_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794166548155681800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r200_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794166548154678000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r150_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794161941720141100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r150_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794161941720141100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r150_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794162284743960900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r150_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794162284743960900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_quota_preserving_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793993392285776600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_quota_preserving_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793993392284274000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794087797181906100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794087797179903500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794157000896429500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794157000895429300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794156417898489800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794156417897485200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794172079510210300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794172079507688400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794088357448906000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794088357446906700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794157250507265800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794157250506265100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794156667043900800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794156667042899600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793998571776685800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793998571774685700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794087009379342000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794087009378340600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794172390052623900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794172390050624400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_fixed_ids_independent_labels\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794021919230455900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_fixed_ids_independent_labels\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794021919229455800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_count_matched_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793999132333967800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_count_matched_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793999132333967800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_conflict_removal_only\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793999586970423900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_conflict_removal_only\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793999586969424500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794089144262251800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794089144261252000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794147382469570800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794147382467565000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794145743608143400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794145743607143200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794016997042768900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_class_count_matched_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794016997040769100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794136876076847200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794136876075846500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794148204235938200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794148204234936900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794146564694086100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794146564693069300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794119427809719600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uniform_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794119427806717600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794137381101592500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794137381100589100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794148611048239400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794148611045239500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794146974391526800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794146974389888300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794119848724076100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_uncontested_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794119848724076100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_raw\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794136369487106000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_raw\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794136369486105800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_m3407\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794147791879409500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_m3407\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794147791878409900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_m1337\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794146152670203600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent_m1337\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794146152669203800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794119009023623700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r100_budget_proportional_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794119009022622400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_quota_preserving_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793994374429510300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_quota_preserving_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793994374426502100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_pre_admission_competitive\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794175285014759400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_pre_admission_competitive\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794175285013767900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_post_admission_min_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1793999967539982700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_post_admission_min_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1793999967538983900,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794175482506887600,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794175482505894100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_fixed_ids_independent_labels\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794020658068661300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_fixed_ids_independent_labels\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794020658061156500,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_count_matched_score\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794000341497954100,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_count_matched_score\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794000341496953000,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_conflict_removal_only\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794000629827865200,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_conflict_removal_only\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794000629826863300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_class_count_matched_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794015797919390400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_class_count_matched_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794015797916389300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_uniform_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794125065594237800,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_uniform_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794125065593231400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_uncontested_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794125341232102400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_uncontested_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794125341230102700,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_proportional_independent\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1794124799502281400,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\muufl_s123_r050_budget_proportional_independent\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1794124799501280300,
+      "shape": [
+        325,
+        220
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "study_2027\\results\\experiments\\houston_s123_r050_independent\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1794170613429090100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\houston_s123_r050_independent\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1794170613425586000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794250866628185200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794250866626187700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794232985160542200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794232985159547400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794197112504912300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794197112503911200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794242351916787100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794242351914788900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794222609704376900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794222609703376500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794184952141045000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_pre_admission_competitive\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794184952139045200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794251099857802900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794251099856295000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794233319960747200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794233319957754700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794197753375118200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794197753374116700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794242639923957200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794242639921958700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794222848314737500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794222848313737400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794185654594317100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_post_admission_min_score\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794185654592814700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794197425251913000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794197425251913000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794185282509247200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794185282507431700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794251346876128400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794251346874128500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794233675221363200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794233675218668000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794198100629894000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794198100627890400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794242967088095700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794242967087095100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794223116618055600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794223116617045600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794186025436434900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_class_count_matched_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794186025434434500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794252055914445900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794252055912433300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794234679376781400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794234679373770800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794198721514825700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794198721513824100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794243827900785600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794243827898785000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794223837627296800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794223837626290600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794186685620424500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uniform_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794186685619425400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794251586454438900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794251586452439800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794234010333541400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794234010332549000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794199032423929500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794199032422928200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794243255887881500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794243255885114200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794223359922859000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794223359921858900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794187010568485400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_uncontested_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794187010567485300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794251818047289400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794251818045785200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794234346521401900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794234346518407000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794198424328943400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794198424327943900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794243547201071900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794243547200071700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794223596864109100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794223596863180400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794186355220400100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r100_budget_proportional_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794186355218398500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_pre_admission_competitive_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794215173423114600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_pre_admission_competitive_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794215173422113300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_pre_admission_competitive\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794207518837271600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_pre_admission_competitive\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794207518836269800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_post_admission_min_score_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794215597266157100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_post_admission_min_score_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794215597264155700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_post_admission_min_score\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794207953794503900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_post_admission_min_score\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794207953793503500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794215381159413600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794215381158413200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794207722522698600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794207722521697200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_class_count_matched_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794215810643744600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_class_count_matched_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794215810642741400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_class_count_matched_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794208185382780900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_class_count_matched_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794208185381779400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uniform_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794216227702180200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uniform_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794216227701178100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uniform_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794208605459319500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uniform_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794208605458318100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uncontested_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794216435737803200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uncontested_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794216435736799500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uncontested_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794208808941409800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_uncontested_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794208808940408700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_proportional_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794216019719907800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_proportional_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794216019718906200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_proportional_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794208396420520700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s2021_r050_budget_proportional_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794208396419519600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794249158207705500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794249158206707500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794230554643122500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794230554640403300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794194391612219300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794194391611218100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794240692476162600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794240692474163000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794221144247677700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794221144246668700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794182647671297000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_pre_admission_competitive\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794182647669295100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794249435916202100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794249435914201800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794230954589005000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794230954587005500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794195198527022300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794195198526019000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794240953872474300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794240953870474600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794221374457222700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794221374456220700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794183344080158900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_post_admission_min_score\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794183344079159700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794194768512023000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794194768511023300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794182953167175100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794182953166171700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794249754314744100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794249754312750200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794231412330195900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794231412329195400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794195628376602100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794195628376099700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794241287778511600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794241287776668600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794221671187031400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794221671186029600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794183732102959500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_class_count_matched_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794183732100957500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794250588343627800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794250588341634800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794232602874286900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794232602871367700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794196380925436600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794196380924432500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794242085555990600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794242085554989700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794222390830836500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794222390828897900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794184350506680400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uniform_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794184350505680800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794250032878712000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794250032877711000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794231811572953400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794231811570862100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794196747244707600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794196747243707000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794241551223415000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794241551221415300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794221944451527200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794221944450525800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794184652068814000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_uncontested_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794184652067814100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794250310758696500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794250310756692800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794232208576425500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794232208574425500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794196000820352200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794196000818849400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_m3407\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794241813711513600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_m3407\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794241813708574300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_m1337\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794222169216503700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent_m1337\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794222169215503300
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794184038876602000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r100_budget_proportional_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794184038875097700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_pre_admission_competitive_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794213474224535500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_pre_admission_competitive_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794213474222536000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_pre_admission_competitive\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794206051871747900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_pre_admission_competitive\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794206051870745800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_post_admission_min_score_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794213969957114600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_post_admission_min_score_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794213969956113000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_post_admission_min_score\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794206488299682000
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_post_admission_min_score\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794206488298680500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794213707535330500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794213707534329100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794206247416204700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794206247414198600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_class_count_matched_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794214234406976400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_class_count_matched_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794214234405976700
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_class_count_matched_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794206733362786100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_class_count_matched_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794206733361785200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uniform_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794214700146508900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uniform_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794214700145508800
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uniform_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794207127363685200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uniform_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794207127362183400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uncontested_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794214935513332600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uncontested_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794214935512331200
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uncontested_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794207318256674500
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_uncontested_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794207318255673600
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_proportional_independent_rel\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794214467345518900
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_proportional_independent_rel\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794214467344517100
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_proportional_independent\\Augsburg\\epg_labels.npy",
+      "bytes": 1288288,
+      "mtime_ns": 1794206933121277400
+    },
+    {
+      "path": "study_2027\\results\\experiments\\augsburg_s123_r050_budget_proportional_independent\\Augsburg\\epg_selection_mask.npy",
+      "bytes": 161148,
+      "mtime_ns": 1794206933118277600
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_pgpl_baseline_split2021\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1788108387228270600
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_pgpl_baseline_split2021\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1788108387226748700
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_pgpl_baseline_split123\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1788108258348224800
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_pgpl_baseline_split123\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1788108258346878400
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_epg_topk_005_split2021\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1790258198958690100
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_epg_topk_005_split2021\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1790258198957689900
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_epg_topk_005_split123\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1790258110505167900
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_epg_topk_005_split123\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1790258110504168700
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_topk_010_split2021\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1790258714112227300
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_topk_010_split2021\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1790258714111226400
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_topk_010_split123\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1790258579382951900
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_topk_010_split123\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1790258579382951900
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_split2021\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1788109532377681200
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_split2021\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1788109532376675000
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_split123\\Trento\\epg_labels.npy",
+      "bytes": 796928,
+      "mtime_ns": 1788109436309647200
+    },
+    {
+      "path": "results\\experiments\\trento_inductive_v1_competitive_epg_split123\\Trento\\epg_selection_mask.npy",
+      "bytes": 99728,
+      "mtime_ns": 1788109436308631400
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_reliability_crossproto_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787898401261909900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_reliability_crossproto_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787898401260543700
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_reliability_crossproto_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787886036693828600
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_reliability_crossproto_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787886036692831900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_pgpl_baseline_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787443386498849900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_pgpl_baseline_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787443386496856800
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_pgpl_baseline_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787443127178661900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_pgpl_baseline_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787443127177484800
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_v1_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787454219354679200
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_v1_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787454219353682600
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_v1_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787451778693999700
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_v1_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787451778693002700
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_temporal_only_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787486843502247800
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_temporal_only_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787486843501236100
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_temporal_only_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787480076329530600
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_temporal_only_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787480076328525800
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_cross_only_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787469932409682000
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_cross_only_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787469932408685000
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_cross_only_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787466377622831300
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_mpsc_cross_only_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787466377621834300
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_epg_topk_005_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787879417266621700
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_epg_topk_005_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787879417265592900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_epg_topk_005_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787879207133827000
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_epg_topk_005_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787879207132812300
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_010_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1790259456025972500
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_010_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1790259456025972500
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_010_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1790259236356675700
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_010_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1790259236355674600
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_005_split2021\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787973883798467900
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_005_split2021\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787973883794923100
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_005_split123\\MUUFL\\epg_labels.npy",
+      "bytes": 572128,
+      "mtime_ns": 1787973760643764800
+    },
+    {
+      "path": "results\\experiments\\muufl_inductive_v1_competitive_epg_topk_005_split123\\MUUFL\\epg_selection_mask.npy",
+      "bytes": 71628,
+      "mtime_ns": 1787973760639931000
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_pgpl_baseline_split2021\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788096734776011300
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_pgpl_baseline_split2021\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788096734773972900
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_pgpl_baseline_split123\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788096602192452600
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_pgpl_baseline_split123\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788096602189462600
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_topk_010_split2021\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788111333446817000
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_topk_010_split2021\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788111333444790800
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_topk_010_split123\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788111208880630100
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_topk_010_split123\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788111208878194900
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_split2021\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788109019952994800
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_split2021\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788109019949688700
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_split123\\Houston\\epg_labels.npy",
+      "bytes": 5318888,
+      "mtime_ns": 1788108905607311500
+    },
+    {
+      "path": "results\\experiments\\houston_inductive_v1_competitive_epg_split123\\Houston\\epg_selection_mask.npy",
+      "bytes": 664973,
+      "mtime_ns": 1788108905603975600
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s2021_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794262255218563800
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s2021_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794262255187251900
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s2021_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794262791364572400
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s2021_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794262791334893800
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s123_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794261225383882100
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s123_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794261225354363800
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s123_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794261649624981000
+    },
+    {
+      "path": "results\\experiments\\h2018pilot_s123_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794261649587513300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794275676563308500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794275676526794700
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794275207205800300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794275207176058700
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794274740831002400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794274740802933000
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794274979212850400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794274979183852500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794275454582686100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m3407_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794275454551436200
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794273343697369300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794273343669164000
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794272833352652800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794272833321000600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794272363520396600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794272363487958300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794272604713019300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794272604683772600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794273113796956100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m2026_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794273113768325200
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794274509253266900
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794274509225411600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794274037225326800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794274037196553600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794273574841171400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794273574811776600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794273810943406100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794273810915403600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794274280143037400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s2021_m1337_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794274280112986500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794272123177789800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794272123148786400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794271642752873400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794271642721181900
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794271156596811400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794271156564898700
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794271408305367500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794271408275440900
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794271893531555500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m3407_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794271893496235400
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794269730686236800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794269730656678800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794269248290036200
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794269248261035600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794268731781862100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794268731751570800
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794269018548729100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794269018518708200
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794269496976043300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m2026_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794269496941022100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_uncontested_first_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794270919624902300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_uncontested_first_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794270919595226500
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_post_admission_min_score\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794270442286532900
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_post_admission_min_score\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794270442258519100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_independent\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794269971108687100
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_independent\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794269971079758300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_competitive\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794270218966057600
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_competitive\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794270218934682300
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_class_count_matched\\Houston2018Pilot\\epg_labels.npy",
+      "bytes": 45849216,
+      "mtime_ns": 1794270686430290700
+    },
+    {
+      "path": "results\\experiments\\h18ctrl_s123_m1337_class_count_matched\\Houston2018Pilot\\epg_selection_mask.npy",
+      "bytes": 5731264,
+      "mtime_ns": 1794270686400285500
+    }
+  ],
+  "found_selection_files": 1956,
+  "important": "A near-cutoff FP difference is an explanation, not a proof that saved pools match. Do not silently replace previously trained results. Re-run both cases using the same frozen float64 normalization, score precision, deterministic (cost,pixel_id) ordering and compare exact IDs/labels before declaring resolved.",
+  "recommended_invariant": "Every trained arm should retain a cryptographic hash of its actual selected (pixel_id,class_id) pairs and of its cached candidates."
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "competitive",
+    "n_completed": 15,
+    "mean_OA": 42.3458,
+    "sd_run_OA": 5.7671
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "independent",
+    "n_completed": 15,
+    "mean_OA": 39.9883,
+    "sd_run_OA": 3.7476
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "post_admission",
+    "n_completed": 15,
+    "mean_OA": 39.3625,
+    "sd_run_OA": 4.0124
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "method": "uncontested_first",
+    "n_completed": 15,
+    "mean_OA": 34.1442,
+    "sd_run_OA": 3.5288
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus independent",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 2.3575,
+    "CI95_split_level": [
+      -1.5242,
+      6.2392
+    ],
+    "positive_splits": 4
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus post_admission",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 2.9833,
+    "CI95_split_level": [
+      -1.6487,
+      7.6153
+    ],
+    "positive_splits": 4
+  },
+  {
+    "dataset": "BerlinHSISAR",
+    "comparison": "competitive minus uncontested_first",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 8.2017,
+    "CI95_split_level": [
+      -1.2066,
+      17.6099
+    ],
+    "positive_splits": 4
+  },
+  {
+    "dataset": "DLRBerlin",
+    "method": "competitive",
+    "n_completed": 15,
+    "mean_OA": 65.1408,
+    "sd_run_OA": 6.4121
+  },
+  {
+    "dataset": "DLRBerlin",
+    "method": "independent",
+    "n_completed": 15,
+    "mean_OA": 64.61,
+    "sd_run_OA": 6.0242
+  },
+  {
+    "dataset": "DLRBerlin",
+    "method": "post_admission",
+    "n_completed": 15,
+    "mean_OA": 64.51,
+    "sd_run_OA": 6.2133
+  },
+  {
+    "dataset": "DLRBerlin",
+    "method": "uncontested_first",
+    "n_completed": 15,
+    "mean_OA": 64.375,
+    "sd_run_OA": 6.7086
+  },
+  {
+    "dataset": "DLRBerlin",
+    "comparison": "competitive minus independent",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 0.5308,
+    "CI95_split_level": [
+      -0.777,
+      1.8387
+    ],
+    "positive_splits": 3
+  },
+  {
+    "dataset": "DLRBerlin",
+    "comparison": "competitive minus post_admission",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 0.6308,
+    "CI95_split_level": [
+      -1.0401,
+      2.3018
+    ],
+    "positive_splits": 3
+  },
+  {
+    "dataset": "DLRBerlin",
+    "comparison": "competitive minus uncontested_first",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 0.7658,
+    "CI95_split_level": [
+      -2.7396,
+      4.2713
+    ],
+    "positive_splits": 2
+  },
+  {
+    "dataset": "DLRMunich",
+    "method": "competitive",
+    "n_completed": 15,
+    "mean_OA": 59.6267,
+    "sd_run_OA": 4.6118
+  },
+  {
+    "dataset": "DLRMunich",
+    "method": "independent",
+    "n_completed": 15,
+    "mean_OA": 59.5642,
+    "sd_run_OA": 4.8434
+  },
+  {
+    "dataset": "DLRMunich",
+    "method": "post_admission",
+    "n_completed": 15,
+    "mean_OA": 59.6675,
+    "sd_run_OA": 4.4448
+  },
+  {
+    "dataset": "DLRMunich",
+    "method": "uncontested_first",
+    "n_completed": 15,
+    "mean_OA": 60.1075,
+    "sd_run_OA": 4.5205
+  },
+  {
+    "dataset": "DLRMunich",
+    "comparison": "competitive minus independent",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": 0.0625,
+    "CI95_split_level": [
+      -0.9341,
+      1.0591
+    ],
+    "positive_splits": 3
+  },
+  {
+    "dataset": "DLRMunich",
+    "comparison": "competitive minus post_admission",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": -0.0408,
+    "CI95_split_level": [
+      -0.8976,
+      0.816
+    ],
+    "positive_splits": 2
+  },
+  {
+    "dataset": "DLRMunich",
+    "comparison": "competitive minus uncontested_first",
+    "n_split_pairs": 5,
+    "n_run_pairs": 15,
+    "mean_paired_OA_pp": -0.4808,
+    "CI95_split_level": [
+      -3.7666,
+      2.805
+    ],
+    "positive_splits": 2
+  }
+]

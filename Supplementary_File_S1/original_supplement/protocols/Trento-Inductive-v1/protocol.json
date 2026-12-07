@@ -1,0 +1,241 @@
+{
+  "protocol": "Trento-Inductive-v1",
+  "dataset": "Trento",
+  "source_gt": "data\\Trento\\gt.mat",
+  "support_fraction": 0.8,
+  "shots_per_class": 5,
+  "split_seeds": [
+    42,
+    123,
+    2021,
+    3407,
+    9999
+  ],
+  "splits": [
+    {
+      "directory": "protocols\\Trento-Inductive-v1\\split_42",
+      "protocol": "Trento-Inductive-v1",
+      "split_seed": 42,
+      "class_counts": {
+        "1": {
+          "total": 4034,
+          "support": 3227,
+          "test": 807,
+          "seeds": 5
+        },
+        "2": {
+          "total": 2903,
+          "support": 2322,
+          "test": 581,
+          "seeds": 5
+        },
+        "3": {
+          "total": 479,
+          "support": 383,
+          "test": 96,
+          "seeds": 5
+        },
+        "4": {
+          "total": 9123,
+          "support": 7298,
+          "test": 1825,
+          "seeds": 5
+        },
+        "5": {
+          "total": 10501,
+          "support": 8401,
+          "test": 2100,
+          "seeds": 5
+        },
+        "6": {
+          "total": 3174,
+          "support": 2539,
+          "test": 635,
+          "seeds": 5
+        }
+      },
+      "support_mask_sha256": "64639bff35785beeff6a379c4c7228a06c7b897fca3413359e2f73a6e208f743",
+      "test_mask_sha256": "1bfc41a591c1573bd8ab8935ca022d6b659adf29ec46ff4c341a71f51fd554a4"
+    },
+    {
+      "directory": "protocols\\Trento-Inductive-v1\\split_123",
+      "protocol": "Trento-Inductive-v1",
+      "split_seed": 123,
+      "class_counts": {
+        "1": {
+          "total": 4034,
+          "support": 3227,
+          "test": 807,
+          "seeds": 5
+        },
+        "2": {
+          "total": 2903,
+          "support": 2322,
+          "test": 581,
+          "seeds": 5
+        },
+        "3": {
+          "total": 479,
+          "support": 383,
+          "test": 96,
+          "seeds": 5
+        },
+        "4": {
+          "total": 9123,
+          "support": 7298,
+          "test": 1825,
+          "seeds": 5
+        },
+        "5": {
+          "total": 10501,
+          "support": 8401,
+          "test": 2100,
+          "seeds": 5
+        },
+        "6": {
+          "total": 3174,
+          "support": 2539,
+          "test": 635,
+          "seeds": 5
+        }
+      },
+      "support_mask_sha256": "3b53e4471f83bbcdd652c4ad873ed77baee6027beea4ea10dfb26ccc1d0a0bb0",
+      "test_mask_sha256": "e816e927bfa29cfaed4874aef972de1771c94611283b7c147a6b949ca395cbe4"
+    },
+    {
+      "directory": "protocols\\Trento-Inductive-v1\\split_2021",
+      "protocol": "Trento-Inductive-v1",
+      "split_seed": 2021,
+      "class_counts": {
+        "1": {
+          "total": 4034,
+          "support": 3227,
+          "test": 807,
+          "seeds": 5
+        },
+        "2": {
+          "total": 2903,
+          "support": 2322,
+          "test": 581,
+          "seeds": 5
+        },
+        "3": {
+          "total": 479,
+          "support": 383,
+          "test": 96,
+          "seeds": 5
+        },
+        "4": {
+          "total": 9123,
+          "support": 7298,
+          "test": 1825,
+          "seeds": 5
+        },
+        "5": {
+          "total": 10501,
+          "support": 8401,
+          "test": 2100,
+          "seeds": 5
+        },
+        "6": {
+          "total": 3174,
+          "support": 2539,
+          "test": 635,
+          "seeds": 5
+        }
+      },
+      "support_mask_sha256": "9434066820571ae97bcccce92216b96645dbe4f35c0532c1ebcd0e12d9e4b602",
+      "test_mask_sha256": "46dce7d16baaa9d7bc3e7c4430f1c47a8dd19c39c37350108f674c2af0a1dc84"
+    },
+    {
+      "directory": "protocols\\Trento-Inductive-v1\\split_3407",
+      "protocol": "Trento-Inductive-v1",
+      "split_seed": 3407,
+      "class_counts": {
+        "1": {
+          "total": 4034,
+          "support": 3227,
+          "test": 807,
+          "seeds": 5
+        },
+        "2": {
+          "total": 2903,
+          "support": 2322,
+          "test": 581,
+          "seeds": 5
+        },
+        "3": {
+          "total": 479,
+          "support": 383,
+          "test": 96,
+          "seeds": 5
+        },
+        "4": {
+          "total": 9123,
+          "support": 7298,
+          "test": 1825,
+          "seeds": 5
+        },
+        "5": {
+          "total": 10501,
+          "support": 8401,
+          "test": 2100,
+          "seeds": 5
+        },
+        "6": {
+          "total": 3174,
+          "support": 2539,
+          "test": 635,
+          "seeds": 5
+        }
+      },
+      "support_mask_sha256": "e7ff1e89b05e9037159bdf828db89981633eedc55e4d99c9dd42f03ca88bf380",
+      "test_mask_sha256": "56a61d0d55141a7ca10dcbe15e59ec85f4827cb2e1944fd4aeafd613a627dc25"
+    },
+    {
+      "directory": "protocols\\Trento-Inductive-v1\\split_9999",
+      "protocol": "Trento-Inductive-v1",
+      "split_seed": 9999,
+      "class_counts": {
+        "1": {
+          "total": 4034,
+          "support": 3227,
+          "test": 807,
+          "seeds": 5
+        },
+        "2": {
+          "total": 2903,
+          "support": 2322,
+          "test": 581,
+          "seeds": 5
+        },
+        "3": {
+          "total": 479,
+          "support": 383,
+          "test": 96,
+          "seeds": 5
+        },
+        "4": {
+          "total": 9123,
+          "support": 7298,
+          "test": 1825,
+          "seeds": 5
+        },
+        "5": {
+          "total": 10501,
+          "support": 8401,
+          "test": 2100,
+          "seeds": 5
+        },
+        "6": {
+          "total": 3174,
+          "support": 2539,
+          "test": 635,
+          "seeds": 5
+        }
+      },
+      "support_mask_sha256": "88bc285cc5529908e3c70b911ec60959a31f3178415fca59c88678e8d1b625b1",
+      "test_mask_sha256": "df12e2adc116102e6a692f5fbcf3c4134129a7929998d787a4f61c1a3b622a78"
+    }
+  ]
+}

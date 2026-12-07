@@ -1,0 +1,64 @@
+{
+  "command": [
+    "<WORKSPACE>\\miniconda3\\python.exe",
+    "-u",
+    "main_epg.py",
+    "--dataset",
+    "MUUFL",
+    "--patch-size",
+    "9",
+    "--strict-inductive",
+    "--seeds-path",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\protocols\\MUUFL-Inductive-v1-confirmation\\split_86753\\seeds_muufl.json",
+    "--random-seed",
+    "2026",
+    "--experiment",
+    "muufl_s86753_r100_post_admission_min_score_conf",
+    "--study-run",
+    "--epg-selector",
+    "post_admission_min_score",
+    "--epg-topk",
+    "0.1",
+    "--epg-candidate-cache-in",
+    "<WORKSPACE>\\Downloads\\PGPL-main\\PGPL-main\\study_2027\\results\\extensions\\confirmation\\selector_only\\MUUFL\\split_86753\\rho_0.100\\candidate_scores.npz",
+    "--skip-visualization"
+  ],
+  "source_commit": "14234287c09967228d415b27dd9a8b93eba9a267",
+  "source_hashes": {
+    "main_epg.py": "aca1ea147d4526a526921731145e1e0e4e8cebb6487bf16cf27338ee1a59a127",
+    "epg_module.py": "db202b3861a160b26de6bce994e515d9989f65bb365068baaccb58db544406fd",
+    "dataset_epg.py": "9565b8f1e2e8103f77e5995329edd0ede0a71f2b6a01d10654858adb195a756c",
+    "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+    "S2Enet.py": "97734a31b2d42f23b1e52e1009a9b516126842105852b34b0c4d35b5631b6a56",
+    "config_epg.py": "f114a6c17584ffd436e3e73f21007d743da03145da9be643f2d79ca4e2335aea",
+    "study_2027/selectors/common.py": "ab4fa98a0402598076ac36107e18572d3a8032a5e2d9886734718d14bd0f677e"
+  },
+  "protocol_hashes": {
+    "support_mask.mat": "f83d86b3ce9db70899cc8359bceba7769558f45bab4921b17e1972ae4ee81e80",
+    "test_mask.mat": "ba702b3d3d070c0cf8ff6bb74d1efe6628187934a6f3df6941782c5fa77a19b4",
+    "seeds_muufl.json": "97a46902b7dc520c74acbc92f657134b87b4ee43a4a1351173a1a627f98f1210"
+  },
+  "candidate_cache_sha256": "8311e47747cbb796610c8d9a4806a0be6bee8415d51546cbe01fbed6629176af",
+  "config_hash": "6846486fcc800596dd8cdffff8bf6f9450b7c769d98d04407a2a6d21d1ac1621",
+  "status": "VALIDATED",
+  "started_utc": "2026-11-07T20:27:47.877337+00:00",
+  "finished_utc": "2026-11-07T20:36:35.223196+00:00",
+  "exit_code": 0,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "environment": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.7.0+cu128",
+    "numpy": "2.4.3",
+    "cuda": "12.8"
+  },
+  "stdout_log": "study_2027\\logs\\muufl_s86753_r100_post_admission_min_score_conf.stdout.log",
+  "stderr_log": "study_2027\\logs\\muufl_s86753_r100_post_admission_min_score_conf.stderr.log",
+  "output_dir": "study_2027\\results\\experiments\\muufl_s86753_r100_post_admission_min_score_conf\\MUUFL",
+  "validation": "summary and selected pool validated",
+  "checkpoints": [
+    "study_2027\\models\\experiments\\muufl_s86753_r100_post_admission_min_score_conf\\MUUFL\\MUUFL.pt",
+    "study_2027\\models\\experiments\\muufl_s86753_r100_post_admission_min_score_conf\\MUUFL\\MUUFL_epg_active.pt",
+    "study_2027\\models\\experiments\\muufl_s86753_r100_post_admission_min_score_conf\\MUUFL\\MUUFL_epg_final.pt",
+    "study_2027\\models\\experiments\\muufl_s86753_r100_post_admission_min_score_conf\\MUUFL\\MUUFL_epg_warmup.pt"
+  ]
+}

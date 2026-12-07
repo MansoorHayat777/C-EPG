@@ -1,0 +1,18 @@
+{
+  "experiment": "muufl_inductive_v1_competitive_epg_topk_010_split2021",
+  "dataset": "MUUFL",
+  "random_seed": 2026,
+  "mpsc": {
+    "enabled": false,
+    "weight": 0.05,
+    "cross_modal_weight": 1.0,
+    "temporal_prototype_weight": 0.25,
+    "mamba_state_weight": 0.0,
+    "prototype_momentum": 0.9
+  },
+  "oa": 0.3772934711744435,
+  "aa": 0.5832734889741095,
+  "kappa": 0.29156553569618937,
+  "ece": 0.5707878368845353,
+  "brier": 1.173488974571228
+}

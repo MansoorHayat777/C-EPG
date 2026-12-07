@@ -1,0 +1,98 @@
+% Figure fig:concept (Section 1): selection versus ownership.
+% Standalone TikZ source; compile with pdflatex and copy the PDF to figures/fig1_selection_ownership.pdf.
+% Drawn at its printed size (11.64 cm x 3.88 cm = 0.84\linewidth of the MDPI layout), so it is included unscaled.
+% The costs are the illustrative values of the caption: s_{i2} = 0.22 < s_{i1} = 0.31, so class 2 owns i.
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{mathpazo}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+
+\definecolor{cone}{HTML}{2A6FC4}
+\definecolor{ctwo}{HTML}{D9622B}
+\definecolor{cthree}{HTML}{2E9A4E}
+\definecolor{corange}{HTML}{C8531D}
+\definecolor{cgray}{HTML}{6B6B6B}
+\definecolor{cink}{HTML}{111111}
+
+\newcommand{\boxfont}{\fontsize{5.2}{6.2}\selectfont}
+\newcommand{\ttlfont}{\fontsize{6.3}{7.4}\selectfont\bfseries}
+\newcommand{\notefont}{\fontsize{5.8}{6.9}\selectfont}
+
+\tikzset{
+  stepbox/.style={rounded corners=2pt, minimum width=1.58cm, minimum height=0.54cm, inner sep=1.0pt,
+               text width=1.54cm, align=center, font=\boxfont, text=cink},
+  indep/.style={stepbox, draw=cgray!75, fill=cgray!12, line width=0.45pt},
+  comp/.style={stepbox, draw=corange, fill=corange!12, line width=0.55pt},
+  garrow/.style={-{Stealth[length=3.2pt, width=2.8pt]}, line width=0.75pt, draw=cgray},
+  oarrow/.style={-{Stealth[length=3.2pt, width=2.8pt]}, line width=0.85pt, draw=corange},
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % fixed canvas: 11.64 cm x 3.88 cm
+  \useasboundingbox (0,0) rectangle (11.64,3.88);
+
+  % ---------------- (a) Selection: class-conditioned claims ----------------
+  \node[anchor=north west, inner sep=0pt, font=\ttlfont, text=cink] at (0.12,3.80)
+    {(a) Selection: class-conditioned claims};
+  \begin{scope}[line width=0.6pt]
+    \fill[cone, opacity=0.20] (0.88,2.42) circle (0.64);
+    \fill[ctwo, opacity=0.20] (1.72,2.42) circle (0.64);
+    \fill[cthree, opacity=0.20] (1.30,1.66) circle (0.58);
+    \draw[cone] (0.88,2.42) circle (0.64);
+    \draw[ctwo] (1.72,2.42) circle (0.64);
+    \draw[cthree] (1.30,1.66) circle (0.58);
+  \end{scope}
+  \node[text=cone, font=\fontsize{7.5}{8}\selectfont] at (0.58,2.82) {$C_1$};
+  \node[text=ctwo, font=\fontsize{7.5}{8}\selectfont] at (2.03,2.82) {$C_2$};
+  \node[text=cthree!85!black, font=\fontsize{7.5}{8}\selectfont] at (1.30,1.42) {$C_3$};
+  \node[font=\fontsize{8}{8}\selectfont, text=cink] at (1.30,2.62) {$\bigstar$};
+  \node[anchor=north west, inner sep=0pt, font=\notefont, text=cink, align=left] at (0.18,0.98)
+    {$c_1=c_2=1,\ c_3=0.$\\[0.5pt] $\mathcal{A}_i=\{1,2\}$; class 3 does not\\[0.5pt] claim $i$.};
+
+  % ---------------- ownership ambiguity ----------------
+  \node[draw=cgray, dash pattern=on 1.6pt off 1.2pt, rounded corners=2pt, line width=0.5pt,
+        align=center, inner sep=2pt, font=\boxfont, text=cink] (amb) at (3.50,2.36)
+    {\textbf{ownership}\\ \textbf{ambiguity}\\ $|\mathcal{A}_i|>1$};
+  \draw[-{Stealth[length=3.2pt, width=2.8pt]}, line width=0.6pt, draw=cgray, dash pattern=on 1.8pt off 1.2pt]
+    (2.38,2.56) -- (amb.west |- 0,2.50);
+
+  % trunk from the ambiguity box to both pipelines
+  \coordinate (fork) at (4.24,2.36);
+  \draw[line width=0.85pt, draw=corange] (amb.east) -- (fork);
+
+  % ---------------- (b) Independent per-class selection ----------------
+  \node[anchor=north west, inner sep=0pt, font=\ttlfont, text=cink] at (4.42,3.80)
+    {(b) Independent per-class selection};
+  \node[indep] (b1) at (5.29,3.06) {top-$\rho$ from each\\ list $C_k$};
+  \node[indep] (b2) at (7.08,3.06) {write labels\\ in class order};
+  \node[indep] (b3) at (8.87,3.06) {label of $i$ =\\ last writer};
+  \node[indep] (b4) at (10.66,3.06) {pool may hold\\ conflicts};
+  \draw[garrow] (b1) -- (b2);
+  \draw[garrow] (b2) -- (b3);
+  \draw[garrow] (b3) -- (b4);
+  \node[anchor=west, inner sep=0pt, font=\notefont, text=cink] at (4.42,2.52)
+    {Ownership of $i$ follows class order, not $s_{i1}$ versus $s_{i2}$.};
+
+  % ---------------- (c) Competitive assignment ----------------
+  \node[anchor=north west, inner sep=0pt, font=\ttlfont, text=corange] at (4.42,2.12)
+    {(c) Competitive assignment};
+  \node[comp] (c1) at (5.29,1.36) {compare costs $s_{ik}$\\ for $k\in\mathcal{A}_i$};
+  \node[comp] (c2) at (7.08,1.36) {owner $k^{*}=$\\ $\arg\min_{k\in\mathcal{A}_i} s_{ik}$};
+  \node[comp] (c3) at (8.87,1.36) {class-wise budget\\ on owned sets};
+  \node[comp] (c4) at (10.66,1.36) {conflict-free\\ pool};
+  \draw[oarrow] (c1) -- (c2);
+  \draw[oarrow] (c2) -- (c3);
+  \draw[oarrow] (c3) -- (c4);
+  \node[anchor=west, inner sep=0pt, font=\notefont, text=corange] at (4.42,0.80)
+    {Ownership is resolved ($0.22<0.31$: class 2) before any budget is spent.};
+
+  % branches: grey up to (b), orange down to (c)
+  \draw[line width=0.75pt, draw=cgray] (fork) |- ($(b1.west)+(-0.14,0)$);
+  \draw[garrow] ($(b1.west)+(-0.15,0)$) -- (b1.west);
+  \draw[line width=0.85pt, draw=corange] (fork) |- ($(c1.west)+(-0.14,0)$);
+  \draw[oarrow] ($(c1.west)+(-0.15,0)$) -- (c1.west);
+\end{tikzpicture}
+\end{document}

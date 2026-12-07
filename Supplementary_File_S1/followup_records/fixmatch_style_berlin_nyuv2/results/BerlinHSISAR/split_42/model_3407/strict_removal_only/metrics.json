@@ -1,0 +1,26 @@
+{
+  "OA": 53.6625,
+  "AA": 56.811552427592545,
+  "kappa": 0.38840695437552175,
+  "n_eval": 8000,
+  "per_class_recall": [
+    0.6488794023479189,
+    0.5119658119658119,
+    0.16666666666666666,
+    0.5314401622718052,
+    0.9511400651465798,
+    0.5560747663551402,
+    0.5235849056603774,
+    0.6551724137931034
+  ],
+  "dataset": "BerlinHSISAR",
+  "split": 42,
+  "model_seed": 3407,
+  "method": "strict_removal_only",
+  "initial_pseudo": 3631,
+  "final_pseudo": 3173,
+  "mean_selected": 3312.3,
+  "training_seconds": 5.5,
+  "framework": "FixMatch-style weak/strong consistency + class-claim admission, independent adapter, not original Google FixMatch",
+  "label_hidden_candidates": true
+}

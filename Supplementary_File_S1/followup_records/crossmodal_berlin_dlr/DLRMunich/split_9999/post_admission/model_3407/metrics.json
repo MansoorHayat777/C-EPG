@@ -1,0 +1,15 @@
+{
+  "dataset": "DLRMunich",
+  "split": 9999,
+  "model_seed": 3407,
+  "method": "post_admission",
+  "OA": 57.06250000000001,
+  "AA": 57.06250000000001,
+  "kappa": 0.42750000000000005,
+  "n_eval": 8000,
+  "n_pseudo": 2362,
+  "n_expanded": 2980,
+  "warmup_s": 1.39,
+  "expansion_s": 4.15,
+  "finetune_s": 0.3
+}

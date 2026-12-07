@@ -1,0 +1,203 @@
+{
+  "split": 3407,
+  "protocol": "pixel",
+  "scene": "ZY_YC_119",
+  "image_shape": [
+    1398,
+    942,
+    119
+  ],
+  "support_count": 35,
+  "evaluation_count": 8184,
+  "candidate_count": 20000,
+  "eval_candidate_overlap": 0,
+  "eval_support_overlap": 0,
+  "candidate_support_overlap": 0,
+  "conflict_fraction": 0.43845,
+  "claimed_by_class": [
+    4000,
+    4000,
+    4000,
+    4000,
+    4000,
+    4000,
+    4000
+  ],
+  "owned_by_class": [
+    639,
+    843,
+    2783,
+    2951,
+    1101,
+    3910,
+    4000
+  ],
+  "pre_counts": [
+    63,
+    84,
+    278,
+    295,
+    110,
+    391,
+    400
+  ],
+  "heldout_info": {
+    "evaluation": "All labelled non-support pixels",
+    "spatially_independent": false
+  },
+  "unavailable_controls": [],
+  "controls": {
+    "support_only": {
+      "pool_size": 0,
+      "duplicate_ids": 0,
+      "class_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.0,
+      "different_pairs_from_pre": 1621,
+      "pool_digest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "independent": {
+      "pool_size": 2800,
+      "duplicate_ids": 50,
+      "class_counts": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.5789285714285715,
+      "different_pairs_from_pre": 1179,
+      "pool_digest_sha256": "b997f014022615bb44fcb278a7193bdba23c58f2abeecd6969b03ee51f816168",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "post_admission_min_score": {
+      "pool_size": 2750,
+      "duplicate_ids": 0,
+      "class_counts": [
+        359,
+        400,
+        400,
+        400,
+        391,
+        400,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.5894545454545455,
+      "different_pairs_from_pre": 1129,
+      "pool_digest_sha256": "eff36d54f478dd2e66887b278d1456d50e77e3ee3ff84091d4c604781270af94",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "pre_admission_competitive": {
+      "pool_size": 1621,
+      "duplicate_ids": 0,
+      "class_counts": [
+        63,
+        84,
+        278,
+        295,
+        110,
+        391,
+        400
+      ],
+      "same_as_pre": true,
+      "pair_jaccard_to_pre": 1.0,
+      "different_pairs_from_pre": 0,
+      "pool_digest_sha256": "976780626b5c5046c8da96f7de19ac3fc5e5430d3613b6a647e6c08c468ed770",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "greedy_class_matched": {
+      "pool_size": 1621,
+      "duplicate_ids": 0,
+      "class_counts": [
+        63,
+        84,
+        278,
+        295,
+        110,
+        391,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.9963054187192119,
+      "different_pairs_from_pre": 6,
+      "pool_digest_sha256": "647a541c3ba6131f2bf45aae36b9f09ac0fb27e28c6dbdf6600531d4734846f3",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "uncontested_first_matched": {
+      "pool_size": 1621,
+      "duplicate_ids": 0,
+      "class_counts": [
+        63,
+        84,
+        278,
+        295,
+        110,
+        391,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.39500860585197933,
+      "different_pairs_from_pre": 1406,
+      "pool_digest_sha256": "35491ffe53e34dfce0ae5ffb3881131b43cbe8ee633b511484ac1acbcccc75c4",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "random_class_matched": {
+      "pool_size": 1621,
+      "duplicate_ids": 0,
+      "class_counts": [
+        63,
+        84,
+        278,
+        295,
+        110,
+        391,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.03777208706786172,
+      "different_pairs_from_pre": 3006,
+      "pool_digest_sha256": "dde801f403372c64d6a6941c645b3c95c0b4926a2547c4be40e30d70aefbabf6",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    },
+    "owner_random_rank_matched": {
+      "pool_size": 1621,
+      "duplicate_ids": 0,
+      "class_counts": [
+        63,
+        84,
+        278,
+        295,
+        110,
+        391,
+        400
+      ],
+      "same_as_pre": false,
+      "pair_jaccard_to_pre": 0.0488515043675186,
+      "different_pairs_from_pre": 2940,
+      "pool_digest_sha256": "60b5164bdf958605b8233582a898f47ccfb4474681fa182c41adf12fb70dca47",
+      "diagnostic_labelled_pool_count": 0,
+      "diagnostic_labelled_pool_accuracy": null
+    }
+  }
+}
