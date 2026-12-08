@@ -1,0 +1,169 @@
+{
+ "method": "calc",
+ "info": {
+  "name": "CALC",
+  "paper": "T. Lu, K. Ding, W. Fu, S. Li, A. Guo, \"Coupled adversarial learning for fusion classification of hyperspectral and LiDAR data\", Information Fusion, vol. 93, pp. 118-131, 2023, doi:10.1016/j.inffus.2022.12.020 (listed as \"CACL\" in the PGPL paper)",
+  "code_url": "https://github.com/Ding-Kexin/IF_CALC",
+  "code_commit": "5edb97aa9e7ad17cc3167efdee4ca01b7978e29b",
+  "license": "none stated (no LICENSE file in the repository at this commit)",
+  "notes": "Official CALC Network/Discriminator_H/Discriminator_L imported unmodified; training step of CALC.train_network transcribed verbatim (CE on the softmax head + 2 MSE head-consistency terms + 0.01 x adversarial term, two discriminators, three Adam optimizers lr 1e-3); demo.py defaults: patch 16 (symmetric padding), 250 epochs, batch 64 shuffled. Supervised on the seeds only (no unlabeled pixels). Per-band min-max statistics on non-test pixels instead of the whole image. Model after the last epoch with the official seed-accuracy head weighting, instead of the best-test-accuracy checkpoint. See notes/calc.md."
+ },
+ "dataset": "Trento",
+ "split": 3407,
+ "seed": 2026,
+ "smoke": false,
+ "n_seeds": 30,
+ "n_unlabeled": 24140,
+ "n_test": 6044,
+ "support_sha256": "fe07eb09858ef652ecf9046869e774f2135f2d9cfecef038616c260b132a8b4e",
+ "test_sha256": "8e691c4e7df805bf45172bd36f80625f5ae152bbbe1570173c2eced904dc137e",
+ "seconds": 6.1,
+ "code_sha256": "8d904b8f18d3ed9c0996086c3a31b6fc1422be16471213ec2c7ab8a49561cd3d",
+ "adapter_sha256": "6166e2515f5ba8214b24d39a14029754dfc03cd34d93e04b5e9c4938d91d9889",
+ "common_sha256": "ed8502c67c3bf778766773d265915dc9f2107ccb77862365a1e2b1b498d66392",
+ "python": "3.13.12",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "extra": {
+  "epochs_run": 250,
+  "epochs_official": 250,
+  "smoke": false,
+  "n_train": 30,
+  "steps_per_epoch": 1,
+  "optimizer_steps": 250,
+  "batch_size": 64,
+  "lr": 0.001,
+  "patch": 16,
+  "pad": "symmetric",
+  "pad_width": 8,
+  "normalization": "per-band min-max, statistics over nontest_mask",
+  "unlabeled_used": 0,
+  "model_selection": "last epoch (official best-test checkpoint removed)",
+  "last_epoch_is_official_last_eval_point": true,
+  "shapes": {
+   "input": [
+    63,
+    16,
+    16
+   ],
+   "encoder_hw": [
+    8,
+    4,
+    2
+   ],
+   "decoder_H": [
+    63,
+    16,
+    16
+   ],
+   "decoder_L": [
+    1,
+    16,
+    16
+   ]
+  },
+  "loss_history": [
+   {
+    "epoch": 0,
+    "ce": 1.8065,
+    "a": 0.49009,
+    "d_H": 0.9992,
+    "d_L": 1.00211
+   },
+   {
+    "epoch": 50,
+    "ce": 1.2739,
+    "a": 0.79001,
+    "d_H": 0.3637,
+    "d_L": 0.6484
+   },
+   {
+    "epoch": 100,
+    "ce": 1.14638,
+    "a": 0.93354,
+    "d_H": 0.15107,
+    "d_L": 0.25017
+   },
+   {
+    "epoch": 150,
+    "ce": 1.08374,
+    "a": 0.97588,
+    "d_H": 0.08731,
+    "d_L": 0.14975
+   },
+   {
+    "epoch": 200,
+    "ce": 1.0628,
+    "a": 0.98505,
+    "d_H": 0.06443,
+    "d_L": 0.12893
+   },
+   {
+    "epoch": 249,
+    "ce": 1.05527,
+    "a": 0.99011,
+    "d_H": 0.05589,
+    "d_L": 0.11786
+   }
+  ],
+  "train_acc_heads": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "head_weights": {
+   "w0": [
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333
+   ],
+   "w1": [
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333
+   ],
+   "w2": [
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333,
+    0.3333
+   ]
+  },
+  "classes_with_zero_weights": [],
+  "patch_check": {
+   "shape_equal": true,
+   "max_abs_diff_hsi": 0.0,
+   "max_abs_diff_lidar": 0.0,
+   "labels_equal": true
+  },
+  "torch_threads": 24,
+  "official_sha256": {
+   "CALC": "470663f7ef2eca46728857c54e81791338cb27270393d0297852e0310e79eb1a",
+   "utils": "6915179261a9681e2a580aa1fb7339aad3935a529acf8d771689b46bcfcf4f7e",
+   "demo": "f78a934b66dd9468eb0fdd8caaab1138e6247142259dfaaa62940b8110dc48b5"
+  },
+  "seconds_train": 5.8,
+  "seconds_total": 6.1
+ },
+ "OA": 98.18001323626737,
+ "AA": 95.36861892080137,
+ "kappa": 97.57377038651074,
+ "classwise": {
+  "1": 0.9776951672862454,
+  "2": 0.9982788296041308,
+  "3": 0.8645833333333334,
+  "4": 1.0,
+  "5": 0.9980952380952381,
+  "6": 0.8834645669291339
+ },
+ "torch": "2.7.0+cu128",
+ "cuda": "12.8",
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

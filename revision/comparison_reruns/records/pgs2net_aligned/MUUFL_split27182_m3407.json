@@ -1,0 +1,300 @@
+{
+ "method": "pgs2net_aligned",
+ "info": {
+  "name": "PGS2Net",
+  "paper": "X. Wang, L. Wang, Y. Feng, W. Cheng, \"Pseudo-label generation guided semi-supervised network for hyperspectral image and LiDAR data classification\", Expert Systems with Applications, vol. 286, 128110, 2025, doi:10.1016/j.eswa.2025.128110 (the repository does not name its paper; match by repo name, author handle and the abstract)",
+  "code_url": "https://github.com/LuWang0415/PGS2Net",
+  "code_commit": "e1edf36b84e77e6b607b263602df53963899c6fc",
+  "license": "none stated (GitHub API reports no license)",
+  "notes": "Policy: hyperparameters = values the released code executes by default (author decision, 8 Dec 2026). Three official stages: FAM (imported; SGD 0.003, cosine T_max 20, 500 epochs, batch 16, CE + 0.1 center loss), Houston.m pseudo-label generation (ported to Python: corr, fitdist Normal, paramci exact t-interval), classifier Model (imported; Adam 3e-4, StepLR(20, 0.5), 200 epochs, batch 16, 1% pseudo-label validation, checkpoint reloaded at epochs 20k as coded, final weights = epoch 199). 9x9 zero-padded patches, per-band z-score with non-test statistics. Seeds = split seeds; pseudo-labels only on split.unl_rc. Stage 2 on MUUFL and Trento: the executed values d=5, Alpha table 0.25/0.2/0.15/0.1, ratio threshold 0.15 (no MUUFL values exist; the Trento values d=20, 0.6/0.5/0.4/0.3, 0.45 exist only in comments and are not followed). HSI and LiDAR patches of the same pixel paired in every batch, one stage-3 train/validation partition (fixes a pairing defect of the released code). See notes/pgs2net.md."
+ },
+ "dataset": "MUUFL",
+ "split": 27182,
+ "seed": 3407,
+ "smoke": false,
+ "n_seeds": 22,
+ "n_unlabeled": 42928,
+ "n_test": 10737,
+ "support_sha256": "1e014db2f6e19f93d08b2ef73a43b7cc51f3e120b68b5599d53f17681e0dc419",
+ "test_sha256": "9125be7fa2794ade721509a013597619071a54b461f58a90afc1de54e2af8523",
+ "seconds": 34.5,
+ "code_sha256": "aed01bce4d2c2c28c0ed458b70421d2f6565c456a3cfc6748021f26422c831ac",
+ "adapter_sha256": "9aebad919a64124fdae094cc998b0599fcf2df92cd477d0e3d7a59d33875ca86",
+ "common_sha256": "ed8502c67c3bf778766773d265915dc9f2107ccb77862365a1e2b1b498d66392",
+ "python": "3.13.12",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "extra": {
+  "smoke": false,
+  "pairing": "aligned",
+  "stage2_cfg": "executed",
+  "patch": 9,
+  "padding": "zeros",
+  "normalization": "per-band z-score, non-test stats",
+  "stage1_epochs": 500,
+  "stage1_epochs_official": 500,
+  "stage3_epochs": 200,
+  "stage3_epochs_official": 200,
+  "window_d": 5,
+  "samp_r_table": "Houston",
+  "ratio_threshold": 0.15,
+  "ratio_domain_pixels": 42950,
+  "confidence_ratio": [
+   0.9984,
+   0.9693,
+   0.9965,
+   0.9856,
+   0.9134,
+   0.9514,
+   0.9952,
+   0.9841,
+   0.9917,
+   0.8989,
+   0.9477
+  ],
+  "predicted_counts": [
+   14533,
+   814,
+   8081,
+   1869,
+   2784,
+   2715,
+   830,
+   4389,
+   3242,
+   900,
+   2793
+  ],
+  "confident_counts": [
+   14510,
+   789,
+   8053,
+   1842,
+   2543,
+   2583,
+   826,
+   4319,
+   3215,
+   809,
+   2647
+  ],
+  "pam": {
+   "d": 5,
+   "samples_per_class": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "window_pixels": [
+    242,
+    242,
+    242,
+    242,
+    242,
+    198,
+    242,
+    242,
+    242,
+    220,
+    242
+   ],
+   "candidates": [
+    167,
+    142,
+    189,
+    149,
+    162,
+    141,
+    193,
+    150,
+    84,
+    122,
+    159
+   ],
+   "selected": [
+    1,
+    1,
+    15,
+    1,
+    3,
+    9,
+    6,
+    0,
+    1,
+    1,
+    1
+   ],
+   "labels_after_overwrite": [
+    3,
+    3,
+    17,
+    3,
+    5,
+    11,
+    8,
+    2,
+    3,
+    3,
+    3
+   ],
+   "n_pseudo": 39,
+   "q_mu": [
+    0.9776619929443007,
+    0.9900322131988146,
+    0.9817267687899247,
+    0.9954867775777974,
+    0.9658354621354293,
+    0.9631279437800105,
+    0.9630331236210102,
+    0.9891538886708112,
+    0.9865372363783129,
+    0.9699623248121498,
+    0.9949671248745238
+   ],
+   "q_sigma": [
+    0.0006460655364360838,
+    0.0002521406668720196,
+    0.000464111639094107,
+    0.0004075152338762874,
+    0.0007887445271227186,
+    0.0025432235674665827,
+    0.001517258170940031,
+    0.0008205525536553656,
+    0.0010713272562448172,
+    0.0027248844639431325,
+    0.0007960958946538493
+   ],
+   "ci_lo": [
+    0.9765590900859598,
+    0.9896017821565845,
+    0.9809344806635996,
+    0.9947911055586103,
+    0.9644889910045543,
+    0.9587863895819149,
+    0.9604430019085878,
+    0.9877531178421463,
+    0.9847083663543074,
+    0.9653106560658027,
+    0.9936081041742854
+   ],
+   "ci_hi": [
+    0.9787648958026416,
+    0.9904626442410448,
+    0.9825190569162499,
+    0.9961824495969844,
+    0.9671819332663042,
+    0.9674694979781062,
+    0.9656232453334327,
+    0.9905546594994762,
+    0.9883661064023185,
+    0.974613993558497,
+    0.9963261455747622
+   ],
+   "alpha": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "stage3": {
+   "n_train": 57,
+   "n_val": 4,
+   "val_empty": false,
+   "final_weights_epoch": 199,
+   "reloads": [
+    [
+     20,
+     19
+    ],
+    [
+     40,
+     39
+    ],
+    [
+     60,
+     59
+    ],
+    [
+     80,
+     79
+    ],
+    [
+     100,
+     99
+    ],
+    [
+     120,
+     119
+    ],
+    [
+     140,
+     139
+    ],
+    [
+     160,
+     159
+    ],
+    [
+     180,
+     179
+    ],
+    [
+     200,
+     199
+    ]
+   ]
+  },
+  "seconds": {
+   "stage1": 16.7,
+   "stage2": 1.3,
+   "stage3": 16.4
+  },
+  "torch_threads": 24,
+  "deviations": [
+   "policy: hyperparameters = executed defaults of the released code (author decision 8 Dec 2026)",
+   "seeds = split seeds; Houston.m s (10) = seeds per class of the split",
+   "pseudo-labels restricted to unl_rc",
+   "nontest normalization stats",
+   "confidence ratio over support domain",
+   "stage-2 d/Alpha table/ratio threshold: executed Houston.m/utils.py values",
+   "stage-2 MATLAB ported to Python",
+   "torch/numpy seeds = model seed",
+   "intermediate test evaluations not run",
+   "HSI and LiDAR patches of the same pixel paired, one stage-3 train/val partition (pairing defect of the released code fixed)"
+  ]
+ },
+ "OA": 55.49036043587594,
+ "AA": 60.4857957679947,
+ "kappa": 47.3550425000927,
+ "classwise": {
+  "1": 0.4710690471069047,
+  "2": 0.6522248243559718,
+  "3": 0.7369186046511628,
+  "4": 0.821917808219178,
+  "5": 0.5654450261780105,
+  "6": 1.0,
+  "7": 0.8478747203579419,
+  "8": 0.453525641025641,
+  "9": 0.19855595667870035,
+  "10": 0.05405405405405406,
+  "11": 0.8518518518518519
+ },
+ "torch": "2.7.0+cu128",
+ "cuda": "12.8",
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

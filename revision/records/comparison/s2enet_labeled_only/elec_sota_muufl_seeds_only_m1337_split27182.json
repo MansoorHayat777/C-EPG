@@ -1,0 +1,51 @@
+{
+ "job": {
+  "tag": "elec_sota_muufl_seeds_only_m1337_split27182",
+  "dataset": "MUUFL",
+  "split": 27182,
+  "seed": 1337,
+  "variant": "seeds_only",
+  "split_dir": "<WORKSPACE>\\protocols\\MUUFL-Inductive-v1-confirmation\\split_27182",
+  "expected_seeds": 22
+ },
+ "command": [
+  "<HOME>\\miniconda3\\python.exe",
+  "<WORKSPACE>\\electronics_revision\\scripts\\baseline_launcher.py",
+  "--dataset",
+  "MUUFL",
+  "--patch-size",
+  "9",
+  "--strict-inductive",
+  "--seeds-path",
+  "<WORKSPACE>\\protocols\\MUUFL-Inductive-v1-confirmation\\split_27182\\seeds_muufl.json",
+  "--random-seed",
+  "1337",
+  "--experiment",
+  "elec_sota_muufl_seeds_only_m1337_split27182",
+  "--skip-visualization"
+ ],
+ "status": "VALIDATED",
+ "started_utc": "2026-12-01T22:38:49+00:00",
+ "source_sha256": {
+  "main_epg.py": "cd65d1c5513d883319af7e9fbc5a94e6354db44b897ba4e555378dbdaa9f7aee",
+  "epg_module.py": "bb01457fbe83d58bfa2285750734dd821ba8af8eec87cb7436686ea69f17c442",
+  "dataset_epg.py": "c8bfd04eb911d00b9b14f9013f66fe526e9e960ccf5f637b581bc6e5319a43a2",
+  "train_epg.py": "da2a3a22a9a1064b59cd6bb81042c31c84851a3d4f839767e9cecbddd578c303",
+  "S2Enet.py": "97734a31b2d42f23b1e52e1009a9b516126842105852b34b0c4d35b5631b6a56",
+  "config_epg.py": "d5d0f363905f616e6879bd198e5e1f19281b015e120f57acdb27d1912c38ef73",
+  "test.py": "1950ca54b4b11318705d742d0929f1340b7559321cf47c02b0564a6dbf32e715",
+  "seed_utils.py": "bc4e023267a9714b95a5733b728cbfa736c52c64663cb3ba2fbe1114f2f17f08",
+  "generate_seeds.py": "9f51438c91d39de87fe1719e86f090f1eaf117d92f8e89769d959ee34db4ddcf",
+  "module.py": "dd31080dbece5963b7a6f48358a8193e5717ded3524e4ccf317d52a7169fa323",
+  "mpsc_loss.py": "9a21575c9dbbd5e93458d21460f83ca1ea1fef670cee88e83e667442a6d55f2b",
+  "electronics_revision/scripts/baseline_launcher.py": "1e4e7b183b8115c1b4a6aafafac3cdf5c5037a20e8c5f7b1db51015bfc02581d"
+ },
+ "smoke": false,
+ "finished_utc": "2026-12-01T22:39:02+00:00",
+ "seconds": 13.5,
+ "exit_code": 0,
+ "errors": [],
+ "OA": 63.67700474993014,
+ "AA": 63.34235721592154,
+ "kappa": 55.11538395740947
+}

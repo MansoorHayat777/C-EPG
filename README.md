@@ -9,7 +9,7 @@ Prototype-guided self-training admits pseudo-labels class by class, so one unlab
 | Folder | Contents |
 |---|---|
 | [`Supplementary_File_S1/`](Supplementary_File_S1/) | Supplementary File S1 of the revised submission: code, protocol metadata, seeds and run records of the original MUUFL and Trento experiments and of the follow-up experiments. Start with its `README.md`; `MANIFEST.md` lists per experiment which code and records are included, `TRANSFORMATIONS.md` the changes made to the working records, and [`S1_NOTES.md`](S1_NOTES.md) gives notes on this copy. |
-| [`revision/`](revision/) | Code and records of the analyses added in the first revision: pool tracking during self-training, the modality-weight sweep, tie-breaking, a joint multimodal reference, class-normalized costs and the purity–accuracy association. See [`revision/README.md`](revision/README.md). |
+| [`revision/`](revision/) | Code and records of the analyses added in the first revision: pool tracking during self-training, the modality-weight sweep, tie-breaking, a joint multimodal reference, class-normalized costs, the purity–accuracy association and the comparison with other methods, including five published methods re-run from their released code ([`revision/comparison_reruns/`](revision/comparison_reruns/)). See [`revision/README.md`](revision/README.md). |
 
 All files are stored byte for byte ([`.gitattributes`](.gitattributes): `* -text`), so the checksums in `Supplementary_File_S1/SHA256SUMS.txt`, `revision/SHA256SUMS.txt` and the run manifests can be verified on a clone. The longest path in the repository has 164 characters; on Windows, clone into a short folder (for example `C:\src\C-EPG`) or enable long paths with `git config --global core.longpaths true`.
 
